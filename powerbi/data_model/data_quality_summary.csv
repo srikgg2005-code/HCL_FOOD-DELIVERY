@@ -1,0 +1,14 @@
+metric_name,stage,metric_value,notes
+Raw Records Loaded,Before Cleaning,1535,Total rows in raw CSV
+Cleaned Records Exported,After Cleaning,1497,Valid unique orders after cleaning
+Duplicate Orders Removed,Cleaning Action,35,Dropped duplicate order_id rows (kept first)
+Missing Ratings (Blank / Not given),Before Cleaning,75,Preserved as NULL so rating averages remain unbiased
+Invalid Ratings Found & Cleared,Cleaning Action,18,Out-of-range (<1 or >5) or non-numeric strings set to NULL
+Missing Ratings (Cleaned Dataset),After Cleaning,93,Total orders with NULL rating tracked in SQL & Power BI
+Missing Delivery Partner Imputed,Cleaning Action,16,Filled with 'Unassigned / Unknown'
+Missing Distance Imputed,Cleaning Action,18,Imputed using restaurant/city median
+Missing Order Amount Imputed,Cleaning Action,12,Imputed using restaurant/category median
+Impossible Delivery Times Removed (<=0),Cleaning Action,3,Removed physically invalid <= 0 min records
+Total IQR Delivery Outliers Detected,Audit,41,Delivery time > upper IQR fence (66.0 min)
+Telemetry Glitches Capped (>180 min),Cleaning Action,3,Capped at 99th percentile (94 min)
+Genuine Severe Delay Outliers Retained,After Cleaning,41,Flagged with is_delivery_outlier=1 for delay analysis

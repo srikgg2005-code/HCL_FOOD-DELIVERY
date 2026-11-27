@@ -1,0 +1,1536 @@
+Order ID,Restaurant ID,Restaurant Name,Customer ID,Order Date,Food Category,Order Amount,Delivery Time,Restaurant Rating,Delivery Partner,Delivery Status,City,Distance,Estimated Delivery Time
+ORD-11160,REST-011,Royal Mughlai Darbar,CUST-1058,2025-06-24,North Indian,200.08,23,4.7,ZipRoute Partners,Delayed,Delhi,1.57,21
+ORD-10077,REST-014,The Pasta Bowl,CUST-1038,2025-10-24,Italian,447.82,44,4.2,ZipRoute Partners,Delayed,Delhi,7.32,37
+ORD-10317,REST-016,Hyderabadi Zaika,CUST-1084,2025-05-28,North Indian,419.32,32,5.0,QuickWheel Logistics,On Time,Hyderabad,6.37,35
+ORD-11041,REST-016,Hyderabadi Zaika,CUST-1089,2025-03-21,North Indian,232.68,32,4.3,UrbanRider Co.,On Time,Hyderabad,7.12,34
+ORD-11358,REST-013,Dragonfly Kitchen,CUST-1143,2025-09-06,Chinese,387.7,45,,MetroDash Express,Delayed,Delhi,5.87,33
+ORD-10925,REST-003,Wok Street Asia,CUST-1046,2025-12-13,Chinese,349.5,54,4.1,ZipRoute Partners,Delayed,Bengaluru,9.35,39
+ORD-10758,REST-006,Urban Tandoor,CUST-1062,2025-08-09,North Indian,427.9,37,5.0,,Delayed,Mumbai,3.72,29
+ORD-11258,REST-018,Chettinad Mess,CUST-1134,2025-01-11,South Indian,288.24,19,3.6,SwiftBite Fleet,On Time,Hyderabad,4.15,26
+ORD-10965,REST-015,Kebab Factory,CUST-1003,2025-12-15,Fast Food,322.63,29,3.5,FlashDrop Delivery,Delayed,Delhi,2.61,24
+ORD-11198,REST-011,Royal Mughlai Darbar,CUST-1063,2025-12-19,North Indian,545.75,48,4.8,FlashDrop Delivery,Delayed,Delhi,9.09,41
+ORD-11088,REST-019,Noodle & Wok Express,CUST-1059,2025-11-30,Chinese,413.51,34,3.5,ZipRoute Partners,Delayed,Hyderabad,1.61,20
+ORD-10679,REST-021,Saffron Curry Point,CUST-1080,2025-10-12,North Indian,483.93,30,4.7,SwiftBite Fleet,On Time,Pune,4.93,32
+ORD-10372,REST-022,Crust & Crumb,CUST-1125,2025-07-17,Italian,497.71,29,4.3,ZipRoute Partners,Delayed,Pune,4.73,27
+ORD-11488,REST-011,Royal Mughlai Darbar,CUST-1033,2025-03-18,North Indian,698.88,29,4.8,MetroDash Express,On Time,Delhi,6.01,33
+ORD-11158,REST-017,Biryani Blues House,CUST-1064,2025-06-11,South Indian,390.76,32,4.2,ZipRoute Partners,Delayed,Hyderabad,5.07,29
+ORD-10831,REST-016,Hyderabadi Zaika,CUST-1144,2025-04-25,North Indian,277.18,14,4.7,,On Time,Hyderabad,2.67,26
+ORD-11002,REST-010,Sweet Cravings Bakery,CUST-1032,2025-05-13,Desserts & Beverages,234.41,25,,SwiftBite Fleet,Delayed,Mumbai,0.95,22
+ORD-10031,REST-022,Crust & Crumb,CUST-1085,2025-03-11,Italian,385.31,52,4.1,SwiftBite Fleet,On Time,Pune,15.0,55
+ORD-10050,REST-016,Hyderabadi Zaika,CUST-1134,2025-02-25,North Indian,399.16,37,5.0,UrbanRider Co.,On Time,Hyderabad,9.41,38
+ORD-10241,REST-015,Kebab Factory,CUST-1053,2025-06-19,Fast Food,420.98,48,3.5,ZipRoute Partners,Delayed,Delhi,3.42,28
+ORD-10310,REST-017,Biryani Blues House,CUST-1054,2025-09-06,South Indian,452.14,25,4.3,UrbanRider Co.,On Time,Hyderabad,3.63,28
+ORD-10354,REST-023,Madras Cafe,CUST-1145,2025-12-06,South Indian,292.9,29,4.6,UrbanRider Co.,Delayed,Pune,2.66,26
+ORD-10125,REST-019,Noodle & Wok Express,CUST-1109,2025-07-08,Chinese,314.6,46,3.3,ZipRoute Partners,Delayed,Hyderabad,4.06,28
+ORD-10382,REST-003,Wok Street Asia,CUST-1086,2025-10-02,Chinese,551.02,44,3.8,ZipRoute Partners,Delayed,Bengaluru,4.86,31
+ORD-11023,REST-014,The Pasta Bowl,CUST-1003,2025-04-30,Italian,523.21,33,4.1,UrbanRider Co.,Delayed,Delhi,3.35,27
+ORD-10071,REST-010,Sweet Cravings Bakery,CUST-1102,2025-09-15,Desserts & Beverages,274.82,35,4.1,FlashDrop Delivery,Delayed,Mumbai,2.46,26
+ORD-11126,REST-005,Green Leaf Bowls,CUST-1046,2025-11-27,Desserts & Beverages,,24,4.2,FlashDrop Delivery,On Time,Bengaluru,2.24,25
+ORD-10705,REST-017,Biryani Blues House,CUST-1054,2025-04-24,South Indian,271.73,24,4.1,ZipRoute Partners,On Time,Hyderabad,3.37,26
+ORD-10942,REST-017,Biryani Blues House,CUST-1099,2025-03-27,South Indian,412.31,94,2.2,,Delayed,Hyderabad,8.5,27
+ORD-10989,REST-009,Momo Junction,CUST-1077,2025-06-02,Fast Food,287.01,41,2.5,FlashDrop Delivery,Delayed,Mumbai,4.41,27
+ORD-10571,REST-012,Punjabi Dhaba Express,CUST-1118,2025-02-22,North Indian,361.6,40,4.3,QuickWheel Logistics,Delayed,Delhi,4.78,31
+ORD-10893,REST-006,Urban Tandoor,CUST-1112,2025-05-13,North Indian,531.03,34,4.6,MetroDash Express,Delayed,Mumbai,4.21,27
+ORD-10576,REST-012,Punjabi Dhaba Express,CUST-1073,2025-11-22,North Indian,537.89,27,4.3,FlashDrop Delivery,Delayed,Delhi,2.07,23
+ORD-10586,REST-016,Hyderabadi Zaika,CUST-1004,2025-02-24,North Indian,537.16,14,-1.0,SwiftBite Fleet,On Time,Hyderabad,2.99,26
+ORD-11484,REST-011,Royal Mughlai Darbar,CUST-1018,2025-05-29,North Indian,623.12,28,,SwiftBite Fleet,On Time,Delhi,8.96,38
+ORD-11175,REST-018,Chettinad Mess,CUST-1144,2025-04-10,South Indian,283.53,35,3.9,FlashDrop Delivery,On Time,Hyderabad,8.55,38
+ORD-10622,REST-001,Spice Garden Kitchen,CUST-1111,2025-03-16,North Indian,385.4,32,4.3,SwiftBite Fleet,Delayed,Bengaluru,4.23,29
+ORD-10670,REST-008,Coastal Spice,CUST-1077,2025-01-03,South Indian,372.03,43,4.0,MetroDash Express,Delayed,Mumbai,,35
+ORD-11075,REST-001,Spice Garden Kitchen,CUST-1086,2025-11-24,North Indian,454.54,38,4.9,QuickWheel Logistics,On Time,Bengaluru,10.71,43
+ORD-11306,REST-018,Chettinad Mess,CUST-1014,2025-10-25,South Indian,294.12,25,4.2,FlashDrop Delivery,On Time,Hyderabad,2.95,25
+ORD-11199,REST-010,Sweet Cravings Bakery,CUST-1077,2025-12-07,Desserts & Beverages,396.32,47,5.0,ZipRoute Partners,Delayed,Mumbai,11.97,45
+ORD-11081,REST-007,Bella Napoli Pizza,CUST-1107,2025-05-18,Italian,842.96,53,4.2,MetroDash Express,Delayed,Mumbai,7.85,38
+ORD-10614,REST-016,Hyderabadi Zaika,CUST-1069,2025-03-29,North Indian,318.54,31,4.6,UrbanRider Co.,On Time,Hyderabad,7.28,38
+ORD-10494,REST-006,Urban Tandoor,CUST-1112,2025-06-08,North Indian,313.0,38,4.3,SwiftBite Fleet,Delayed,Mumbai,5.76,34
+ORD-10355,REST-012,Punjabi Dhaba Express,CUST-1018,2025-08-01,North Indian,226.41,29,4.1,FlashDrop Delivery,On Time,Delhi,5.18,31
+ORD-10262,REST-007,Bella Napoli Pizza,CUST-1057,2025-02-17,Italian,612.08,38,4.1,MetroDash Express,Delayed,Mumbai,7.07,36
+ORD-10060,REST-004,Burger Craft Co.,CUST-1046,2025-12-02,Fast Food,436.06,44,2.4,MetroDash Express,Delayed,Bengaluru,6.03,33
+ORD-10598,REST-013,Dragonfly Kitchen,CUST-1103,2025-08-31,Chinese,416.49,38,3.6,SwiftBite Fleet,Delayed,Delhi,3.12,28
+ORD-11465,REST-006,Urban Tandoor,CUST-1142,2025-07-10,North Indian,850.73,24,4.5,FlashDrop Delivery,On Time,Mumbai,2.45,26
+ORD-10979,REST-004,Burger Craft Co.,CUST-1021,2025-01-27,Fast Food,467.65,42,,SwiftBite Fleet,Delayed,Bengaluru,4.3,27
+ORD-10260,REST-003,Wok Street Asia,CUST-1066,2025-11-13,Chinese,419.72,31,Invalid,ZipRoute Partners,Delayed,Bengaluru,1.75,22
+ORD-10839,REST-020,Chai & Snacks Hub,CUST-1074,2025-08-31,Desserts & Beverages,214.75,36,,QuickWheel Logistics,Delayed,Hyderabad,5.01,29
+ORD-11032,REST-002,Dosa Plaza Express,CUST-1071,2025-08-07,South Indian,211.87,34,4.8,SwiftBite Fleet,On Time,Bengaluru,8.64,38
+ORD-11422,REST-005,Green Leaf Bowls,CUST-1026,2025-05-26,Desserts & Beverages,300.55,32,4.1,ZipRoute Partners,Delayed,Bengaluru,4.41,27
+ORD-10772,REST-022,Crust & Crumb,CUST-1135,2025-08-12,Italian,348.61,21,4.4,SwiftBite Fleet,On Time,Pune,3.74,27
+ORD-10721,REST-020,Chai & Snacks Hub,CUST-1149,2025-05-14,Desserts & Beverages,179.21,33,4.8,FlashDrop Delivery,On Time,Hyderabad,9.06,38
+ORD-10052,REST-016,Hyderabadi Zaika,CUST-1064,2025-06-07,North Indian,383.49,14,4.7,UrbanRider Co.,On Time,Hyderabad,2.81,22
+ORD-11052,REST-017,Biryani Blues House,CUST-1149,2025-03-12,South Indian,227.63,46,4.4,QuickWheel Logistics,Delayed,Hyderabad,5.82,32
+ORD-10345,REST-008,Coastal Spice,CUST-1117,2025-12-20,South Indian,542.86,35,3.9,FlashDrop Delivery,Delayed,Mumbai,5.11,32
+ORD-10725,REST-017,Biryani Blues House,CUST-1099,2025-01-24,South Indian,690.48,37,4.9,ZipRoute Partners,Delayed,Hyderabad,4.89,31
+ORD-10304,REST-003,Wok Street Asia,CUST-1116,2025-09-02,Chinese,367.44,40,3.9,SwiftBite Fleet,On Time,Bengaluru,9.27,41
+ORD-10757,REST-020,Chai & Snacks Hub,CUST-1089,2025-07-14,Desserts & Beverages,,29,3.9,QuickWheel Logistics,Delayed,Hyderabad,2.88,25
+ORD-10024,REST-020,Chai & Snacks Hub,CUST-1004,2025-10-09,Desserts & Beverages,172.57,30,4.7,ZipRoute Partners,On Time,Hyderabad,4.76,30
+ORD-10592,REST-018,Chettinad Mess,CUST-1044,2025-01-12,South Indian,394.61,35,3.8,QuickWheel Logistics,Delayed,Hyderabad,2.7,28
+ORD-10889,REST-015,Kebab Factory,CUST-1138,2025-03-16,Fast Food,469.89,44,2.9,ZipRoute Partners,Delayed,Delhi,3.39,27
+ORD-10465,REST-014,The Pasta Bowl,CUST-1003,2025-01-27,Italian,317.87,31,4.4,FlashDrop Delivery,On Time,Delhi,6.04,31
+ORD-11098,REST-022,Crust & Crumb,CUST-1035,2025-08-10,Italian,537.79,23,4.0,UrbanRider Co.,On Time,Pune,4.65,30
+ORD-11135,REST-011,Royal Mughlai Darbar,CUST-1003,2025-12-27,North Indian,265.92,34,4.8,QuickWheel Logistics,On Time,Delhi,6.29,34
+ORD-10454,REST-012,Punjabi Dhaba Express,CUST-1108,2025-01-03,North Indian,409.81,34,4.3,UrbanRider Co.,Delayed,Delhi,5.38,30
+ORD-10169,REST-019,Noodle & Wok Express,CUST-1029,2025-04-15,Chinese,185.13,24,3.8,MetroDash Express,On Time,Hyderabad,4.87,31
+ORD-10859,REST-007,Bella Napoli Pizza,CUST-1067,2025-09-27,Italian,558.43,37,3.8,MetroDash Express,Delayed,Mumbai,3.22,25
+ORD-10755,REST-008,Coastal Spice,CUST-1012,2025-11-03,South Indian,265.23,50,4.4,QuickWheel Logistics,Delayed,Mumbai,11.68,45
+ORD-11166,REST-021,Saffron Curry Point,CUST-1050,2025-03-30,North Indian,528.18,29,4.6,MetroDash Express,On Time,Pune,3.67,29
+ORD-10362,REST-014,The Pasta Bowl,CUST-1118,2025-04-22,Italian,547.06,34,,UrbanRider Co.,On Time,Delhi,7.67,38
+ORD-10238,REST-007,Bella Napoli Pizza,CUST-1102,2025-10-24,Italian,717.44,37,4.3,FlashDrop Delivery,Delayed,Mumbai,5.62,31
+ORD-11266,REST-011,Royal Mughlai Darbar,CUST-1063,2025-02-28,North Indian,758.28,31,4.7,MetroDash Express,Delayed,Delhi,2.89,27
+ORD-10793,REST-005,Green Leaf Bowls,CUST-1126,2025-08-19,Desserts & Beverages,337.86,24,4.4,ZipRoute Partners,On Time,Bengaluru,3.77,29
+ORD-10439,REST-014,The Pasta Bowl,CUST-1098,2025-06-23,Italian,359.17,27,4.7,MetroDash Express,On Time,Delhi,7.22,33
+ORD-11393,REST-001,Spice Garden Kitchen,CUST-1121,2025-02-07,North Indian,386.97,32,5.0,FlashDrop Delivery,On Time,Bengaluru,6.46,34
+ORD-10100,REST-002,Dosa Plaza Express,CUST-1061,2025-04-27,South Indian,219.4,20,4.5,SwiftBite Fleet,On Time,Bengaluru,3.62,24
+ORD-11371,REST-017,Biryani Blues House,CUST-1004,2025-10-01,South Indian,552.76,19,4.6,SwiftBite Fleet,On Time,Hyderabad,5.09,31
+ORD-10830,REST-010,Sweet Cravings Bakery,CUST-1002,2025-12-31,Desserts & Beverages,145.86,19,4.6,SwiftBite Fleet,On Time,Mumbai,1.84,27
+ORD-10608,REST-004,Burger Craft Co.,CUST-1036,2025-05-20,Fast Food,243.28,39,2.9,FlashDrop Delivery,Delayed,Bengaluru,1.81,21
+ORD-10068,REST-012,Punjabi Dhaba Express,CUST-1048,2025-06-07,North Indian,449.09,25,4.5,FlashDrop Delivery,On Time,Delhi,3.31,25
+ORD-11115,REST-001,Spice Garden Kitchen,CUST-1111,2025-08-10,North Indian,777.04,44,4.3,SwiftBite Fleet,Delayed,Bengaluru,8.12,40
+ORD-10248,REST-016,Hyderabadi Zaika,CUST-1139,2025-10-14,North Indian,511.37,19,5.0,UrbanRider Co.,On Time,Hyderabad,2.88,25
+ORD-10136,REST-007,Bella Napoli Pizza,CUST-1137,2025-03-20,Italian,285.96,20,3.8,UrbanRider Co.,On Time,Mumbai,4.2,24
+ORD-11233,REST-007,Bella Napoli Pizza,CUST-1107,2025-02-22,Italian,630.92,23,,SwiftBite Fleet,On Time,Mumbai,2.73,24
+ORD-10652,REST-008,Coastal Spice,CUST-1127,2025-03-01,South Indian,382.9,43,3.5,SwiftBite Fleet,Delayed,Mumbai,1.4,23
+ORD-10844,REST-011,Royal Mughlai Darbar,CUST-1038,2025-04-15,North Indian,449.41,29,4.3,MetroDash Express,On Time,Delhi,5.93,35
+ORD-11373,REST-002,Dosa Plaza Express,CUST-1076,2025-06-15,South Indian,233.01,44,4.3,UrbanRider Co.,Delayed,Bengaluru,4.49,29
+ORD-10395,REST-023,Madras Cafe,CUST-1140,2025-09-24,South Indian,290.38,29,4.5,UrbanRider Co.,On Time,Pune,9.35,41
+ORD-10124,REST-011,Royal Mughlai Darbar,CUST-1033,2025-09-15,North Indian,750.75,14,4.9,SwiftBite Fleet,On Time,Delhi,2.37,22
+ORD-11331,REST-003,Wok Street Asia,CUST-1041,2025-10-02,Chinese,542.2,21,5.8,FlashDrop Delivery,On Time,Bengaluru,3.87,27
+ORD-10817,REST-001,Spice Garden Kitchen,CUST-1101,2025-03-10,North Indian,688.71,30,4.3,MetroDash Express,Delayed,Bengaluru,3.7,26
+ORD-10426,REST-016,Hyderabadi Zaika,CUST-1114,2025-06-03,North Indian,375.09,18,4.7,MetroDash Express,On Time,Hyderabad,4.42,29
+ORD-11221,REST-019,Noodle & Wok Express,CUST-1124,2025-01-14,Chinese,437.03,29,3.5,MetroDash Express,Delayed,Hyderabad,4.02,26
+ORD-10644,REST-004,Burger Craft Co.,CUST-1111,2025-02-02,Fast Food,312.61,50,3.1,FlashDrop Delivery,Delayed,Bengaluru,8.65,39
+ORD-10768,REST-025,Tandoori Flames,CUST-1080,2025-05-10,North Indian,447.79,53,3.2,FlashDrop Delivery,Delayed,Pune,9.0,39
+ORD-10661,REST-025,Tandoori Flames,CUST-1120,2025-05-30,North Indian,340.96,38,4.1,UrbanRider Co.,Delayed,Pune,5.06,30
+ORD-11150,REST-016,Hyderabadi Zaika,CUST-1129,2025-10-14,North Indian,494.42,23,4.6,ZipRoute Partners,Delayed,Hyderabad,1.9,22
+ORD-11264,REST-010,Sweet Cravings Bakery,CUST-1117,2025-08-15,Desserts & Beverages,225.05,47,4.6,ZipRoute Partners,Delayed,Mumbai,9.47,40
+ORD-10240,REST-002,Dosa Plaza Express,CUST-1076,2025-04-10,South Indian,303.75,35,4.7,UrbanRider Co.,Delayed,Bengaluru,7.0,33
+ORD-11403,REST-024,Taco Fiesta,CUST-1120,2025-04-23,Fast Food,364.33,28,3.9,FlashDrop Delivery,Delayed,Pune,3.99,27
+ORD-10414,REST-023,Madras Cafe,CUST-1030,2025-02-19,South Indian,215.05,18,4.5,FlashDrop Delivery,On Time,Pune,2.71,23
+ORD-10510,REST-021,Saffron Curry Point,CUST-1145,2025-11-22,North Indian,383.89,33,4.5,QuickWheel Logistics,Delayed,Pune,3.9,26
+ORD-10968,REST-017,Biryani Blues House,CUST-1004,2025-02-22,South Indian,498.59,24,5.0,MetroDash Express,On Time,Hyderabad,5.3,31
+ORD-11108,REST-002,Dosa Plaza Express,CUST-1076,2025-02-04,South Indian,304.26,27,5.0,MetroDash Express,On Time,Bengaluru,4.72,28
+ORD-10535,REST-017,Biryani Blues House,CUST-1034,2025-03-26,South Indian,304.78,34,Not given,QuickWheel Logistics,Delayed,Hyderabad,4.49,28
+ORD-11328,REST-002,Dosa Plaza Express,CUST-1096,2025-07-17,South Indian,277.01,17,4.4,FlashDrop Delivery,On Time,Bengaluru,2.99,24
+ORD-10030,REST-002,Dosa Plaza Express,CUST-1026,2025-01-21,South Indian,263.87,34,4.6,MetroDash Express,Delayed,Bengaluru,6.1,33
+ORD-11034,REST-013,Dragonfly Kitchen,CUST-1083,2025-08-04,Chinese,370.59,23,4.0,MetroDash Express,On Time,Delhi,2.93,24
+ORD-10343,REST-005,Green Leaf Bowls,CUST-1066,2025-01-25,Desserts & Beverages,392.93,41,4.1,FlashDrop Delivery,Delayed,Bengaluru,7.48,34
+ORD-11055,REST-020,Chai & Snacks Hub,CUST-1114,2025-03-30,Desserts & Beverages,214.6,26,4.2,FlashDrop Delivery,Delayed,Hyderabad,2.52,24
+ORD-11491,REST-005,Green Leaf Bowls,CUST-1036,2025-12-13,Desserts & Beverages,304.3,35,4.0,FlashDrop Delivery,Delayed,Bengaluru,6.52,32
+ORD-10066,REST-020,Chai & Snacks Hub,CUST-1069,2025-02-13,Desserts & Beverages,275.71,43,4.1,FlashDrop Delivery,On Time,Hyderabad,12.84,48
+ORD-11145,REST-010,Sweet Cravings Bakery,CUST-1112,2025-12-23,Desserts & Beverages,228.18,35,4.8,UrbanRider Co.,On Time,Mumbai,6.06,36
+ORD-10890,REST-016,Hyderabadi Zaika,CUST-1139,2025-10-29,North Indian,464.71,30,4.8,FlashDrop Delivery,On Time,Hyderabad,7.14,36
+ORD-11179,REST-020,Chai & Snacks Hub,CUST-1024,2025-01-13,Desserts & Beverages,120.0,25,4.4,ZipRoute Partners,On Time,Hyderabad,2.42,25
+ORD-11095,REST-018,Chettinad Mess,CUST-1084,2025-01-15,South Indian,328.8,23,3.7,MetroDash Express,On Time,Hyderabad,6.26,33
+ORD-11178,REST-023,Madras Cafe,CUST-1095,2025-09-20,South Indian,153.89,21,4.9,MetroDash Express,On Time,Pune,1.73,22
+ORD-10142,REST-014,The Pasta Bowl,CUST-1113,2025-04-09,Italian,729.48,35,,ZipRoute Partners,Delayed,Delhi,2.81,26
+ORD-10655,REST-001,Spice Garden Kitchen,CUST-1061,2025-12-15,North Indian,424.6,36,4.9,QuickWheel Logistics,On Time,Bengaluru,8.33,36
+ORD-11109,REST-010,Sweet Cravings Bakery,CUST-1137,2025-02-10,Desserts & Beverages,341.34,27,,FlashDrop Delivery,Delayed,Mumbai,3.37,26
+ORD-11432,REST-010,Sweet Cravings Bakery,CUST-1007,2025-11-17,Desserts & Beverages,303.35,27,4.8,SwiftBite Fleet,Delayed,Mumbai,3.77,25
+ORD-10728,REST-015,Kebab Factory,CUST-1118,2025-10-25,Fast Food,161.15,40,3.1,FlashDrop Delivery,Delayed,Delhi,3.64,27
+ORD-10276,REST-023,Madras Cafe,CUST-1070,2025-12-04,South Indian,243.63,14,4.8,SwiftBite Fleet,On Time,Pune,6.48,34
+ORD-10406,REST-019,Noodle & Wok Express,CUST-1134,2025-11-08,Chinese,337.53,39,3.7,FlashDrop Delivery,Delayed,Hyderabad,6.64,36
+ORD-11044,REST-021,Saffron Curry Point,CUST-1020,2025-07-27,North Indian,134.85,32,4.7,MetroDash Express,Delayed,Pune,5.2,30
+ORD-11201,REST-014,The Pasta Bowl,CUST-1038,2025-12-04,Italian,674.95,34,4.6,FlashDrop Delivery,Delayed,Delhi,6.05,33
+ORD-10630,REST-012,Punjabi Dhaba Express,CUST-1063,2025-01-21,North Indian,599.46,38,3.6,MetroDash Express,Delayed,Delhi,9.0,33
+ORD-11143,REST-008,Coastal Spice,CUST-1082,2025-12-28,South Indian,642.55,24,3.9,QuickWheel Logistics,Delayed,Mumbai,2.3,23
+ORD-11048,REST-006,Urban Tandoor,CUST-1102,2025-01-30,North Indian,338.47,34,4.6,ZipRoute Partners,Delayed,Mumbai,5.09,30
+ORD-10932,REST-013,Dragonfly Kitchen,CUST-1118,2025-12-19,Chinese,473.46,37,3.9,UrbanRider Co.,Delayed,Delhi,5.02,29
+ORD-11014,REST-014,The Pasta Bowl,CUST-1033,2025-05-31,Italian,324.86,34,4.4,FlashDrop Delivery,On Time,Delhi,7.46,37
+ORD-10045,REST-023,Madras Cafe,CUST-1130,2025-04-03,South Indian,263.56,18,4.5,SwiftBite Fleet,On Time,Pune,4.21,29
+ORD-11281,REST-014,The Pasta Bowl,CUST-1063,2025-11-02,Italian,688.39,43,4.5,ZipRoute Partners,Delayed,Delhi,5.66,33
+ORD-10271,REST-005,Green Leaf Bowls,CUST-1021,2025-12-13,Desserts & Beverages,207.31,43,4.1,QuickWheel Logistics,Delayed,Bengaluru,4.63,27
+ORD-10887,REST-018,Chettinad Mess,CUST-1034,2025-01-11,South Indian,227.29,32,4.1,ZipRoute Partners,Delayed,Hyderabad,4.26,27
+ORD-10966,REST-010,Sweet Cravings Bakery,CUST-1112,2025-10-09,Desserts & Beverages,293.71,37,4.9,UrbanRider Co.,Delayed,Mumbai,4.84,31
+ORD-10116,REST-016,Hyderabadi Zaika,CUST-1009,2025-12-24,North Indian,439.83,19,5.0,MetroDash Express,On Time,Hyderabad,5.25,31
+ORD-10812,REST-003,Wok Street Asia,CUST-1076,2025-04-19,Chinese,459.01,22,4.5,MetroDash Express,Delayed,Bengaluru,1.06,21
+ORD-11008,REST-011,Royal Mughlai Darbar,CUST-1048,2025-01-12,North Indian,303.29,108,2.2,QuickWheel Logistics,Delayed,Delhi,9.89,43
+ORD-11478,REST-010,Sweet Cravings Bakery,CUST-1117,2025-10-12,Desserts & Beverages,243.79,24,5.0,QuickWheel Logistics,On Time,Mumbai,4.55,27
+ORD-10530,REST-004,Burger Craft Co.,CUST-1111,2025-03-19,Fast Food,413.14,38,3.3,ZipRoute Partners,Delayed,Bengaluru,1.12,21
+ORD-10434,REST-011,Royal Mughlai Darbar,CUST-1013,2025-12-17,North Indian,740.31,28,4.5,SwiftBite Fleet,On Time,Delhi,5.54,33
+ORD-10417,REST-014,The Pasta Bowl,CUST-1033,2025-06-15,Italian,916.31,34,4.2,SwiftBite Fleet,Delayed,Delhi,5.49,30
+ORD-10584,REST-022,Crust & Crumb,CUST-1110,2025-04-25,Italian,628.68,44,4.4,UrbanRider Co.,Delayed,Pune,7.74,39
+ORD-10079,REST-001,Spice Garden Kitchen,CUST-1006,2025-01-26,North Indian,327.23,27,4.7,MetroDash Express,Delayed,Bengaluru,2.67,26
+ORD-11238,REST-001,Spice Garden Kitchen,CUST-1026,2025-06-04,North Indian,627.16,28,5.0,MetroDash Express,Delayed,Bengaluru,1.94,23
+ORD-11417,REST-012,Punjabi Dhaba Express,CUST-1068,2025-07-17,North Indian,265.57,31,4.2,MetroDash Express,Delayed,Delhi,4.88,30
+ORD-11053,REST-017,Biryani Blues House,CUST-1134,2025-03-31,South Indian,499.01,15,4.5,UrbanRider Co.,On Time,Hyderabad,2.59,24
+ORD-11085,REST-016,Hyderabadi Zaika,CUST-1144,2025-04-07,North Indian,188.22,27,4.7,FlashDrop Delivery,On Time,Hyderabad,8.63,36
+ORD-10462,REST-022,Crust & Crumb,CUST-1110,2025-03-09,Italian,679.73,30,4.5,UrbanRider Co.,On Time,Pune,5.7,30
+ORD-11047,REST-016,Hyderabadi Zaika,CUST-1029,2025-09-16,North Indian,405.73,18,4.6,UrbanRider Co.,On Time,Hyderabad,3.53,25
+ORD-10016,REST-002,Dosa Plaza Express,CUST-1041,2025-07-07,South Indian,200.82,35,4.3,QuickWheel Logistics,Delayed,Bengaluru,5.91,29
+ORD-10583,REST-004,Burger Craft Co.,CUST-1061,2025-10-21,Fast Food,264.03,56,2.4,QuickWheel Logistics,Delayed,Bengaluru,7.03,34
+ORD-11362,REST-011,Royal Mughlai Darbar,CUST-1118,2025-07-04,North Indian,350.04,30,4.6,MetroDash Express,Delayed,Delhi,4.05,26
+ORD-10176,REST-021,Saffron Curry Point,CUST-1130,2025-01-02,North Indian,392.43,40,4.7,MetroDash Express,Delayed,Pune,8.15,38
+ORD-10994,REST-003,Wok Street Asia,CUST-1051,2025-09-21,Chinese,194.53,52,3.5,ZipRoute Partners,Delayed,Bengaluru,3.42,28
+ORD-11479,REST-015,Kebab Factory,CUST-1088,2025-11-09,Fast Food,485.92,48,3.3,UrbanRider Co.,Delayed,Delhi,3.72,27
+ORD-11390,REST-021,Saffron Curry Point,CUST-1035,2025-10-13,North Indian,329.19,420,4.1,ZipRoute Partners,Delayed,Pune,5.26,30
+ORD-11269,REST-006,Urban Tandoor,CUST-1117,2025-04-01,North Indian,531.97,32,4.4,QuickWheel Logistics,Delayed,Mumbai,5.25,30
+ORD-10544,REST-021,Saffron Curry Point,CUST-1050,2025-12-03,North Indian,310.08,19,4.5,FlashDrop Delivery,On Time,Pune,1.7,23
+ORD-10367,REST-012,Punjabi Dhaba Express,CUST-1083,2025-09-13,North Indian,507.2,47,4.0,ZipRoute Partners,Delayed,Delhi,9.33,42
+ORD-11174,REST-007,Bella Napoli Pizza,CUST-1107,2025-03-07,Italian,560.93,32,4.0,SwiftBite Fleet,Delayed,Mumbai,3.38,27
+ORD-10204,REST-008,Coastal Spice,CUST-1142,2025-12-27,South Indian,295.47,41,3.8,QuickWheel Logistics,Delayed,Mumbai,2.74,26
+ORD-10782,REST-019,Noodle & Wok Express,CUST-1054,2025-08-19,Chinese,402.15,40,3.8,ZipRoute Partners,Delayed,Hyderabad,3.95,25
+ORD-11097,REST-018,Chettinad Mess,CUST-1104,2025-04-20,South Indian,264.5,32,4.4,MetroDash Express,On Time,Hyderabad,7.02,32
+ORD-10987,REST-023,Madras Cafe,CUST-1010,2025-12-23,South Indian,261.34,39,4.5,MetroDash Express,On Time,Pune,11.06,44
+ORD-11030,REST-017,Biryani Blues House,CUST-1099,2025-07-21,South Indian,401.12,21,4.1,UrbanRider Co.,On Time,Hyderabad,7.55,33
+ORD-10813,REST-023,Madras Cafe,CUST-1140,2025-09-06,South Indian,337.83,27,4.4,ZipRoute Partners,Delayed,Pune,2.58,24
+ORD-10917,REST-018,Chettinad Mess,CUST-1029,2025-06-06,South Indian,312.79,18,4.4,FlashDrop Delivery,On Time,Hyderabad,4.17,28
+ORD-11043,REST-004,Burger Craft Co.,CUST-1126,2025-08-29,Fast Food,336.91,37,3.1,FlashDrop Delivery,Delayed,Bengaluru,4.34,28
+ORD-10185,REST-005,Green Leaf Bowls,CUST-1051,2025-12-19,Desserts & Beverages,281.66,45,4.9,ZipRoute Partners,Delayed,Bengaluru,7.08,39
+ORD-11435,REST-002,Dosa Plaza Express,CUST-1076,2025-11-09,South Indian,289.25,27,4.7,SwiftBite Fleet,Delayed,Bengaluru,3.88,26
+ORD-10483,REST-008,Coastal Spice,CUST-1097,2025-08-24,South Indian,444.02,54,3.8,MetroDash Express,On Time,Mumbai,15.0,54
+ORD-10057,REST-004,Burger Craft Co.,CUST-1036,2025-02-15,Fast Food,185.77,75,2.6,UrbanRider Co.,Delayed,Bengaluru,15.0,53
+ORD-10999,REST-024,Taco Fiesta,CUST-1120,2025-05-14,Fast Food,391.2,38,,FlashDrop Delivery,Delayed,Pune,6.24,33
+ORD-11197,REST-010,Sweet Cravings Bakery,CUST-1132,2025-10-24,Desserts & Beverages,369.88,45,4.4,SwiftBite Fleet,On Time,Mumbai,12.78,50
+ORD-10421,REST-007,Bella Napoli Pizza,CUST-1077,2025-04-17,Italian,652.45,48,4.2,QuickWheel Logistics,Delayed,Mumbai,6.5,35
+ORD-10044,REST-008,Coastal Spice,CUST-1077,2025-10-23,South Indian,446.64,37,4.2,FlashDrop Delivery,Delayed,Mumbai,4.83,30
+ORD-10951,REST-020,Chai & Snacks Hub,CUST-1119,2025-01-12,Desserts & Beverages,171.37,40,4.2,MetroDash Express,On Time,Hyderabad,8.61,41
+ORD-10440,REST-020,Chai & Snacks Hub,CUST-1039,2025-09-07,Desserts & Beverages,268.76,29,4.4,FlashDrop Delivery,On Time,Hyderabad,5.27,31
+ORD-10692,REST-015,Kebab Factory,CUST-1038,2025-04-06,Fast Food,250.64,37,3.5,QuickWheel Logistics,Delayed,Delhi,5.67,32
+ORD-10599,REST-011,Royal Mughlai Darbar,CUST-1078,2025-12-31,North Indian,541.13,16,4.6,UrbanRider Co.,On Time,Delhi,4.16,29
+ORD-10102,REST-020,Chai & Snacks Hub,CUST-1009,2025-12-13,Desserts & Beverages,132.74,48,4.2,MetroDash Express,On Time,Hyderabad,13.2,48
+ORD-10412,REST-009,Momo Junction,CUST-1032,2025-08-30,Fast Food,268.73,41,3.7,UrbanRider Co.,Delayed,Mumbai,3.58,27
+ORD-11122,REST-023,Madras Cafe,CUST-1010,2025-12-26,South Indian,214.27,33,4.6,ZipRoute Partners,Delayed,Pune,5.22,29
+ORD-10108,REST-020,Chai & Snacks Hub,CUST-1099,2025-10-13,Desserts & Beverages,184.16,24,4.4,UrbanRider Co.,On Time,Hyderabad,5.89,32
+ORD-11118,REST-011,Royal Mughlai Darbar,CUST-1128,2025-08-05,North Indian,697.0,16,5.0,SwiftBite Fleet,On Time,Delhi,2.1,22
+ORD-11229,REST-008,Coastal Spice,CUST-1127,2025-09-16,South Indian,610.66,63,4.1,ZipRoute Partners,Delayed,Mumbai,12.53,45
+ORD-10221,REST-006,Urban Tandoor,CUST-1052,2025-05-31,North Indian,477.79,30,4.5,QuickWheel Logistics,Delayed,Mumbai,3.34,26
+ORD-11305,REST-017,Biryani Blues House,CUST-1129,2025-06-19,South Indian,360.28,15,4.3,FlashDrop Delivery,On Time,Hyderabad,6.14,31
+ORD-11033,REST-021,Saffron Curry Point,CUST-1045,2025-03-21,North Indian,363.0,25,Not given,QuickWheel Logistics,Delayed,Pune,1.91,23
+ORD-10825,REST-024,Taco Fiesta,CUST-1100,2025-09-06,Fast Food,295.96,33,3.7,QuickWheel Logistics,Delayed,Pune,2.02,22
+ORD-10662,REST-021,Saffron Curry Point,CUST-1120,2025-01-11,North Indian,416.69,35,4.5,MetroDash Express,Delayed,Pune,6.44,34
+ORD-11406,REST-006,Urban Tandoor,CUST-1077,2025-07-25,North Indian,639.48,40,4.5,MetroDash Express,Delayed,Mumbai,2.99,26
+ORD-10129,REST-002,Dosa Plaza Express,CUST-1051,2025-03-09,South Indian,219.12,43,4.6,MetroDash Express,Delayed,Bengaluru,8.16,39
+ORD-10333,REST-023,Madras Cafe,CUST-1120,2025-11-25,South Indian,201.21,29,4.7,MetroDash Express,On Time,Pune,10.46,43
+ORD-10298,REST-020,Chai & Snacks Hub,CUST-1049,2025-05-31,Desserts & Beverages,266.39,28,4.3,SwiftBite Fleet,Delayed,Hyderabad,3.99,27
+ORD-11467,REST-003,Wok Street Asia,CUST-1056,2025-10-30,Chinese,344.64,38,4.2,MetroDash Express,On Time,Bengaluru,9.58,40
+ORD-10708,REST-001,Spice Garden Kitchen,CUST-1136,2025-06-12,North Indian,341.51,49,5.0,ZipRoute Partners,Delayed,Bengaluru,11.55,46
+ORD-10366,REST-020,Chai & Snacks Hub,CUST-1049,2025-01-13,Desserts & Beverages,149.23,14,4.3,QuickWheel Logistics,On Time,Hyderabad,1.38,23
+ORD-10245,REST-007,Bella Napoli Pizza,CUST-1097,2025-03-17,Italian,492.38,32,Invalid,QuickWheel Logistics,Delayed,Mumbai,4.21,28
+ORD-10814,REST-006,Urban Tandoor,CUST-1062,2025-11-23,North Indian,581.32,42,4.3,FlashDrop Delivery,Delayed,Mumbai,8.8,38
+ORD-10665,REST-022,Crust & Crumb,CUST-1015,2025-01-13,Italian,120.0,33,4.7,MetroDash Express,Delayed,Pune,6.57,32
+ORD-10850,REST-018,Chettinad Mess,CUST-1019,2025-12-24,South Indian,244.1,43,4.3,QuickWheel Logistics,Delayed,Hyderabad,7.79,34
+ORD-10616,REST-005,Green Leaf Bowls,CUST-1146,2025-01-28,Desserts & Beverages,248.31,25,4.2,QuickWheel Logistics,Delayed,Bengaluru,2.38,24
+ORD-10603,REST-009,Momo Junction,CUST-1052,2025-12-26,Fast Food,144.4,52,2.1,SwiftBite Fleet,Delayed,Mumbai,4.01,27
+ORD-10232,REST-010,Sweet Cravings Bakery,CUST-1062,2025-05-10,Desserts & Beverages,323.75,25,5.0,QuickWheel Logistics,On Time,Mumbai,2.67,25
+ORD-10033,REST-016,Hyderabadi Zaika,CUST-1094,2025-02-21,North Indian,410.82,18,,ZipRoute Partners,On Time,Hyderabad,4.03,30
+ORD-10975,REST-024,Taco Fiesta,CUST-1110,2025-06-06,Fast Food,340.88,38,4.1,MetroDash Express,Delayed,Pune,8.88,37
+ORD-10498,REST-019,Noodle & Wok Express,CUST-1129,2025-10-04,Chinese,323.76,48,3.1,ZipRoute Partners,Delayed,Hyderabad,5.88,36
+ORD-11246,REST-016,Hyderabadi Zaika,CUST-1074,2025-06-25,North Indian,335.46,20,4.7,MetroDash Express,On Time,Hyderabad,3.9,27
+ORD-11301,REST-001,Spice Garden Kitchen,CUST-1106,2025-08-15,North Indian,421.79,22,5.0,UrbanRider Co.,On Time,Bengaluru,2.4,25
+ORD-11317,REST-013,Dragonfly Kitchen,CUST-1088,2025-08-28,Chinese,409.51,39,3.9,MetroDash Express,Delayed,Delhi,5.07,29
+ORD-10352,REST-019,Noodle & Wok Express,CUST-1044,2025-02-23,Chinese,290.39,47,3.0,ZipRoute Partners,Delayed,Hyderabad,5.46,32
+ORD-10495,REST-006,Urban Tandoor,CUST-1147,2025-10-19,North Indian,278.98,24,4.6,UrbanRider Co.,Delayed,Mumbai,1.95,20
+ORD-10964,REST-006,Urban Tandoor,CUST-1057,2025-07-30,North Indian,689.17,37,6.5,ZipRoute Partners,Delayed,Mumbai,5.87,31
+ORD-10539,REST-016,Hyderabadi Zaika,CUST-1099,2025-04-06,North Indian,421.85,38,4.5,ZipRoute Partners,Delayed,Hyderabad,4.57,25
+ORD-11315,REST-002,Dosa Plaza Express,CUST-1111,2025-01-24,South Indian,339.21,38,4.9,FlashDrop Delivery,Delayed,Bengaluru,4.46,32
+ORD-10719,REST-016,Hyderabadi Zaika,CUST-1029,2025-10-15,North Indian,607.59,14,4.8,QuickWheel Logistics,On Time,Hyderabad,2.52,22
+ORD-10164,REST-010,Sweet Cravings Bakery,CUST-1087,2025-11-01,Desserts & Beverages,156.57,26,0.0,QuickWheel Logistics,On Time,Mumbai,4.79,27
+ORD-10910,REST-008,Coastal Spice,CUST-1147,2025-07-29,South Indian,460.4,40,4.2,MetroDash Express,Delayed,Mumbai,6.33,31
+ORD-10501,REST-021,Saffron Curry Point,CUST-1115,2025-09-15,North Indian,416.78,26,4.3,FlashDrop Delivery,On Time,Pune,5.29,31
+ORD-10307,REST-018,Chettinad Mess,CUST-1119,2025-03-05,South Indian,249.14,26,3.7,MetroDash Express,On Time,Hyderabad,4.24,27
+ORD-10669,REST-010,Sweet Cravings Bakery,CUST-1102,2025-11-18,Desserts & Beverages,188.3,19,4.6,SwiftBite Fleet,On Time,Mumbai,4.69,28
+ORD-10673,REST-010,Sweet Cravings Bakery,CUST-1142,2025-06-12,Desserts & Beverages,234.69,20,4.5,MetroDash Express,On Time,Mumbai,1.65,23
+ORD-10602,REST-022,Crust & Crumb,CUST-1080,2025-03-06,Italian,398.27,29,4.5,QuickWheel Logistics,On Time,Pune,4.04,30
+ORD-11028,REST-012,Punjabi Dhaba Express,CUST-1073,2025-07-03,North Indian,415.52,40,,FlashDrop Delivery,Delayed,Delhi,4.31,28
+ORD-11176,REST-020,Chai & Snacks Hub,CUST-1089,2025-11-03,Desserts & Beverages,216.69,14,,SwiftBite Fleet,On Time,Hyderabad,3.86,30
+ORD-11217,REST-010,Sweet Cravings Bakery,CUST-1007,2025-09-14,Desserts & Beverages,213.62,50,4.6,QuickWheel Logistics,Delayed,Mumbai,5.07,32
+ORD-11089,REST-006,Urban Tandoor,CUST-1002,2025-07-30,North Indian,637.98,17,4.4,UrbanRider Co.,On Time,Mumbai,4.82,28
+ORD-10193,REST-021,Saffron Curry Point,CUST-1115,2025-10-20,North Indian,244.46,25,4.4,UrbanRider Co.,On Time,Pune,4.78,29
+ORD-11214,REST-022,Crust & Crumb,CUST-1070,2025-08-01,Italian,548.03,27,4.1,UrbanRider Co.,Delayed,Pune,1.0,20
+ORD-11102,REST-010,Sweet Cravings Bakery,CUST-1042,2025-03-26,Desserts & Beverages,289.64,24,4.7,FlashDrop Delivery,On Time,Mumbai,3.16,26
+ORD-11090,REST-019,Noodle & Wok Express,CUST-1034,2025-06-21,Chinese,230.53,28,3.6,SwiftBite Fleet,Delayed,Hyderabad,2.12,22
+ORD-10064,REST-009,Momo Junction,CUST-1047,2025-01-10,Fast Food,235.43,37,3.0,MetroDash Express,Delayed,Mumbai,3.15,26
+ORD-10711,REST-015,Kebab Factory,CUST-1078,2025-10-20,Fast Food,479.79,26,3.7,FlashDrop Delivery,Delayed,Delhi,2.79,23
+ORD-10883,REST-011,Royal Mughlai Darbar,CUST-1128,2025-12-25,North Indian,460.69,24,4.9,SwiftBite Fleet,On Time,Delhi,3.66,26
+ORD-10934,REST-016,Hyderabadi Zaika,CUST-1064,2025-03-17,North Indian,641.15,40,5.0,SwiftBite Fleet,Delayed,Hyderabad,7.5,39
+ORD-10947,REST-008,Coastal Spice,CUST-1092,2025-12-25,South Indian,368.65,47,3.7,FlashDrop Delivery,Delayed,Mumbai,6.99,38
+ORD-10915,REST-023,Madras Cafe,CUST-1005,2025-03-07,South Indian,,23,4.9,SwiftBite Fleet,On Time,Pune,3.31,24
+ORD-10275,REST-021,Saffron Curry Point,CUST-1055,2025-03-28,North Indian,485.99,29,4.4,SwiftBite Fleet,Delayed,Pune,3.06,25
+ORD-10619,REST-003,Wok Street Asia,CUST-1116,2025-06-10,Chinese,480.04,39,4.0,ZipRoute Partners,Delayed,Bengaluru,5.3,31
+ORD-11470,REST-013,Dragonfly Kitchen,CUST-1098,2025-04-26,Chinese,437.4,46,3.5,MetroDash Express,Delayed,Delhi,5.91,32
+ORD-10863,REST-010,Sweet Cravings Bakery,CUST-1117,2025-03-26,Desserts & Beverages,120.0,21,4.7,MetroDash Express,On Time,Mumbai,3.48,26
+ORD-10199,REST-002,Dosa Plaza Express,CUST-1061,2025-07-04,South Indian,144.1,37,4.2,UrbanRider Co.,Delayed,Bengaluru,2.55,26
+ORD-10809,REST-001,Spice Garden Kitchen,CUST-1016,2025-10-09,North Indian,543.82,16,4.7,MetroDash Express,On Time,Bengaluru,1.74,22
+ORD-10340,REST-011,Royal Mughlai Darbar,CUST-1073,2025-03-02,North Indian,630.52,31,4.8,UrbanRider Co.,Delayed,Delhi,3.49,26
+ORD-11363,REST-021,Saffron Curry Point,CUST-1080,2025-09-28,North Indian,399.56,28,4.7,ZipRoute Partners,Delayed,Pune,3.22,26
+ORD-11392,REST-013,Dragonfly Kitchen,CUST-1098,2025-04-10,Chinese,393.19,41,3.5,SwiftBite Fleet,Delayed,Delhi,5.16,31
+ORD-10272,REST-020,Chai & Snacks Hub,CUST-1124,2025-02-12,Desserts & Beverages,220.39,34,4.1,ZipRoute Partners,Delayed,Hyderabad,5.48,31
+ORD-10579,REST-025,Tandoori Flames,CUST-1100,2025-04-11,North Indian,365.7,50,4.0,MetroDash Express,Delayed,Pune,13.52,48
+ORD-10219,REST-022,Crust & Crumb,CUST-1105,2025-02-24,Italian,477.84,32,4.1,QuickWheel Logistics,Delayed,Pune,4.07,28
+ORD-10491,REST-025,Tandoori Flames,CUST-1115,2025-04-14,North Indian,481.54,32,4.0,SwiftBite Fleet,On Time,Pune,9.23,39
+ORD-11241,REST-001,Spice Garden Kitchen,CUST-1016,2025-07-03,North Indian,556.2,33,4.6,MetroDash Express,Delayed,Bengaluru,5.2,32
+ORD-10436,REST-006,Urban Tandoor,CUST-1022,2025-12-28,North Indian,486.36,32,4.1,QuickWheel Logistics,On Time,Mumbai,5.61,32
+ORD-10353,REST-003,Wok Street Asia,CUST-1016,2025-02-08,Chinese,487.68,40,3.6,UrbanRider Co.,Delayed,Bengaluru,3.07,26
+ORD-11035,REST-013,Dragonfly Kitchen,CUST-1038,2025-05-14,Chinese,400.6,43,3.8,MetroDash Express,Delayed,Delhi,6.09,34
+ORD-11377,REST-007,Bella Napoli Pizza,CUST-1012,2025-03-03,Italian,301.27,44,4.0,QuickWheel Logistics,Delayed,Mumbai,7.22,35
+ORD-10325,REST-003,Wok Street Asia,CUST-1036,2025-07-13,Chinese,409.87,40,3.1,FlashDrop Delivery,Delayed,Bengaluru,2.22,23
+ORD-10416,REST-005,Green Leaf Bowls,CUST-1041,2025-03-02,Desserts & Beverages,363.99,39,4.3,SwiftBite Fleet,Delayed,Bengaluru,5.49,32
+ORD-10715,REST-019,Noodle & Wok Express,CUST-1044,2025-04-05,Chinese,262.31,38,3.8,FlashDrop Delivery,Delayed,Hyderabad,6.83,34
+ORD-11302,REST-003,Wok Street Asia,CUST-1031,2025-01-05,Chinese,419.34,54,3.7,ZipRoute Partners,Delayed,Bengaluru,8.42,38
+ORD-10552,REST-014,The Pasta Bowl,CUST-1118,2025-11-03,Italian,609.91,14,4.2,SwiftBite Fleet,On Time,Delhi,3.72,27
+ORD-10713,REST-025,Tandoori Flames,CUST-1040,2025-01-18,North Indian,454.37,37,3.7,QuickWheel Logistics,Delayed,Pune,2.8,27
+ORD-10650,REST-015,Kebab Factory,CUST-1118,2025-11-02,Fast Food,550.73,28,3.6,SwiftBite Fleet,Delayed,Delhi,2.59,23
+ORD-10423,REST-007,Bella Napoli Pizza,CUST-1022,2025-06-28,Italian,382.58,41,3.9,UrbanRider Co.,Delayed,Mumbai,1.44,23
+ORD-10290,REST-011,Royal Mughlai Darbar,CUST-1038,2025-10-11,North Indian,709.9,22,4.5,ZipRoute Partners,On Time,Delhi,2.83,25
+ORD-10766,REST-015,Kebab Factory,CUST-1028,2025-11-26,Fast Food,395.03,49,3.0,UrbanRider Co.,Delayed,Delhi,7.72,37
+ORD-10651,REST-009,Momo Junction,CUST-1037,2025-06-25,Fast Food,262.96,96,2.5,QuickWheel Logistics,Delayed,Mumbai,8.5,26
+ORD-10568,REST-009,Momo Junction,CUST-1112,2025-07-27,Fast Food,197.09,50,2.6,ZipRoute Partners,Delayed,Mumbai,4.87,29
+ORD-11180,REST-012,Punjabi Dhaba Express,CUST-1058,2025-07-05,North Indian,292.78,65,3.8,ZipRoute Partners,Delayed,Delhi,11.37,45
+ORD-11346,REST-016,Hyderabadi Zaika,CUST-1024,2025-10-17,North Indian,219.51,19,4.8,UrbanRider Co.,On Time,Hyderabad,0.89,20
+ORD-11005,REST-025,Tandoori Flames,CUST-1020,2025-07-09,North Indian,490.66,29,3.6,QuickWheel Logistics,Delayed,Pune,3.84,28
+ORD-10278,REST-009,Momo Junction,CUST-1122,2025-07-22,Fast Food,188.79,47,3.3,MetroDash Express,Delayed,Mumbai,4.67,28
+ORD-11194,REST-001,Spice Garden Kitchen,CUST-1116,2025-12-09,North Indian,490.96,42,4.2,ZipRoute Partners,Delayed,Bengaluru,6.31,34
+ORD-10637,REST-010,Sweet Cravings Bakery,CUST-1072,2025-09-21,Desserts & Beverages,367.19,52,5.0,SwiftBite Fleet,Delayed,Mumbai,11.82,46
+ORD-10237,REST-013,Dragonfly Kitchen,CUST-1008,2025-04-09,Chinese,469.66,41,4.0,QuickWheel Logistics,Delayed,Delhi,4.6,32
+ORD-10618,REST-005,Green Leaf Bowls,CUST-1146,2025-06-20,Desserts & Beverages,224.55,44,4.6,FlashDrop Delivery,Delayed,Bengaluru,7.3,37
+ORD-11000,REST-002,Dosa Plaza Express,CUST-1006,2025-06-10,South Indian,,45,4.3,ZipRoute Partners,Delayed,Bengaluru,7.61,35
+ORD-11481,REST-023,Madras Cafe,CUST-1035,2025-11-30,South Indian,120.0,31,4.9,MetroDash Express,On Time,Pune,7.05,37
+ORD-10463,REST-002,Dosa Plaza Express,CUST-1081,2025-05-28,South Indian,125.97,60,4.5,MetroDash Express,Delayed,Bengaluru,15.0,53
+ORD-10933,REST-016,Hyderabadi Zaika,CUST-1039,2025-12-21,North Indian,370.37,37,4.8,QuickWheel Logistics,Delayed,Hyderabad,6.88,32
+ORD-10209,REST-006,Urban Tandoor,CUST-1122,2025-10-04,North Indian,783.38,30,4.8,UrbanRider Co.,Delayed,Mumbai,2.22,21
+ORD-10383,REST-016,Hyderabadi Zaika,CUST-1149,2025-08-06,North Indian,671.26,56,5.0,ZipRoute Partners,Delayed,Hyderabad,15.0,55
+ORD-10900,REST-020,Chai & Snacks Hub,CUST-1054,2025-12-06,Desserts & Beverages,218.8,32,4.5,MetroDash Express,Delayed,Hyderabad,5.29,31
+ORD-10381,REST-019,Noodle & Wok Express,CUST-1034,2025-10-11,Chinese,134.87,45,2.7,ZipRoute Partners,Delayed,Hyderabad,6.17,30
+ORD-10059,REST-021,Saffron Curry Point,CUST-1125,2025-02-24,North Indian,439.64,38,4.9,FlashDrop Delivery,On Time,Pune,9.79,44
+ORD-10835,REST-013,Dragonfly Kitchen,CUST-1088,2025-11-25,Chinese,289.96,40,4.1,ZipRoute Partners,On Time,Delhi,9.08,40
+ORD-11024,REST-010,Sweet Cravings Bakery,CUST-1047,2025-09-25,Desserts & Beverages,149.25,17,4.9,FlashDrop Delivery,On Time,Mumbai,4.22,28
+ORD-10433,REST-003,Wok Street Asia,CUST-1006,2025-05-02,Chinese,263.2,37,4.2,QuickWheel Logistics,Delayed,Bengaluru,4.73,29
+ORD-11464,REST-019,Noodle & Wok Express,CUST-1029,2025-11-18,Chinese,377.81,39,3.4,ZipRoute Partners,Delayed,Hyderabad,4.51,30
+ORD-11220,REST-004,Burger Craft Co.,CUST-1061,2025-02-17,Fast Food,342.98,45,3.7,ZipRoute Partners,Delayed,Bengaluru,3.11,25
+ORD-10745,REST-005,Green Leaf Bowls,CUST-1091,2025-05-10,Desserts & Beverages,211.6,30,3.9,MetroDash Express,Delayed,Bengaluru,3.27,25
+ORD-11240,REST-017,Biryani Blues House,CUST-1074,2025-11-07,South Indian,365.19,44,5.0,SwiftBite Fleet,On Time,Hyderabad,13.45,51
+ORD-11086,REST-006,Urban Tandoor,CUST-1097,2025-08-16,North Indian,456.21,40,4.7,UrbanRider Co.,Delayed,Mumbai,6.6,33
+ORD-10074,REST-012,Punjabi Dhaba Express,CUST-1053,2025-05-21,North Indian,409.37,18,4.6,SwiftBite Fleet,On Time,Delhi,2.36,24
+ORD-10612,REST-016,Hyderabadi Zaika,CUST-1104,2025-06-08,North Indian,403.39,35,Not given,FlashDrop Delivery,On Time,Hyderabad,,36
+ORD-10514,REST-009,Momo Junction,CUST-1132,2025-02-21,Fast Food,290.88,59,2.8,QuickWheel Logistics,Delayed,Mumbai,7.44,36
+ORD-11183,REST-008,Coastal Spice,CUST-1052,2025-03-29,South Indian,551.53,29,3.7,MetroDash Express,Delayed,Mumbai,3.36,24
+ORD-10847,REST-011,Royal Mughlai Darbar,CUST-1083,2025-06-25,North Indian,476.4,41,4.7,UrbanRider Co.,Delayed,Delhi,7.08,35
+ORD-10035,REST-017,Biryani Blues House,CUST-1039,2025-12-15,South Indian,595.32,31,4.7,MetroDash Express,On Time,Hyderabad,6.47,35
+ORD-10234,REST-019,Noodle & Wok Express,CUST-1109,2025-04-29,Chinese,181.98,40,3.1,ZipRoute Partners,Delayed,Hyderabad,2.87,27
+ORD-10977,REST-001,Spice Garden Kitchen,CUST-1011,2025-06-18,North Indian,266.99,33,5.0,QuickWheel Logistics,Delayed,Bengaluru,3.29,28
+ORD-10197,REST-017,Biryani Blues House,CUST-1094,2025-06-21,South Indian,714.67,20,4.5,SwiftBite Fleet,On Time,Hyderabad,4.3,30
+ORD-10846,REST-017,Biryani Blues House,CUST-1129,2025-05-09,South Indian,452.76,51,4.5,,Delayed,Hyderabad,10.7,43
+ORD-11347,REST-011,Royal Mughlai Darbar,CUST-1108,2025-05-25,North Indian,496.05,48,,ZipRoute Partners,Delayed,Delhi,7.04,36
+ORD-10082,REST-006,Urban Tandoor,CUST-1137,2025-09-19,North Indian,357.0,45,4.7,QuickWheel Logistics,Delayed,Mumbai,10.06,43
+ORD-11439,REST-006,Urban Tandoor,CUST-1027,2025-10-21,North Indian,477.3,43,4.4,ZipRoute Partners,Delayed,Mumbai,5.13,31
+ORD-10375,REST-014,The Pasta Bowl,CUST-1138,2025-04-05,Italian,502.01,40,3.9,FlashDrop Delivery,Delayed,Delhi,9.14,38
+ORD-11207,REST-018,Chettinad Mess,CUST-1079,2025-11-06,South Indian,353.07,29,4.1,SwiftBite Fleet,On Time,Hyderabad,6.84,34
+ORD-10112,REST-010,Sweet Cravings Bakery,CUST-1112,2025-06-04,Desserts & Beverages,381.5,37,4.6,ZipRoute Partners,Delayed,Mumbai,5.71,32
+ORD-11309,REST-003,Wok Street Asia,CUST-1026,2025-03-21,Chinese,417.15,46,3.5,ZipRoute Partners,Delayed,Bengaluru,7.78,37
+ORD-10811,REST-018,Chettinad Mess,CUST-1109,2025-08-16,South Indian,424.08,32,4.1,SwiftBite Fleet,On Time,Hyderabad,5.8,34
+ORD-11059,REST-025,Tandoori Flames,CUST-1080,2025-07-25,North Indian,534.59,40,3.4,FlashDrop Delivery,Delayed,Pune,3.95,29
+ORD-10744,REST-017,Biryani Blues House,CUST-1044,2025-05-26,South Indian,478.58,32,4.6,QuickWheel Logistics,Delayed,Hyderabad,4.21,28
+ORD-11485,REST-021,Saffron Curry Point,CUST-1125,2025-12-27,North Indian,347.27,41,4.5,QuickWheel Logistics,Delayed,Pune,9.33,39
+ORD-10678,REST-012,Punjabi Dhaba Express,CUST-1143,2025-07-13,North Indian,510.25,34,4.2,FlashDrop Delivery,Delayed,Delhi,6.69,32
+ORD-10311,REST-006,Urban Tandoor,CUST-1112,2025-08-14,North Indian,511.78,83,2.7,MetroDash Express,Delayed,Mumbai,8.5,38
+ORD-10615,REST-016,Hyderabadi Zaika,CUST-1024,2025-01-04,North Indian,512.68,21,5.0,UrbanRider Co.,On Time,Hyderabad,3.38,27
+ORD-10507,REST-005,Green Leaf Bowls,CUST-1146,2025-03-18,Desserts & Beverages,200.15,30,,MetroDash Express,Delayed,Bengaluru,4.66,28
+ORD-10862,REST-016,Hyderabadi Zaika,CUST-1009,2025-12-22,North Indian,531.41,16,5.0,ZipRoute Partners,On Time,Hyderabad,2.9,24
+ORD-10452,REST-013,Dragonfly Kitchen,CUST-1023,2025-01-08,Chinese,400.56,35,3.6,UrbanRider Co.,Delayed,Delhi,4.6,28
+ORD-11138,REST-016,Hyderabadi Zaika,CUST-1089,2025-01-21,North Indian,351.55,25,4.8,QuickWheel Logistics,On Time,Hyderabad,5.5,33
+ORD-10351,REST-015,Kebab Factory,CUST-1103,2025-10-12,Fast Food,397.53,107,2.4,SwiftBite Fleet,Delayed,Delhi,8.5,25
+ORD-10368,REST-017,Biryani Blues House,CUST-1049,2025-02-21,South Indian,449.53,28,4.6,UrbanRider Co.,Delayed,Hyderabad,3.48,25
+ORD-10612,REST-016,Hyderabadi Zaika,CUST-1104,2025-06-08,North Indian,403.39,35,Not given,FlashDrop Delivery,On Time,Hyderabad,,36
+ORD-11050,REST-021,Saffron Curry Point,CUST-1055,2025-05-05,North Indian,455.61,26,4.3,FlashDrop Delivery,On Time,Pune,4.19,28
+ORD-10428,REST-010,Sweet Cravings Bakery,CUST-1082,2025-04-27,Desserts & Beverages,212.33,36,4.4,QuickWheel Logistics,Delayed,Mumbai,4.03,28
+ORD-10359,REST-016,Hyderabadi Zaika,CUST-1004,2025-06-11,North Indian,588.86,14,5.0,UrbanRider Co.,On Time,Hyderabad,2.48,25
+ORD-11314,REST-002,Dosa Plaza Express,CUST-1041,2025-03-08,South Indian,161.04,30,5.0,FlashDrop Delivery,Delayed,Bengaluru,4.78,29
+ORD-11162,REST-005,Green Leaf Bowls,CUST-1026,2025-02-24,Desserts & Beverages,178.72,39,4.3,FlashDrop Delivery,On Time,Bengaluru,10.7,44
+ORD-10998,REST-013,Dragonfly Kitchen,CUST-1118,2025-06-15,Chinese,361.25,109,2.4,QuickWheel Logistics,Delayed,Delhi,10.86,46
+ORD-10949,REST-015,Kebab Factory,CUST-1038,2025-01-26,Fast Food,416.55,44,3.3,FlashDrop Delivery,Delayed,Delhi,6.55,32
+ORD-10561,REST-012,Punjabi Dhaba Express,CUST-1053,2025-07-11,North Indian,259.99,31,4.5,FlashDrop Delivery,Delayed,Delhi,5.71,30
+ORD-11459,REST-011,Royal Mughlai Darbar,CUST-1043,2025-07-06,North Indian,398.41,26,5.0,MetroDash Express,On Time,Delhi,4.39,32
+ORD-10707,REST-006,Urban Tandoor,CUST-1127,2025-12-17,North Indian,602.51,22,4.9,ZipRoute Partners,On Time,Mumbai,1.53,24
+ORD-10786,REST-010,Sweet Cravings Bakery,CUST-1032,2025-06-04,Desserts & Beverages,275.86,19,4.8,SwiftBite Fleet,On Time,Mumbai,4.22,27
+ORD-11026,REST-019,Noodle & Wok Express,CUST-1009,2025-09-27,Chinese,514.57,42,Not given,MetroDash Express,Delayed,Hyderabad,5.94,33
+ORD-10255,REST-004,Burger Craft Co.,CUST-1111,2025-09-22,Fast Food,371.27,47,3.4,QuickWheel Logistics,Delayed,Bengaluru,6.88,36
+ORD-10323,REST-013,Dragonfly Kitchen,CUST-1028,2025-03-02,Chinese,342.12,40,3.1,,Delayed,Delhi,4.43,28
+ORD-11119,REST-020,Chai & Snacks Hub,CUST-1039,2025-09-12,Desserts & Beverages,227.05,42,4.1,ZipRoute Partners,Delayed,Hyderabad,9.65,38
+ORD-11103,REST-019,Noodle & Wok Express,CUST-1039,2025-03-08,Chinese,348.36,39,3.6,UrbanRider Co.,Delayed,Hyderabad,7.06,35
+ORD-10775,REST-016,Hyderabadi Zaika,CUST-1109,2025-10-11,North Indian,239.23,49,4.1,ZipRoute Partners,Delayed,Hyderabad,6.64,35
+ORD-10694,REST-016,Hyderabadi Zaika,CUST-1149,2025-10-05,North Indian,508.27,26,4.6,FlashDrop Delivery,On Time,Hyderabad,4.11,28
+ORD-10562,REST-008,Coastal Spice,CUST-1112,2025-05-08,South Indian,409.52,22,4.3,FlashDrop Delivery,Delayed,Mumbai,2.46,20
+ORD-11236,REST-021,Saffron Curry Point,CUST-1045,2025-03-04,North Indian,411.99,43,4.0,QuickWheel Logistics,Delayed,Pune,7.19,34
+ORD-10472,REST-022,Crust & Crumb,CUST-1115,2025-11-05,Italian,547.46,30,4.5,QuickWheel Logistics,On Time,Pune,6.33,31
+ORD-10888,REST-024,Taco Fiesta,CUST-1025,2025-02-18,Fast Food,187.9,45,3.7,ZipRoute Partners,Delayed,Pune,8.51,36
+ORD-10087,REST-005,Green Leaf Bowls,CUST-1096,2025-09-29,Desserts & Beverages,290.98,61,4.1,ZipRoute Partners,Delayed,Bengaluru,11.39,46
+ORD-11456,REST-006,Urban Tandoor,CUST-1002,2025-03-08,North Indian,538.21,34,4.7,FlashDrop Delivery,Delayed,Mumbai,4.14,29
+ORD-10266,REST-015,Kebab Factory,CUST-1073,2025-09-25,Fast Food,355.46,43,2.6,MetroDash Express,Delayed,Delhi,3.23,27
+ORD-10288,REST-016,Hyderabadi Zaika,CUST-1104,2025-06-14,North Indian,559.26,18,4.8,UrbanRider Co.,On Time,Hyderabad,2.59,26
+ORD-10668,REST-003,Wok Street Asia,CUST-1006,2025-08-18,Chinese,460.23,44,,QuickWheel Logistics,Delayed,Bengaluru,2.88,25
+ORD-10527,REST-007,Bella Napoli Pizza,CUST-1072,2025-09-27,Italian,649.26,42,3.8,UrbanRider Co.,Delayed,Mumbai,5.93,31
+ORD-11157,REST-005,Green Leaf Bowls,CUST-1106,2025-05-05,Desserts & Beverages,276.25,27,4.6,ZipRoute Partners,Delayed,Bengaluru,2.24,23
+ORD-10553,REST-004,Burger Craft Co.,CUST-1136,2025-02-25,Fast Food,362.75,49,2.6,MetroDash Express,Delayed,Bengaluru,2.95,28
+ORD-10635,REST-018,Chettinad Mess,CUST-1119,2025-01-25,South Indian,150.97,34,4.2,ZipRoute Partners,Delayed,Hyderabad,4.76,29
+ORD-10760,REST-018,Chettinad Mess,CUST-1129,2025-08-17,South Indian,400.42,36,4.1,FlashDrop Delivery,On Time,Hyderabad,10.52,43
+ORD-10222,REST-009,Momo Junction,CUST-1127,2025-02-08,Fast Food,245.9,62,2.7,QuickWheel Logistics,Delayed,Mumbai,5.83,32
+ORD-10114,REST-009,Momo Junction,CUST-1122,2025-10-22,Fast Food,221.6,35,2.9,MetroDash Express,Delayed,Mumbai,1.64,20
+ORD-11426,REST-001,Spice Garden Kitchen,CUST-1046,2025-02-15,North Indian,268.56,35,4.1,QuickWheel Logistics,Delayed,Bengaluru,4.58,28
+ORD-11446,REST-012,Punjabi Dhaba Express,CUST-1098,2025-11-07,North Indian,363.02,38,4.3,QuickWheel Logistics,Delayed,Delhi,6.98,33
+ORD-10175,REST-007,Bella Napoli Pizza,CUST-1052,2025-04-12,Italian,635.46,38,4.4,FlashDrop Delivery,Delayed,Mumbai,6.99,35
+ORD-10555,REST-018,Chettinad Mess,CUST-1129,2025-08-11,South Indian,289.87,26,4.1,MetroDash Express,On Time,Hyderabad,6.62,33
+ORD-10384,REST-025,Tandoori Flames,CUST-1040,2025-12-06,North Indian,462.62,31,3.9,FlashDrop Delivery,On Time,Pune,4.98,31
+ORD-11205,REST-016,Hyderabadi Zaika,CUST-1119,2025-11-24,North Indian,574.16,23,4.5,QuickWheel Logistics,Delayed,Hyderabad,2.15,22
+ORD-10019,REST-021,Saffron Curry Point,CUST-1145,2025-12-16,North Indian,,23,4.4,MetroDash Express,On Time,Pune,5.81,32
+ORD-11234,REST-024,Taco Fiesta,CUST-1010,2025-01-25,Fast Food,447.86,50,4.0,MetroDash Express,Delayed,Pune,10.51,43
+ORD-10286,REST-012,Punjabi Dhaba Express,CUST-1043,2025-11-17,North Indian,573.72,51,4.5,MetroDash Express,Delayed,Delhi,10.2,43
+ORD-11186,REST-017,Biryani Blues House,CUST-1094,2025-01-31,South Indian,363.42,31,4.6,MetroDash Express,On Time,Hyderabad,9.39,39
+ORD-10723,REST-007,Bella Napoli Pizza,CUST-1062,2025-02-12,Italian,709.99,55,4.0,UrbanRider Co.,Delayed,Mumbai,10.84,43
+ORD-11226,REST-003,Wok Street Asia,CUST-1131,2025-02-15,Chinese,414.76,47,3.3,ZipRoute Partners,Delayed,Bengaluru,4.08,26
+ORD-10032,REST-021,Saffron Curry Point,CUST-1020,2025-12-07,North Indian,355.87,14,4.6,SwiftBite Fleet,On Time,Pune,1.54,22
+ORD-10572,REST-010,Sweet Cravings Bakery,CUST-1112,2025-08-29,Desserts & Beverages,292.65,48,4.2,ZipRoute Partners,Delayed,Mumbai,7.24,36
+ORD-10211,REST-021,Saffron Curry Point,CUST-1035,2025-02-09,North Indian,343.23,27,3.9,ZipRoute Partners,Delayed,Pune,2.9,22
+ORD-10924,REST-005,Green Leaf Bowls,CUST-1106,2025-04-28,Desserts & Beverages,256.57,35,4.4,ZipRoute Partners,Delayed,Bengaluru,2.53,26
+ORD-11007,REST-007,Bella Napoli Pizza,CUST-1107,2025-02-26,Italian,418.12,27,4.1,QuickWheel Logistics,On Time,Mumbai,5.76,31
+ORD-10482,REST-002,Dosa Plaza Express,CUST-1106,2025-02-27,South Indian,257.91,38,4.4,ZipRoute Partners,Delayed,Bengaluru,4.78,30
+ORD-10842,REST-006,Urban Tandoor,CUST-1042,2025-05-02,North Indian,543.05,29,4.7,UrbanRider Co.,Delayed,Mumbai,2.92,23
+ORD-11107,REST-008,Coastal Spice,CUST-1122,2025-11-17,South Indian,241.82,90,2.0,MetroDash Express,Delayed,Mumbai,8.5,31
+ORD-11079,REST-004,Burger Craft Co.,CUST-1071,2025-02-06,Fast Food,378.92,46,3.0,SwiftBite Fleet,Delayed,Bengaluru,7.0,35
+ORD-11091,REST-001,Spice Garden Kitchen,CUST-1011,2025-08-26,North Indian,605.09,42,3.9,QuickWheel Logistics,Delayed,Bengaluru,3.48,28
+ORD-11437,REST-020,Chai & Snacks Hub,CUST-1019,2025-07-17,Desserts & Beverages,150.22,46,0.0,QuickWheel Logistics,Delayed,Hyderabad,10.96,41
+ORD-10189,REST-019,Noodle & Wok Express,CUST-1084,2025-11-19,Chinese,582.71,28,3.2,MetroDash Express,Delayed,Hyderabad,3.4,27
+ORD-11170,REST-021,Saffron Curry Point,CUST-1145,2025-07-23,North Indian,319.14,26,,ZipRoute Partners,On Time,Pune,6.6,31
+ORD-10974,REST-003,Wok Street Asia,CUST-1086,2025-04-26,Chinese,358.56,41,4.3,MetroDash Express,Delayed,Bengaluru,6.5,33
+ORD-11031,REST-016,Hyderabadi Zaika,CUST-1099,2025-05-17,North Indian,401.89,20,5.0,QuickWheel Logistics,On Time,Hyderabad,2.4,24
+ORD-11428,REST-025,Tandoori Flames,CUST-1055,2025-02-27,North Indian,220.82,22,3.8,SwiftBite Fleet,On Time,Pune,2.68,25
+ORD-11279,REST-010,Sweet Cravings Bakery,CUST-1142,2025-06-22,Desserts & Beverages,237.3,22,4.8,QuickWheel Logistics,On Time,Mumbai,2.74,26
+ORD-10939,REST-007,Bella Napoli Pizza,CUST-1042,2025-03-02,Italian,892.35,44,3.7,UrbanRider Co.,Delayed,Mumbai,7.71,36
+ORD-10084,REST-006,Urban Tandoor,CUST-1012,2025-08-15,North Indian,595.17,37,4.0,UrbanRider Co.,Delayed,Mumbai,1.43,23
+ORD-11114,REST-017,Biryani Blues House,CUST-1064,2025-10-07,South Indian,530.95,17,4.5,SwiftBite Fleet,On Time,Hyderabad,5.5,28
+ORD-10049,REST-001,Spice Garden Kitchen,CUST-1031,2025-09-29,North Indian,375.73,27,4.8,FlashDrop Delivery,On Time,Bengaluru,7.75,36
+ORD-11142,REST-001,Spice Garden Kitchen,CUST-1121,2025-04-19,North Indian,527.97,55,4.9,UrbanRider Co.,On Time,Bengaluru,15.0,55
+ORD-10156,REST-023,Madras Cafe,CUST-1130,2025-01-14,South Indian,218.25,34,4.8,UrbanRider Co.,On Time,Pune,6.07,35
+ORD-10430,REST-015,Kebab Factory,CUST-1038,2025-01-14,Fast Food,636.14,54,3.4,UrbanRider Co.,Delayed,Delhi,12.03,43
+ORD-11168,REST-016,Hyderabadi Zaika,CUST-1084,2025-01-12,North Indian,345.64,14,4.8,MetroDash Express,On Time,Hyderabad,2.35,22
+ORD-10427,REST-010,Sweet Cravings Bakery,CUST-1077,2025-11-02,Desserts & Beverages,393.22,37,5.0,ZipRoute Partners,Delayed,Mumbai,4.51,31
+ORD-11162,REST-005,Green Leaf Bowls,CUST-1026,2025-02-24,Desserts & Beverages,178.72,39,4.3,FlashDrop Delivery,On Time,Bengaluru,10.7,44
+ORD-10840,REST-013,Dragonfly Kitchen,CUST-1043,2025-12-20,Chinese,597.42,29,3.7,MetroDash Express,Delayed,Delhi,4.15,25
+ORD-11260,REST-001,Spice Garden Kitchen,CUST-1131,2025-04-28,North Indian,468.15,18,4.5,FlashDrop Delivery,On Time,Bengaluru,3.55,28
+ORD-10484,REST-001,Spice Garden Kitchen,CUST-1141,2025-11-30,North Indian,656.88,32,5.0,MetroDash Express,On Time,Bengaluru,6.42,36
+ORD-11191,REST-009,Momo Junction,CUST-1017,2025-02-10,Fast Food,450.08,57,2.6,ZipRoute Partners,Delayed,Mumbai,8.25,36
+ORD-10180,REST-007,Bella Napoli Pizza,CUST-1092,2025-04-08,Italian,291.42,49,4.0,MetroDash Express,Delayed,Mumbai,4.9,31
+ORD-10429,REST-009,Momo Junction,CUST-1042,2025-03-21,Fast Food,218.59,59,2.9,FlashDrop Delivery,Delayed,Mumbai,9.92,43
+ORD-11278,REST-011,Royal Mughlai Darbar,CUST-1023,2025-07-01,North Indian,712.89,22,4.7,UrbanRider Co.,On Time,Delhi,6.07,30
+ORD-10480,REST-016,Hyderabadi Zaika,CUST-1009,2025-06-18,North Indian,358.75,37,5.0,QuickWheel Logistics,On Time,Hyderabad,9.23,41
+ORD-10536,REST-022,Crust & Crumb,CUST-1025,2025-08-08,Italian,120.0,29,4.6,ZipRoute Partners,On Time,Pune,4.71,30
+ORD-11112,REST-020,Chai & Snacks Hub,CUST-1064,2025-10-11,Desserts & Beverages,120.0,27,4.6,MetroDash Express,On Time,Hyderabad,3.79,27
+ORD-10364,REST-024,Taco Fiesta,CUST-1075,2025-01-11,Fast Food,350.23,30,3.3,MetroDash Express,Delayed,Pune,3.16,24
+ORD-11206,REST-013,Dragonfly Kitchen,CUST-1148,2025-02-22,Chinese,461.1,46,3.7,QuickWheel Logistics,Delayed,Delhi,5.74,33
+ORD-11228,REST-010,Sweet Cravings Bakery,CUST-1067,2025-10-18,Desserts & Beverages,447.67,31,4.6,UrbanRider Co.,Delayed,Mumbai,0.9,20
+ORD-10347,REST-010,Sweet Cravings Bakery,CUST-1102,2025-07-14,Desserts & Beverages,330.41,23,5.0,SwiftBite Fleet,On Time,Mumbai,7.1,33
+ORD-11436,REST-010,Sweet Cravings Bakery,CUST-1122,2025-12-10,Desserts & Beverages,190.19,22,4.9,FlashDrop Delivery,On Time,Mumbai,2.31,23
+ORD-10479,REST-021,Saffron Curry Point,CUST-1080,2025-04-27,North Indian,395.03,20,4.6,FlashDrop Delivery,On Time,Pune,3.67,26
+ORD-10944,REST-017,Biryani Blues House,CUST-1104,2025-01-19,South Indian,393.93,42,4.6,QuickWheel Logistics,Delayed,Hyderabad,5.51,32
+ORD-10683,REST-002,Dosa Plaza Express,CUST-1036,2025-12-20,South Indian,219.24,104,2.4,FlashDrop Delivery,Delayed,Bengaluru,8.5,37
+ORD-11325,REST-011,Royal Mughlai Darbar,CUST-1133,2025-08-19,North Indian,472.36,48,4.6,QuickWheel Logistics,Delayed,Delhi,9.51,39
+ORD-10611,REST-014,The Pasta Bowl,CUST-1013,2025-07-07,Italian,486.99,43,4.2,MetroDash Express,Delayed,Delhi,9.2,41
+ORD-10589,REST-005,Green Leaf Bowls,CUST-1061,2025-12-09,Desserts & Beverages,350.14,83,3.0,QuickWheel Logistics,Delayed,Bengaluru,8.5,22
+ORD-10894,REST-017,Biryani Blues House,CUST-1084,2025-03-19,South Indian,454.78,23,4.3,FlashDrop Delivery,On Time,Hyderabad,4.33,27
+ORD-10244,REST-019,Noodle & Wok Express,CUST-1064,2025-02-22,Chinese,258.75,37,3.3,FlashDrop Delivery,Delayed,Hyderabad,3.54,27
+ORD-10837,REST-008,Coastal Spice,CUST-1147,2025-11-04,South Indian,447.93,39,3.9,ZipRoute Partners,Delayed,Mumbai,1.71,22
+ORD-10591,REST-018,Chettinad Mess,CUST-1079,2025-03-04,South Indian,205.92,30,3.8,QuickWheel Logistics,Delayed,Hyderabad,2.53,25
+ORD-11253,REST-007,Bella Napoli Pizza,CUST-1072,2025-10-25,Italian,650.11,27,3.6,SwiftBite Fleet,On Time,Mumbai,4.43,28
+ORD-10794,REST-011,Royal Mughlai Darbar,CUST-1058,2025-09-30,North Indian,536.54,38,4.5,FlashDrop Delivery,On Time,Delhi,8.19,39
+ORD-10927,REST-010,Sweet Cravings Bakery,CUST-1007,2025-07-20,Desserts & Beverages,351.74,46,4.8,UrbanRider Co.,Delayed,Mumbai,9.48,40
+ORD-11405,REST-007,Bella Napoli Pizza,CUST-1097,2025-12-10,Italian,531.67,41,4.0,SwiftBite Fleet,Delayed,Mumbai,7.5,32
+ORD-11455,REST-011,Royal Mughlai Darbar,CUST-1053,2025-07-17,North Indian,572.33,31,4.9,MetroDash Express,Delayed,Delhi,3.75,27
+ORD-10567,REST-023,Madras Cafe,CUST-1050,2025-08-22,South Indian,353.25,24,4.5,UrbanRider Co.,On Time,Pune,3.11,25
+ORD-10309,REST-018,Chettinad Mess,CUST-1009,2025-03-26,South Indian,340.36,35,4.3,QuickWheel Logistics,Delayed,Hyderabad,3.07,28
+ORD-10431,REST-002,Dosa Plaza Express,CUST-1136,2025-03-15,South Indian,176.34,16,4.6,MetroDash Express,On Time,Bengaluru,2.0,23
+ORD-10918,REST-010,Sweet Cravings Bakery,CUST-1022,2025-08-12,Desserts & Beverages,458.16,22,5.0,FlashDrop Delivery,On Time,Mumbai,2.41,24
+ORD-10399,REST-022,Crust & Crumb,CUST-1115,2025-03-22,Italian,539.84,39,4.2,MetroDash Express,Delayed,Pune,6.16,34
+ORD-10424,REST-001,Spice Garden Kitchen,CUST-1021,2025-01-08,North Indian,269.74,27,4.7,FlashDrop Delivery,Delayed,Bengaluru,3.52,26
+ORD-10371,REST-023,Madras Cafe,CUST-1130,2025-02-12,South Indian,248.28,25,4.8,SwiftBite Fleet,On Time,Pune,3.89,29
+ORD-10055,REST-013,Dragonfly Kitchen,CUST-1043,2025-05-01,Chinese,547.63,43,,ZipRoute Partners,Delayed,Delhi,2.78,26
+ORD-11133,REST-021,Saffron Curry Point,CUST-1070,2025-07-08,North Indian,668.22,18,4.6,MetroDash Express,On Time,Pune,2.75,26
+ORD-10577,REST-005,Green Leaf Bowls,CUST-1086,2025-12-18,Desserts & Beverages,421.24,26,4.5,ZipRoute Partners,On Time,Bengaluru,3.21,26
+ORD-10590,REST-008,Coastal Spice,CUST-1042,2025-09-21,South Indian,373.31,40,3.8,MetroDash Express,Delayed,Mumbai,6.5,31
+ORD-10313,REST-008,Coastal Spice,CUST-1077,2025-06-08,South Indian,443.09,37,4.6,SwiftBite Fleet,Delayed,Mumbai,7.91,36
+ORD-10959,REST-010,Sweet Cravings Bakery,CUST-1032,2025-08-17,Desserts & Beverages,267.17,25,5.0,MetroDash Express,On Time,Mumbai,,25
+ORD-11381,REST-004,Burger Craft Co.,CUST-1141,2025-08-02,Fast Food,358.37,78,2.7,ZipRoute Partners,Delayed,Bengaluru,12.45,49
+ORD-10110,REST-008,Coastal Spice,CUST-1062,2025-06-26,South Indian,245.7,42,3.7,ZipRoute Partners,Delayed,Mumbai,3.66,27
+ORD-10487,REST-004,Burger Craft Co.,CUST-1101,2025-01-18,Fast Food,510.61,42,3.1,UrbanRider Co.,Delayed,Bengaluru,2.97,25
+ORD-11409,REST-023,Madras Cafe,CUST-1030,2025-01-10,South Indian,286.55,30,4.5,SwiftBite Fleet,On Time,Pune,5.89,32
+ORD-10101,REST-007,Bella Napoli Pizza,CUST-1067,2025-11-14,Italian,643.29,21,4.4,SwiftBite Fleet,On Time,Mumbai,3.11,26
+ORD-10486,REST-012,Punjabi Dhaba Express,CUST-1043,2025-01-08,North Indian,368.2,31,3.8,UrbanRider Co.,Delayed,Delhi,2.71,25
+ORD-10695,REST-013,Dragonfly Kitchen,CUST-1128,2025-05-14,Chinese,585.91,33,3.7,QuickWheel Logistics,Delayed,Delhi,5.09,30
+ORD-11410,REST-008,Coastal Spice,CUST-1072,2025-09-21,South Indian,522.5,50,4.0,SwiftBite Fleet,Delayed,Mumbai,6.05,32
+ORD-10267,REST-004,Burger Craft Co.,CUST-1001,2025-07-26,Fast Food,270.48,40,3.2,MetroDash Express,Delayed,Bengaluru,2.72,24
+ORD-11123,REST-010,Sweet Cravings Bakery,CUST-1117,2025-11-09,Desserts & Beverages,354.8,19,4.9,FlashDrop Delivery,On Time,Mumbai,3.39,24
+ORD-10297,REST-025,Tandoori Flames,CUST-1065,2025-08-02,North Indian,406.23,26,3.6,SwiftBite Fleet,On Time,Pune,4.21,27
+ORD-10549,REST-016,Hyderabadi Zaika,CUST-1049,2025-08-22,North Indian,428.32,32,4.6,UrbanRider Co.,On Time,Hyderabad,9.05,38
+ORD-11321,REST-011,Royal Mughlai Darbar,CUST-1083,2025-12-20,North Indian,287.72,38,4.6,MetroDash Express,On Time,Delhi,10.07,41
+ORD-10866,REST-011,Royal Mughlai Darbar,CUST-1063,2025-11-30,North Indian,383.02,48,4.6,FlashDrop Delivery,Delayed,Delhi,10.82,46
+ORD-10988,REST-025,Tandoori Flames,CUST-1095,2025-07-05,North Indian,428.28,43,3.6,FlashDrop Delivery,On Time,Pune,11.54,46
+ORD-10378,REST-001,Spice Garden Kitchen,CUST-1011,2025-06-22,North Indian,395.52,36,4.1,ZipRoute Partners,Delayed,Bengaluru,3.12,26
+ORD-10287,REST-015,Kebab Factory,CUST-1023,2025-08-03,Fast Food,508.52,48,2.8,QuickWheel Logistics,Delayed,Delhi,1.48,25
+ORD-11474,REST-011,Royal Mughlai Darbar,CUST-1043,2025-06-23,North Indian,638.17,22,4.6,UrbanRider Co.,On Time,Delhi,3.5,28
+ORD-10756,REST-017,Biryani Blues House,CUST-1064,2025-10-12,South Indian,474.0,32,4.6,ZipRoute Partners,Delayed,Hyderabad,4.35,29
+ORD-10127,REST-004,Burger Craft Co.,CUST-1006,2025-11-05,Fast Food,449.05,41,3.1,FlashDrop Delivery,Delayed,Bengaluru,4.01,30
+ORD-10328,REST-003,Wok Street Asia,CUST-1091,2025-08-16,Chinese,555.24,66,3.4,ZipRoute Partners,Delayed,Bengaluru,9.87,41
+ORD-10293,REST-019,Noodle & Wok Express,CUST-1009,2025-10-29,Chinese,482.6,51,4.0,QuickWheel Logistics,Delayed,Hyderabad,10.43,42
+ORD-11019,REST-010,Sweet Cravings Bakery,CUST-1017,2025-08-07,Desserts & Beverages,191.35,21,4.7,MetroDash Express,On Time,Mumbai,5.2,28
+ORD-10753,REST-020,Chai & Snacks Hub,CUST-1109,2025-12-18,Desserts & Beverages,270.65,18,Not given,FlashDrop Delivery,On Time,Hyderabad,3.61,24
+ORD-10585,REST-019,Noodle & Wok Express,CUST-1079,2025-09-07,Chinese,550.39,32,3.4,UrbanRider Co.,Delayed,Hyderabad,3.89,25
+ORD-10356,REST-014,The Pasta Bowl,CUST-1028,2025-01-31,Italian,306.93,17,4.3,SwiftBite Fleet,On Time,Delhi,2.56,24
+ORD-11250,REST-013,Dragonfly Kitchen,CUST-1118,2025-12-13,Chinese,312.38,87,3.4,ZipRoute Partners,Delayed,Delhi,14.08,52
+ORD-10171,REST-012,Punjabi Dhaba Express,CUST-1073,2025-08-06,North Indian,471.82,42,3.8,QuickWheel Logistics,Delayed,Delhi,7.96,40
+ORD-11151,REST-005,Green Leaf Bowls,CUST-1011,2025-12-06,Desserts & Beverages,434.82,44,3.8,QuickWheel Logistics,Delayed,Bengaluru,3.4,26
+ORD-11192,REST-002,Dosa Plaza Express,CUST-1106,2025-04-03,South Indian,198.24,42,4.5,MetroDash Express,Delayed,Bengaluru,7.44,36
+ORD-11489,REST-012,Punjabi Dhaba Express,CUST-1038,2025-09-24,North Indian,323.22,32,3.8,UrbanRider Co.,Delayed,Delhi,3.77,30
+ORD-11300,REST-006,Urban Tandoor,CUST-1142,2025-08-22,North Indian,356.1,37,4.4,SwiftBite Fleet,On Time,Mumbai,7.94,37
+ORD-10210,REST-006,Urban Tandoor,CUST-1112,2025-05-16,North Indian,365.15,25,4.7,SwiftBite Fleet,Delayed,Mumbai,3.56,24
+ORD-10627,REST-007,Bella Napoli Pizza,CUST-1087,2025-09-19,Italian,682.77,46,4.1,FlashDrop Delivery,Delayed,Mumbai,5.51,34
+ORD-10875,REST-009,Momo Junction,CUST-1052,2025-07-03,Fast Food,247.68,35,3.1,SwiftBite Fleet,Delayed,Mumbai,1.99,21
+ORD-10141,REST-014,The Pasta Bowl,CUST-1058,2025-05-13,Italian,523.91,32,4.6,MetroDash Express,Delayed,Delhi,4.58,28
+ORD-11344,REST-011,Royal Mughlai Darbar,CUST-1053,2025-09-12,North Indian,334.8,25,4.6,FlashDrop Delivery,On Time,Delhi,5.49,32
+ORD-11027,REST-025,Tandoori Flames,CUST-1085,2025-03-25,North Indian,339.46,48,3.7,UrbanRider Co.,Delayed,Pune,9.02,42
+ORD-10675,REST-011,Royal Mughlai Darbar,CUST-1083,2025-06-14,North Indian,771.75,51,4.4,QuickWheel Logistics,Delayed,Delhi,7.46,36
+ORD-11218,REST-009,Momo Junction,CUST-1002,2025-02-02,Fast Food,120.0,49,2.4,MetroDash Express,Delayed,Mumbai,3.42,26
+ORD-10712,REST-004,Burger Craft Co.,CUST-1116,2025-10-13,Fast Food,473.78,45,3.3,MetroDash Express,Delayed,Bengaluru,5.81,35
+ORD-11080,REST-002,Dosa Plaza Express,CUST-1061,2025-01-23,South Indian,296.77,27,4.8,FlashDrop Delivery,On Time,Bengaluru,6.29,33
+ORD-10545,REST-005,Green Leaf Bowls,CUST-1031,2025-02-09,Desserts & Beverages,192.64,26,4.2,FlashDrop Delivery,On Time,Bengaluru,,30
+ORD-10200,REST-006,Urban Tandoor,CUST-1022,2025-01-01,North Indian,472.34,22,4.6,SwiftBite Fleet,On Time,Mumbai,5.47,28
+ORD-10926,REST-023,Madras Cafe,CUST-1085,2025-07-31,South Indian,246.27,14,4.6,UrbanRider Co.,On Time,Pune,2.98,26
+ORD-11245,REST-011,Royal Mughlai Darbar,CUST-1123,2025-12-19,North Indian,332.16,25,4.6,SwiftBite Fleet,On Time,Delhi,2.77,25
+ORD-10783,REST-022,Crust & Crumb,CUST-1130,2025-03-15,Italian,337.39,27,4.6,FlashDrop Delivery,Delayed,Pune,3.58,25
+ORD-11383,REST-024,Taco Fiesta,CUST-1130,2025-02-07,Fast Food,208.2,48,3.0,QuickWheel Logistics,Delayed,Pune,7.67,37
+ORD-10523,REST-022,Crust & Crumb,CUST-1025,2025-10-12,Italian,527.79,31,4.8,MetroDash Express,Delayed,Pune,4.41,29
+ORD-10011,REST-008,Coastal Spice,CUST-1102,2025-05-19,South Indian,320.98,30,3.8,UrbanRider Co.,Delayed,Mumbai,1.88,21
+ORD-10148,REST-012,Punjabi Dhaba Express,CUST-1068,2025-03-04,North Indian,495.65,86,2.4,ZipRoute Partners,Delayed,Delhi,8.5,24
+ORD-10747,REST-016,Hyderabadi Zaika,CUST-1014,2025-07-09,North Indian,388.45,17,5.0,ZipRoute Partners,On Time,Hyderabad,0.86,20
+ORD-10283,REST-005,Green Leaf Bowls,CUST-1031,2025-06-04,Desserts & Beverages,219.73,43,3.6,QuickWheel Logistics,Delayed,Bengaluru,5.38,31
+ORD-10299,REST-012,Punjabi Dhaba Express,CUST-1118,2025-07-22,North Indian,524.63,44,4.2,MetroDash Express,Delayed,Delhi,10.56,41
+ORD-10637,REST-010,Sweet Cravings Bakery,CUST-1072,2025-09-21,Desserts & Beverages,367.19,52,5.0,SwiftBite Fleet,Delayed,Mumbai,11.82,46
+ORD-10292,REST-012,Punjabi Dhaba Express,CUST-1048,2025-06-21,North Indian,491.6,33,3.9,UrbanRider Co.,Delayed,Delhi,3.71,26
+ORD-10529,REST-004,Burger Craft Co.,CUST-1001,2025-06-13,Fast Food,360.02,40,3.3,FlashDrop Delivery,Delayed,Bengaluru,5.39,30
+ORD-10620,REST-023,Madras Cafe,CUST-1055,2025-11-08,South Indian,238.54,18,4.7,UrbanRider Co.,On Time,Pune,2.7,25
+ORD-11064,REST-021,Saffron Curry Point,CUST-1015,2025-10-06,North Indian,269.8,23,5.0,SwiftBite Fleet,On Time,Pune,8.33,35
+ORD-11389,REST-019,Noodle & Wok Express,CUST-1004,2025-02-25,Chinese,409.59,26,3.7,MetroDash Express,On Time,Hyderabad,4.93,31
+ORD-11161,REST-022,Crust & Crumb,CUST-1060,2025-06-15,Italian,509.99,47,3.9,ZipRoute Partners,Delayed,Pune,10.85,43
+ORD-10130,REST-010,Sweet Cravings Bakery,CUST-1027,2025-12-24,Desserts & Beverages,287.9,14,4.4,FlashDrop Delivery,On Time,Mumbai,0.99,20
+ORD-10600,REST-022,Crust & Crumb,CUST-1125,2025-06-07,Italian,414.54,57,4.8,SwiftBite Fleet,Delayed,Pune,12.43,48
+ORD-10332,REST-001,Spice Garden Kitchen,CUST-1046,2025-09-01,North Indian,358.99,29,4.7,MetroDash Express,On Time,Bengaluru,4.6,29
+ORD-10324,REST-015,Kebab Factory,CUST-1018,2025-07-27,Fast Food,305.86,52,3.0,MetroDash Express,Delayed,Delhi,7.29,33
+ORD-10706,REST-018,Chettinad Mess,CUST-1124,2025-10-01,South Indian,195.36,22,4.5,UrbanRider Co.,On Time,Hyderabad,3.34,25
+ORD-10515,REST-023,Madras Cafe,CUST-1070,2025-03-16,South Indian,265.9,46,4.6,UrbanRider Co.,On Time,Pune,12.25,47
+ORD-10629,REST-025,Tandoori Flames,CUST-1010,2025-01-15,North Indian,769.41,32,4.1,FlashDrop Delivery,Delayed,Pune,4.4,29
+ORD-10528,REST-015,Kebab Factory,CUST-1013,2025-09-19,Fast Food,375.6,59,2.4,MetroDash Express,Delayed,Delhi,10.92,44
+ORD-10533,REST-014,The Pasta Bowl,CUST-1118,2025-09-19,Italian,682.17,42,4.2,MetroDash Express,Delayed,Delhi,5.19,31
+ORD-11353,REST-014,The Pasta Bowl,CUST-1003,2025-08-27,Italian,457.37,47,4.2,MetroDash Express,Delayed,Delhi,9.8,40
+ORD-11237,REST-016,Hyderabadi Zaika,CUST-1039,2025-12-27,North Indian,421.71,26,4.8,UrbanRider Co.,On Time,Hyderabad,5.59,32
+ORD-10159,REST-011,Royal Mughlai Darbar,CUST-1093,2025-05-25,North Indian,577.92,34,4.3,FlashDrop Delivery,Delayed,Delhi,4.12,28
+ORD-11042,REST-015,Kebab Factory,CUST-1038,2025-04-06,Fast Food,264.94,58,3.3,QuickWheel Logistics,Delayed,Delhi,8.23,39
+ORD-10983,REST-001,Spice Garden Kitchen,CUST-1026,2025-10-02,North Indian,267.25,27,4.2,FlashDrop Delivery,On Time,Bengaluru,4.68,31
+ORD-10196,REST-014,The Pasta Bowl,CUST-1038,2025-08-01,Italian,342.04,47,4.3,MetroDash Express,Delayed,Delhi,11.29,44
+ORD-11272,REST-009,Momo Junction,CUST-1047,2025-04-20,Fast Food,284.0,59,3.4,SwiftBite Fleet,Delayed,Mumbai,12.32,49
+ORD-11337,REST-017,Biryani Blues House,CUST-1139,2025-07-10,South Indian,348.15,14,4.8,FlashDrop Delivery,On Time,Hyderabad,3.33,25
+ORD-10411,REST-023,Madras Cafe,CUST-1040,2025-12-28,South Indian,185.76,19,4.6,SwiftBite Fleet,On Time,Pune,1.99,21
+ORD-10097,REST-003,Wok Street Asia,CUST-1046,2025-09-20,Chinese,330.39,30,4.3,SwiftBite Fleet,Delayed,Bengaluru,2.56,24
+ORD-11068,REST-016,Hyderabadi Zaika,CUST-1094,2025-10-12,North Indian,519.29,30,5.0,QuickWheel Logistics,On Time,Hyderabad,4.11,30
+ORD-10157,REST-025,Tandoori Flames,CUST-1010,2025-01-19,North Indian,482.24,36,4.0,MetroDash Express,Delayed,Pune,4.15,27
+ORD-10420,REST-007,Bella Napoli Pizza,CUST-1052,2025-09-04,Italian,644.48,29,3.9,ZipRoute Partners,Delayed,Mumbai,3.48,26
+ORD-11352,REST-012,Punjabi Dhaba Express,CUST-1118,2025-03-24,North Indian,154.68,28,4.1,UrbanRider Co.,On Time,Delhi,3.35,29
+ORD-10478,REST-005,Green Leaf Bowls,CUST-1061,2025-03-16,Desserts & Beverages,212.17,37,4.7,ZipRoute Partners,Delayed,Bengaluru,3.72,27
+ORD-10632,REST-014,The Pasta Bowl,CUST-1053,2025-02-03,Italian,516.31,17,9.9,ZipRoute Partners,On Time,Delhi,1.32,20
+ORD-10671,REST-009,Momo Junction,CUST-1127,2025-12-18,Fast Food,255.05,35,3.7,MetroDash Express,Delayed,Mumbai,5.37,29
+ORD-11360,REST-006,Urban Tandoor,CUST-1117,2025-09-07,North Indian,375.39,30,4.8,SwiftBite Fleet,Delayed,Mumbai,4.13,29
+ORD-10448,REST-016,Hyderabadi Zaika,CUST-1054,2025-12-01,North Indian,484.55,31,,ZipRoute Partners,Delayed,Hyderabad,3.88,26
+ORD-10179,REST-003,Wok Street Asia,CUST-1061,2025-03-18,Chinese,385.01,40,3.6,QuickWheel Logistics,Delayed,Bengaluru,3.89,28
+ORD-10391,REST-010,Sweet Cravings Bakery,CUST-1022,2025-04-09,Desserts & Beverages,288.86,44,5.0,ZipRoute Partners,Delayed,Mumbai,8.05,37
+ORD-11322,REST-014,The Pasta Bowl,CUST-1148,2025-06-14,Italian,507.2,43,4.2,FlashDrop Delivery,Delayed,Delhi,9.21,40
+ORD-10681,REST-008,Coastal Spice,CUST-1032,2025-06-15,South Indian,300.81,33,3.6,QuickWheel Logistics,Delayed,Mumbai,2.85,25
+ORD-11273,REST-008,Coastal Spice,CUST-1067,2025-12-25,South Indian,252.24,29,3.9,MetroDash Express,Delayed,Mumbai,3.23,24
+ORD-11275,REST-016,Hyderabadi Zaika,CUST-1024,2025-03-11,North Indian,567.71,20,4.9,UrbanRider Co.,On Time,Hyderabad,2.94,24
+ORD-11340,REST-019,Noodle & Wok Express,CUST-1069,2025-03-27,Chinese,315.7,47,3.0,ZipRoute Partners,Delayed,Hyderabad,5.12,28
+ORD-10909,REST-019,Noodle & Wok Express,CUST-1124,2025-09-22,Chinese,421.98,37,3.6,SwiftBite Fleet,Delayed,Hyderabad,8.14,36
+ORD-10901,REST-006,Urban Tandoor,CUST-1082,2025-12-07,North Indian,538.53,25,Not given,MetroDash Express,On Time,Mumbai,1.96,25
+ORD-10818,REST-010,Sweet Cravings Bakery,CUST-1067,2025-07-04,Desserts & Beverages,316.19,34,4.8,UrbanRider Co.,Delayed,Mumbai,5.46,31
+ORD-10789,REST-020,Chai & Snacks Hub,CUST-1144,2025-08-19,Desserts & Beverages,196.77,25,4.7,UrbanRider Co.,On Time,Hyderabad,6.38,35
+ORD-10680,REST-005,Green Leaf Bowls,CUST-1081,2025-06-20,Desserts & Beverages,120.0,34,4.6,QuickWheel Logistics,Delayed,Bengaluru,,23
+ORD-10295,REST-010,Sweet Cravings Bakery,CUST-1142,2025-09-21,Desserts & Beverages,435.6,26,4.8,FlashDrop Delivery,On Time,Mumbai,6.49,32
+ORD-11348,REST-012,Punjabi Dhaba Express,CUST-1083,2025-05-21,North Indian,563.55,33,9.9,ZipRoute Partners,On Time,Delhi,7.08,36
+ORD-10906,REST-010,Sweet Cravings Bakery,CUST-1127,2025-10-12,Desserts & Beverages,292.92,27,4.8,QuickWheel Logistics,On Time,Mumbai,3.0,27
+ORD-10089,REST-023,Madras Cafe,CUST-1015,2025-07-25,South Indian,262.92,14,4.7,FlashDrop Delivery,On Time,Pune,2.39,23
+ORD-11286,REST-025,Tandoori Flames,CUST-1065,2025-06-08,North Indian,465.45,41,4.6,MetroDash Express,Delayed,Pune,6.22,34
+ORD-10967,REST-002,Dosa Plaza Express,CUST-1096,2025-02-04,South Indian,368.94,27,4.4,UrbanRider Co.,Delayed,Bengaluru,2.24,25
+ORD-10597,REST-002,Dosa Plaza Express,CUST-1096,2025-02-12,South Indian,273.69,49,4.2,ZipRoute Partners,Delayed,Bengaluru,,36
+ORD-10855,REST-015,Kebab Factory,CUST-1103,2025-04-06,Fast Food,463.63,50,2.6,ZipRoute Partners,Delayed,Delhi,5.57,31
+ORD-11422,REST-005,Green Leaf Bowls,CUST-1026,2025-05-26,Desserts & Beverages,300.55,32,4.1,ZipRoute Partners,Delayed,Bengaluru,4.41,27
+ORD-10722,REST-007,Bella Napoli Pizza,CUST-1057,2025-10-07,Italian,607.23,43,,SwiftBite Fleet,Delayed,Mumbai,8.42,40
+ORD-11209,REST-007,Bella Napoli Pizza,CUST-1137,2025-10-30,Italian,590.43,31,4.8,UrbanRider Co.,Delayed,Mumbai,4.93,27
+ORD-10291,REST-021,Saffron Curry Point,CUST-1105,2025-05-31,North Indian,504.96,42,4.0,QuickWheel Logistics,Delayed,Pune,8.78,38
+ORD-11453,REST-024,Taco Fiesta,CUST-1095,2025-12-24,Fast Food,193.31,22,4.1,UrbanRider Co.,On Time,Pune,4.41,29
+ORD-11193,REST-001,Spice Garden Kitchen,CUST-1141,2025-03-03,North Indian,567.08,14,4.6,SwiftBite Fleet,On Time,Bengaluru,3.21,23
+ORD-10349,REST-010,Sweet Cravings Bakery,CUST-1037,2025-02-06,Desserts & Beverages,246.97,32,4.9,UrbanRider Co.,Delayed,Mumbai,5.37,31
+ORD-11001,REST-004,Burger Craft Co.,CUST-1091,2025-12-13,Fast Food,427.42,54,2.2,QuickWheel Logistics,Delayed,Bengaluru,1.92,22
+ORD-11447,REST-017,Biryani Blues House,CUST-1059,2025-03-23,South Indian,326.43,22,3.8,UrbanRider Co.,On Time,Hyderabad,3.72,27
+ORD-10716,REST-018,Chettinad Mess,CUST-1144,2025-11-18,South Indian,274.49,41,3.8,MetroDash Express,On Time,Hyderabad,10.17,42
+ORD-11430,REST-020,Chai & Snacks Hub,CUST-1114,2025-01-23,Desserts & Beverages,305.59,36,4.3,ZipRoute Partners,Delayed,Hyderabad,4.66,30
+ORD-10621,REST-005,Green Leaf Bowls,CUST-1146,2025-10-14,Desserts & Beverages,208.39,50,4.6,UrbanRider Co.,Delayed,Bengaluru,11.09,46
+ORD-10459,REST-005,Green Leaf Bowls,CUST-1131,2025-03-20,Desserts & Beverages,292.42,43,4.5,SwiftBite Fleet,Delayed,Bengaluru,7.16,37
+ORD-10376,REST-007,Bella Napoli Pizza,CUST-1112,2025-01-16,Italian,600.25,27,4.2,MetroDash Express,Delayed,Mumbai,2.1,23
+ORD-10334,REST-006,Urban Tandoor,CUST-1077,2025-08-17,North Indian,449.33,50,3.9,MetroDash Express,Delayed,Mumbai,6.67,34
+ORD-11227,REST-021,Saffron Curry Point,CUST-1150,2025-08-24,North Indian,593.12,22,4.5,SwiftBite Fleet,On Time,Pune,4.07,29
+ORD-11356,REST-019,Noodle & Wok Express,CUST-1079,2025-05-17,Chinese,350.98,40,3.9,ZipRoute Partners,Delayed,Hyderabad,5.15,31
+ORD-10737,REST-015,Kebab Factory,CUST-1033,2025-05-08,Fast Food,419.03,59,2.7,ZipRoute Partners,Delayed,Delhi,10.18,42
+ORD-11424,REST-025,Tandoori Flames,CUST-1050,2025-03-30,North Indian,741.32,28,3.8,MetroDash Express,Delayed,Pune,3.1,24
+ORD-11274,REST-012,Punjabi Dhaba Express,CUST-1113,2025-10-20,North Indian,508.24,18,4.2,UrbanRider Co.,On Time,Delhi,2.23,22
+ORD-10329,REST-008,Coastal Spice,CUST-1047,2025-10-17,South Indian,289.17,58,3.9,FlashDrop Delivery,Delayed,Mumbai,10.73,45
+ORD-10319,REST-006,Urban Tandoor,CUST-1037,2025-01-14,North Indian,306.17,20,4.8,FlashDrop Delivery,On Time,Mumbai,4.52,28
+ORD-11182,REST-008,Coastal Spice,CUST-1042,2025-11-19,South Indian,463.18,28,4.2,FlashDrop Delivery,Delayed,Mumbai,2.61,22
+ORD-10990,REST-001,Spice Garden Kitchen,CUST-1136,2025-02-23,North Indian,477.18,14,4.6,SwiftBite Fleet,On Time,Bengaluru,2.27,22
+ORD-10013,REST-008,Coastal Spice,CUST-1122,2025-03-09,South Indian,432.63,34,4.1,UrbanRider Co.,Delayed,Mumbai,1.88,22
+ORD-10172,REST-025,Tandoori Flames,CUST-1105,2025-11-26,North Indian,420.18,44,3.4,FlashDrop Delivery,Delayed,Pune,7.41,36
+ORD-10261,REST-001,Spice Garden Kitchen,CUST-1051,2025-01-28,North Indian,564.55,44,4.3,ZipRoute Partners,Delayed,Bengaluru,10.15,39
+ORD-10853,REST-011,Royal Mughlai Darbar,CUST-1128,2025-10-08,North Indian,731.71,43,,UrbanRider Co.,On Time,Delhi,12.02,47
+ORD-10940,REST-004,Burger Craft Co.,CUST-1036,2025-07-06,Fast Food,371.44,105,3.0,QuickWheel Logistics,Delayed,Bengaluru,8.5,28
+ORD-11262,REST-020,Chai & Snacks Hub,CUST-1129,2025-10-04,Desserts & Beverages,120.0,33,3.9,SwiftBite Fleet,Delayed,Hyderabad,5.32,31
+ORD-10139,REST-003,Wok Street Asia,CUST-1096,2025-03-15,Chinese,349.04,60,4.0,MetroDash Express,Delayed,Bengaluru,10.5,42
+ORD-10550,REST-001,Spice Garden Kitchen,CUST-1116,2025-08-24,North Indian,496.22,41,4.8,UrbanRider Co.,Delayed,Bengaluru,8.86,37
+ORD-11141,REST-005,Green Leaf Bowls,CUST-1006,2025-04-12,Desserts & Beverages,361.95,44,4.0,QuickWheel Logistics,Delayed,Bengaluru,8.32,36
+ORD-10880,REST-005,Green Leaf Bowls,CUST-1001,2025-11-10,Desserts & Beverages,152.56,53,,QuickWheel Logistics,Delayed,Bengaluru,6.5,35
+ORD-10808,REST-024,Taco Fiesta,CUST-1035,2025-02-15,Fast Food,232.59,38,3.8,SwiftBite Fleet,Delayed,Pune,7.12,35
+ORD-10559,REST-023,Madras Cafe,CUST-1030,2025-10-18,South Indian,210.71,32,4.4,UrbanRider Co.,On Time,Pune,7.18,34
+ORD-10140,REST-016,Hyderabadi Zaika,CUST-1059,2025-12-10,North Indian,341.82,28,4.9,FlashDrop Delivery,On Time,Hyderabad,4.23,30
+ORD-11342,REST-001,Spice Garden Kitchen,CUST-1116,2025-10-17,North Indian,655.79,40,4.2,MetroDash Express,Delayed,Bengaluru,7.08,32
+ORD-10908,REST-011,Royal Mughlai Darbar,CUST-1128,2025-04-17,North Indian,363.92,34,5.0,ZipRoute Partners,Delayed,Delhi,4.64,31
+ORD-10225,REST-024,Taco Fiesta,CUST-1150,2025-07-13,Fast Food,264.79,34,3.7,MetroDash Express,Delayed,Pune,3.14,26
+ORD-11318,REST-018,Chettinad Mess,CUST-1149,2025-01-27,South Indian,228.54,29,3.8,UrbanRider Co.,On Time,Hyderabad,7.91,36
+ORD-10410,REST-005,Green Leaf Bowls,CUST-1126,2025-07-16,Desserts & Beverages,301.11,14,4.6,SwiftBite Fleet,On Time,Bengaluru,1.72,20
+ORD-10326,REST-007,Bella Napoli Pizza,CUST-1112,2025-08-21,Italian,616.42,44,4.0,SwiftBite Fleet,On Time,Mumbai,11.93,48
+ORD-10300,REST-010,Sweet Cravings Bakery,CUST-1072,2025-03-21,Desserts & Beverages,144.23,45,4.0,ZipRoute Partners,Delayed,Mumbai,5.07,30
+ORD-11190,REST-025,Tandoori Flames,CUST-1085,2025-02-26,North Indian,265.27,41,,QuickWheel Logistics,Delayed,Pune,3.3,28
+ORD-11094,REST-010,Sweet Cravings Bakery,CUST-1072,2025-05-17,Desserts & Beverages,345.85,20,4.3,SwiftBite Fleet,On Time,Mumbai,7.73,36
+ORD-11006,REST-019,Noodle & Wok Express,CUST-1019,2025-10-11,Chinese,291.49,40,Not given,FlashDrop Delivery,On Time,Hyderabad,10.96,45
+ORD-11425,REST-011,Royal Mughlai Darbar,CUST-1123,2025-02-13,North Indian,815.07,26,4.9,UrbanRider Co.,On Time,Delhi,8.02,34
+ORD-10984,REST-019,Noodle & Wok Express,CUST-1079,2025-12-24,Chinese,365.51,37,2.8,MetroDash Express,Delayed,Hyderabad,5.55,31
+ORD-10907,REST-003,Wok Street Asia,CUST-1096,2025-06-03,Chinese,421.44,41,3.7,MetroDash Express,Delayed,Bengaluru,3.68,33
+ORD-10574,REST-002,Dosa Plaza Express,CUST-1056,2025-10-30,South Indian,236.47,23,4.7,MetroDash Express,On Time,Bengaluru,4.71,27
+ORD-10504,REST-025,Tandoori Flames,CUST-1025,2025-04-27,North Indian,428.66,28,4.4,FlashDrop Delivery,Delayed,Pune,2.51,25
+ORD-10606,REST-014,The Pasta Bowl,CUST-1003,2025-08-18,Italian,597.44,19,4.8,UrbanRider Co.,On Time,Delhi,3.4,28
+ORD-11121,REST-008,Coastal Spice,CUST-1052,2025-04-01,South Indian,406.73,30,4.1,SwiftBite Fleet,Delayed,Mumbai,1.73,23
+ORD-10004,REST-001,Spice Garden Kitchen,CUST-1081,2025-09-19,North Indian,445.32,33,4.3,SwiftBite Fleet,Delayed,Bengaluru,3.44,27
+ORD-11152,REST-019,Noodle & Wok Express,CUST-1029,2025-07-04,Chinese,477.12,93,1.8,SwiftBite Fleet,Delayed,Hyderabad,8.5,26
+ORD-10468,REST-016,Hyderabadi Zaika,CUST-1119,2025-11-28,North Indian,563.59,35,4.9,SwiftBite Fleet,Delayed,Hyderabad,5.86,31
+ORD-10322,REST-011,Royal Mughlai Darbar,CUST-1018,2025-10-28,North Indian,571.82,38,4.6,MetroDash Express,On Time,Delhi,8.62,39
+ORD-10006,REST-004,Burger Craft Co.,CUST-1121,2025-01-03,Fast Food,286.54,45,2.9,MetroDash Express,Delayed,Bengaluru,5.51,29
+ORD-11011,REST-010,Sweet Cravings Bakery,CUST-1137,2025-10-26,Desserts & Beverages,409.92,35,,SwiftBite Fleet,On Time,Mumbai,5.9,35
+ORD-10548,REST-005,Green Leaf Bowls,CUST-1006,2025-07-13,Desserts & Beverages,120.92,36,4.5,MetroDash Express,Delayed,Bengaluru,6.58,34
+ORD-11069,REST-008,Coastal Spice,CUST-1142,2025-07-23,South Indian,553.55,44,3.2,QuickWheel Logistics,Delayed,Mumbai,4.68,28
+ORD-10040,REST-017,Biryani Blues House,CUST-1109,2025-10-20,South Indian,430.28,37,4.4,QuickWheel Logistics,Delayed,Hyderabad,7.31,36
+ORD-10543,REST-016,Hyderabadi Zaika,CUST-1089,2025-01-28,North Indian,589.29,17,4.4,UrbanRider Co.,On Time,Hyderabad,4.16,25
+ORD-10243,REST-007,Bella Napoli Pizza,CUST-1072,2025-01-26,Italian,277.53,52,3.7,ZipRoute Partners,Delayed,Mumbai,6.54,37
+ORD-10137,REST-003,Wok Street Asia,CUST-1026,2025-10-14,Chinese,470.15,39,4.4,FlashDrop Delivery,On Time,Bengaluru,9.27,41
+ORD-11230,REST-015,Kebab Factory,CUST-1138,2025-10-15,Fast Food,341.77,37,2.9,QuickWheel Logistics,Delayed,Delhi,1.24,22
+ORD-11113,REST-023,Madras Cafe,CUST-1070,2025-11-27,South Indian,136.29,32,4.8,ZipRoute Partners,On Time,Pune,5.19,32
+ORD-10803,REST-012,Punjabi Dhaba Express,CUST-1003,2025-11-30,North Indian,462.41,34,4.2,SwiftBite Fleet,Delayed,Delhi,3.65,27
+ORD-10701,REST-011,Royal Mughlai Darbar,CUST-1073,2025-07-25,North Indian,378.38,28,4.4,FlashDrop Delivery,On Time,Delhi,5.3,29
+ORD-11092,REST-016,Hyderabadi Zaika,CUST-1139,2025-09-29,North Indian,407.85,14,5.0,SwiftBite Fleet,On Time,Hyderabad,1.66,22
+ORD-11415,REST-002,Dosa Plaza Express,CUST-1146,2025-08-17,South Indian,414.22,24,4.7,SwiftBite Fleet,On Time,Bengaluru,3.0,28
+ORD-11400,REST-020,Chai & Snacks Hub,CUST-1004,2025-09-08,Desserts & Beverages,193.06,27,4.7,MetroDash Express,On Time,Hyderabad,3.79,27
+ORD-10582,REST-004,Burger Craft Co.,CUST-1076,2025-08-19,Fast Food,194.2,32,,SwiftBite Fleet,Delayed,Bengaluru,2.63,22
+ORD-11062,REST-004,Burger Craft Co.,CUST-1046,2025-01-25,Fast Food,291.28,46,3.2,MetroDash Express,Delayed,Bengaluru,4.0,28
+ORD-10819,REST-008,Coastal Spice,CUST-1007,2025-04-12,South Indian,342.05,35,3.9,ZipRoute Partners,Delayed,Mumbai,4.56,29
+ORD-11423,REST-020,Chai & Snacks Hub,CUST-1049,2025-06-13,Desserts & Beverages,145.94,44,4.7,QuickWheel Logistics,Delayed,Hyderabad,8.13,37
+ORD-10377,REST-021,Saffron Curry Point,CUST-1010,2025-08-03,North Indian,299.22,35,4.3,ZipRoute Partners,Delayed,Pune,4.66,30
+ORD-10315,REST-004,Burger Craft Co.,CUST-1026,2025-07-30,Fast Food,392.46,46,2.8,SwiftBite Fleet,Delayed,Bengaluru,7.08,33
+ORD-10443,REST-014,The Pasta Bowl,CUST-1073,2025-11-07,Italian,395.17,47,4.1,QuickWheel Logistics,Delayed,Delhi,9.5,40
+ORD-10320,REST-015,Kebab Factory,CUST-1073,2025-09-25,Fast Food,417.68,41,2.6,QuickWheel Logistics,Delayed,Delhi,2.13,25
+ORD-11427,REST-025,Tandoori Flames,CUST-1060,2025-06-29,North Indian,252.66,53,4.4,FlashDrop Delivery,Delayed,Pune,12.57,51
+ORD-11084,REST-018,Chettinad Mess,CUST-1134,2025-08-18,South Indian,172.72,44,4.6,UrbanRider Co.,Delayed,Hyderabad,9.16,41
+ORD-11256,REST-009,Momo Junction,CUST-1122,2025-02-01,Fast Food,219.74,66,2.3,SwiftBite Fleet,Delayed,Mumbai,7.93,38
+ORD-10425,REST-025,Tandoori Flames,CUST-1015,2025-12-09,North Indian,487.94,27,4.3,FlashDrop Delivery,On Time,Pune,4.55,28
+ORD-10554,REST-008,Coastal Spice,CUST-1062,2025-06-23,South Indian,439.64,52,2.7,QuickWheel Logistics,Delayed,Mumbai,4.47,30
+ORD-10595,REST-021,Saffron Curry Point,CUST-1025,2025-10-09,North Indian,334.82,16,4.3,ZipRoute Partners,On Time,Pune,1.36,22
+ORD-11462,REST-002,Dosa Plaza Express,CUST-1091,2025-01-10,South Indian,238.57,32,4.4,MetroDash Express,On Time,Bengaluru,7.16,35
+ORD-11293,REST-017,Biryani Blues House,CUST-1109,2025-07-18,South Indian,513.06,-15,4.8,UrbanRider Co.,Delayed,Hyderabad,2.38,26
+ORD-10799,REST-017,Biryani Blues House,CUST-1019,2025-07-02,South Indian,402.11,15,Not given,FlashDrop Delivery,On Time,Hyderabad,3.71,26
+ORD-11248,REST-004,Burger Craft Co.,CUST-1056,2025-10-24,Fast Food,280.95,53,2.4,FlashDrop Delivery,Delayed,Bengaluru,3.76,28
+ORD-11357,REST-010,Sweet Cravings Bakery,CUST-1132,2025-08-15,Desserts & Beverages,242.97,23,4.3,SwiftBite Fleet,On Time,Mumbai,2.25,23
+ORD-10228,REST-009,Momo Junction,CUST-1047,2025-06-28,Fast Food,246.87,53,2.2,ZipRoute Partners,Delayed,Mumbai,1.97,24
+ORD-10883,REST-011,Royal Mughlai Darbar,CUST-1128,2025-12-25,North Indian,460.69,24,4.9,SwiftBite Fleet,On Time,Delhi,3.66,26
+ORD-11280,REST-015,Kebab Factory,CUST-1063,2025-03-19,Fast Food,271.18,57,3.3,UrbanRider Co.,Delayed,Delhi,10.39,43
+ORD-11294,REST-012,Punjabi Dhaba Express,CUST-1143,2025-09-04,North Indian,549.28,45,3.8,ZipRoute Partners,Delayed,Delhi,6.32,32
+ORD-10712,REST-004,Burger Craft Co.,CUST-1116,2025-10-13,Fast Food,473.78,45,3.3,MetroDash Express,Delayed,Bengaluru,5.81,35
+ORD-10067,REST-007,Bella Napoli Pizza,CUST-1122,2025-10-12,Italian,495.46,36,4.2,ZipRoute Partners,Delayed,Mumbai,3.64,25
+ORD-10394,REST-024,Taco Fiesta,CUST-1120,2025-02-24,Fast Food,213.99,27,3.4,SwiftBite Fleet,Delayed,Pune,1.72,24
+ORD-10580,REST-016,Hyderabadi Zaika,CUST-1009,2025-04-24,North Indian,453.57,14,4.5,FlashDrop Delivery,On Time,Hyderabad,2.4,25
+ORD-10025,REST-017,Biryani Blues House,CUST-1049,2025-04-20,South Indian,278.55,23,4.6,FlashDrop Delivery,On Time,Hyderabad,3.07,26
+ORD-10212,REST-011,Royal Mughlai Darbar,CUST-1013,2025-11-05,North Indian,645.34,22,4.4,MetroDash Express,On Time,Delhi,3.35,27
+ORD-11188,REST-011,Royal Mughlai Darbar,CUST-1023,2025-10-04,North Indian,699.86,38,4.9,UrbanRider Co.,Delayed,Delhi,5.31,31
+ORD-10812,REST-003,Wok Street Asia,CUST-1076,2025-04-19,Chinese,459.01,22,4.5,MetroDash Express,Delayed,Bengaluru,1.06,21
+ORD-10537,REST-010,Sweet Cravings Bakery,CUST-1137,2025-05-04,Desserts & Beverages,273.02,29,4.8,FlashDrop Delivery,On Time,Mumbai,5.7,32
+ORD-10742,REST-016,Hyderabadi Zaika,CUST-1044,2025-09-09,North Indian,305.8,16,5.0,SwiftBite Fleet,On Time,Hyderabad,4.59,28
+ORD-11495,REST-015,Kebab Factory,CUST-1078,2025-08-28,Fast Food,456.03,34,3.4,FlashDrop Delivery,On Time,Delhi,8.87,38
+ORD-10086,REST-020,Chai & Snacks Hub,CUST-1019,2025-03-24,Desserts & Beverages,120.0,34,4.4,UrbanRider Co.,On Time,Hyderabad,6.66,35
+ORD-11384,REST-013,Dragonfly Kitchen,CUST-1083,2025-04-18,Chinese,478.74,39,3.4,MetroDash Express,Delayed,Delhi,3.55,27
+ORD-10273,REST-006,Urban Tandoor,CUST-1112,2025-07-11,North Indian,442.09,43,4.0,ZipRoute Partners,Delayed,Mumbai,3.74,28
+ORD-10953,REST-012,Punjabi Dhaba Express,CUST-1023,2025-02-19,North Indian,395.44,29,4.2,QuickWheel Logistics,Delayed,Delhi,5.28,28
+ORD-11202,REST-015,Kebab Factory,CUST-1013,2025-04-15,Fast Food,148.47,38,2.6,QuickWheel Logistics,Delayed,Delhi,5.22,29
+ORD-11385,REST-003,Wok Street Asia,CUST-1096,2025-02-09,Chinese,373.75,44,3.7,ZipRoute Partners,Delayed,Bengaluru,6.69,35
+ORD-10631,REST-009,Momo Junction,CUST-1122,2025-10-29,Fast Food,264.45,81,2.4,ZipRoute Partners,Delayed,Mumbai,8.5,30
+ORD-11054,REST-018,Chettinad Mess,CUST-1059,2025-10-10,South Indian,198.65,21,4.3,FlashDrop Delivery,On Time,Hyderabad,4.09,30
+ORD-11434,REST-010,Sweet Cravings Bakery,CUST-1077,2025-11-16,Desserts & Beverages,196.11,45,4.5,ZipRoute Partners,Delayed,Mumbai,9.5,41
+ORD-10506,REST-007,Bella Napoli Pizza,CUST-1052,2025-06-21,Italian,812.47,26,,MetroDash Express,Delayed,Mumbai,2.23,24
+ORD-10274,REST-024,Taco Fiesta,CUST-1100,2025-07-24,Fast Food,157.54,21,3.4,FlashDrop Delivery,On Time,Pune,4.93,29
+ORD-11325,REST-011,Royal Mughlai Darbar,CUST-1133,2025-08-19,North Indian,472.36,48,4.6,QuickWheel Logistics,Delayed,Delhi,9.51,39
+ORD-10363,REST-011,Royal Mughlai Darbar,CUST-1118,2025-10-29,North Indian,543.11,33,4.2,ZipRoute Partners,Delayed,Delhi,2.01,23
+ORD-10623,REST-019,Noodle & Wok Express,CUST-1004,2025-02-17,Chinese,481.43,38,3.2,MetroDash Express,Delayed,Hyderabad,6.02,31
+ORD-10003,REST-021,Saffron Curry Point,CUST-1045,2025-10-15,North Indian,369.58,20,4.6,UrbanRider Co.,On Time,Pune,3.1,25
+ORD-10007,REST-004,Burger Craft Co.,CUST-1036,2025-09-14,Fast Food,384.17,52,3.2,SwiftBite Fleet,Delayed,Bengaluru,7.91,36
+ORD-10312,REST-021,Saffron Curry Point,CUST-1065,2025-10-15,North Indian,474.33,26,4.4,MetroDash Express,On Time,Pune,2.9,27
+ORD-11271,REST-010,Sweet Cravings Bakery,CUST-1117,2025-01-02,Desserts & Beverages,231.57,19,4.7,SwiftBite Fleet,On Time,Mumbai,1.98,23
+ORD-10666,REST-009,Momo Junction,CUST-1007,2025-01-26,Fast Food,120.0,64,2.7,ZipRoute Partners,Delayed,Mumbai,8.23,34
+ORD-11498,REST-006,Urban Tandoor,CUST-1147,2025-05-08,North Indian,674.97,33,4.4,MetroDash Express,Delayed,Mumbai,6.33,30
+ORD-11142,REST-001,Spice Garden Kitchen,CUST-1121,2025-04-19,North Indian,527.97,55,4.9,UrbanRider Co.,On Time,Bengaluru,15.0,55
+ORD-10216,REST-018,Chettinad Mess,CUST-1014,2025-11-16,South Indian,180.07,24,4.2,MetroDash Express,On Time,Hyderabad,4.59,28
+ORD-11263,REST-006,Urban Tandoor,CUST-1077,2025-03-04,North Indian,502.38,34,5.0,QuickWheel Logistics,Delayed,Mumbai,6.79,33
+ORD-10028,REST-011,Royal Mughlai Darbar,CUST-1078,2025-04-01,North Indian,493.29,94,2.3,MetroDash Express,Delayed,Delhi,8.5,28
+ORD-11104,REST-017,Biryani Blues House,CUST-1079,2025-09-25,South Indian,314.06,34,4.5,ZipRoute Partners,Delayed,Hyderabad,6.18,30
+ORD-10902,REST-010,Sweet Cravings Bakery,CUST-1132,2025-12-18,Desserts & Beverages,342.49,22,5.0,SwiftBite Fleet,On Time,Mumbai,0.8,22
+ORD-10702,REST-013,Dragonfly Kitchen,CUST-1103,2025-10-23,Chinese,553.05,39,3.4,ZipRoute Partners,Delayed,Delhi,3.16,24
+ORD-10639,REST-007,Bella Napoli Pizza,CUST-1097,2025-06-27,Italian,642.17,23,5.0,UrbanRider Co.,On Time,Mumbai,5.15,32
+ORD-10778,REST-015,Kebab Factory,CUST-1108,2025-07-23,Fast Food,156.07,38,3.0,ZipRoute Partners,Delayed,Delhi,3.37,26
+ORD-10860,REST-005,Green Leaf Bowls,CUST-1041,2025-11-11,Desserts & Beverages,185.86,40,4.4,MetroDash Express,Delayed,Bengaluru,9.02,39
+ORD-10625,REST-025,Tandoori Flames,CUST-1145,2025-02-09,North Indian,380.44,41,3.9,ZipRoute Partners,Delayed,Pune,5.82,34
+ORD-11169,REST-024,Taco Fiesta,CUST-1030,2025-07-05,Fast Food,276.11,78,2.3,UrbanRider Co.,Delayed,Pune,8.5,28
+ORD-10257,REST-022,Crust & Crumb,CUST-1115,2025-07-30,Italian,667.13,32,4.5,,On Time,Pune,5.77,35
+ORD-10026,REST-011,Royal Mughlai Darbar,CUST-1003,2025-08-17,North Indian,598.6,17,5.0,FlashDrop Delivery,On Time,Delhi,2.78,22
+ORD-10337,REST-008,Coastal Spice,CUST-1137,2025-06-23,South Indian,610.75,33,4.2,MetroDash Express,On Time,Mumbai,8.27,35
+ORD-10573,REST-008,Coastal Spice,CUST-1137,2025-06-26,South Indian,487.77,39,4.0,MetroDash Express,Delayed,Mumbai,3.85,26
+ORD-10048,REST-004,Burger Craft Co.,CUST-1121,2025-03-15,Fast Food,366.3,47,2.8,ZipRoute Partners,Delayed,Bengaluru,3.78,30
+ORD-10107,REST-025,Tandoori Flames,CUST-1025,2025-10-10,North Indian,360.28,29,4.2,ZipRoute Partners,Delayed,Pune,1.56,22
+ORD-10350,REST-023,Madras Cafe,CUST-1130,2025-01-02,South Indian,298.63,30,4.6,QuickWheel Logistics,Delayed,Pune,3.21,24
+ORD-10056,REST-007,Bella Napoli Pizza,CUST-1082,2025-03-08,Italian,337.2,37,4.8,QuickWheel Logistics,Delayed,Mumbai,7.78,36
+ORD-11487,REST-003,Wok Street Asia,CUST-1086,2025-06-28,Chinese,532.69,38,4.4,ZipRoute Partners,On Time,Bengaluru,8.76,38
+ORD-10214,REST-016,Hyderabadi Zaika,CUST-1074,2025-08-08,North Indian,203.27,33,5.0,QuickWheel Logistics,Delayed,Hyderabad,3.88,26
+ORD-10121,REST-025,Tandoori Flames,CUST-1045,2025-03-01,North Indian,480.71,53,3.5,MetroDash Express,Delayed,Pune,9.4,40
+ORD-10905,REST-023,Madras Cafe,CUST-1150,2025-10-06,South Indian,174.06,40,4.4,MetroDash Express,Delayed,Pune,6.92,35
+ORD-11058,REST-019,Noodle & Wok Express,CUST-1089,2025-11-09,Chinese,265.56,36,3.1,MetroDash Express,Delayed,Hyderabad,2.3,25
+ORD-10073,REST-008,Coastal Spice,CUST-1117,2025-02-22,South Indian,449.79,37,3.8,QuickWheel Logistics,Delayed,Mumbai,6.58,32
+ORD-10810,REST-008,Coastal Spice,CUST-1112,2025-07-27,South Indian,540.56,36,3.9,UrbanRider Co.,Delayed,Mumbai,5.0,31
+ORD-10746,REST-025,Tandoori Flames,CUST-1060,2025-12-11,North Indian,422.84,27,4.3,UrbanRider Co.,Delayed,Pune,2.38,26
+ORD-10046,REST-001,Spice Garden Kitchen,CUST-1021,2025-08-21,North Indian,556.53,14,4.6,SwiftBite Fleet,On Time,Bengaluru,2.08,20
+ORD-11296,REST-011,Royal Mughlai Darbar,CUST-1073,2025-11-17,North Indian,582.6,24,4.9,MetroDash Express,On Time,Delhi,3.81,27
+ORD-10524,REST-008,Coastal Spice,CUST-1032,2025-03-14,South Indian,355.18,29,3.8,MetroDash Express,Delayed,Mumbai,2.37,24
+ORD-10904,REST-006,Urban Tandoor,CUST-1097,2025-08-06,North Indian,581.98,44,4.3,ZipRoute Partners,Delayed,Mumbai,9.21,41
+ORD-10821,REST-014,The Pasta Bowl,CUST-1098,2025-12-20,Italian,606.1,62,3.9,ZipRoute Partners,Delayed,Delhi,10.07,44
+ORD-10899,REST-017,Biryani Blues House,CUST-1124,2025-04-01,South Indian,344.75,23,4.3,UrbanRider Co.,On Time,Hyderabad,2.92,23
+ORD-11062,REST-004,Burger Craft Co.,CUST-1046,2025-01-25,Fast Food,291.28,46,3.2,MetroDash Express,Delayed,Bengaluru,4.0,28
+ORD-10534,REST-022,Crust & Crumb,CUST-1020,2025-02-11,Italian,579.72,34,4.3,FlashDrop Delivery,On Time,Pune,10.74,40
+ORD-11164,REST-016,Hyderabadi Zaika,CUST-1094,2025-04-25,North Indian,,19,,SwiftBite Fleet,On Time,Hyderabad,1.65,22
+ORD-10604,REST-017,Biryani Blues House,CUST-1009,2025-12-05,South Indian,202.53,37,Not given,MetroDash Express,Delayed,Hyderabad,5.98,33
+ORD-10466,REST-007,Bella Napoli Pizza,CUST-1077,2025-09-20,Italian,591.96,47,3.7,ZipRoute Partners,Delayed,Mumbai,4.43,30
+ORD-10848,REST-007,Bella Napoli Pizza,CUST-1087,2025-11-16,Italian,623.23,35,4.6,ZipRoute Partners,Delayed,Mumbai,3.79,25
+ORD-11310,REST-018,Chettinad Mess,CUST-1139,2025-07-18,South Indian,368.2,53,4.6,MetroDash Express,Delayed,Hyderabad,12.19,49
+ORD-10807,REST-021,Saffron Curry Point,CUST-1045,2025-02-25,North Indian,471.71,26,4.5,UrbanRider Co.,Delayed,Pune,2.51,25
+ORD-10985,REST-011,Royal Mughlai Darbar,CUST-1123,2025-11-09,North Indian,784.06,85,2.7,FlashDrop Delivery,Delayed,Delhi,11.17,44
+ORD-10061,REST-002,Dosa Plaza Express,CUST-1041,2025-11-11,South Indian,274.81,29,4.3,MetroDash Express,On Time,Bengaluru,5.39,31
+ORD-10922,REST-021,Saffron Curry Point,CUST-1080,2025-12-21,North Indian,254.31,49,4.2,UrbanRider Co.,Delayed,Pune,11.64,45
+ORD-10093,REST-005,Green Leaf Bowls,CUST-1136,2025-12-04,Desserts & Beverages,292.51,20,4.5,FlashDrop Delivery,On Time,Bengaluru,2.27,21
+ORD-10667,REST-016,Hyderabadi Zaika,CUST-1059,2025-08-01,North Indian,267.19,27,5.0,SwiftBite Fleet,On Time,Hyderabad,7.18,37
+ORD-10731,REST-021,Saffron Curry Point,CUST-1085,2025-05-16,North Indian,533.05,37,4.7,MetroDash Express,Delayed,Pune,5.91,34
+ORD-10195,REST-017,Biryani Blues House,CUST-1099,2025-01-31,South Indian,330.68,25,4.4,FlashDrop Delivery,On Time,Hyderabad,5.59,33
+ORD-10281,REST-025,Tandoori Flames,CUST-1060,2025-08-02,North Indian,422.88,24,4.5,SwiftBite Fleet,On Time,Pune,4.71,30
+ORD-10696,REST-006,Urban Tandoor,CUST-1057,2025-09-27,North Indian,550.38,40,4.7,UrbanRider Co.,Delayed,Mumbai,4.36,30
+ORD-10360,REST-012,Punjabi Dhaba Express,CUST-1003,2025-10-15,North Indian,290.13,18,4.3,FlashDrop Delivery,On Time,Delhi,1.63,22
+ORD-10520,REST-002,Dosa Plaza Express,CUST-1136,2025-07-12,South Indian,272.38,26,4.5,,On Time,Bengaluru,4.57,29
+ORD-10845,REST-022,Crust & Crumb,CUST-1040,2025-06-02,Italian,356.26,45,4.3,SwiftBite Fleet,On Time,Pune,15.0,52
+ORD-10797,REST-003,Wok Street Asia,CUST-1021,2025-12-04,Chinese,543.95,40,4.1,FlashDrop Delivery,Delayed,Bengaluru,6.47,32
+ORD-10183,REST-011,Royal Mughlai Darbar,CUST-1008,2025-07-22,North Indian,320.22,18,4.7,FlashDrop Delivery,On Time,Delhi,1.85,20
+ORD-11049,REST-014,The Pasta Bowl,CUST-1093,2025-09-19,Italian,618.43,42,4.9,SwiftBite Fleet,On Time,Delhi,15.0,51
+ORD-10111,REST-017,Biryani Blues House,CUST-1149,2025-01-16,South Indian,497.5,14,5.0,FlashDrop Delivery,On Time,Hyderabad,1.94,22
+ORD-10043,REST-003,Wok Street Asia,CUST-1071,2025-09-20,Chinese,226.17,93,2.6,UrbanRider Co.,Delayed,Bengaluru,8.5,28
+ORD-11345,REST-016,Hyderabadi Zaika,CUST-1024,2025-07-29,North Indian,362.16,24,5.0,MetroDash Express,On Time,Hyderabad,5.19,28
+ORD-10205,REST-014,The Pasta Bowl,CUST-1028,2025-09-01,Italian,511.57,23,4.7,UrbanRider Co.,On Time,Delhi,4.02,26
+ORD-11308,REST-004,Burger Craft Co.,CUST-1121,2025-07-20,Fast Food,317.37,62,2.6,QuickWheel Logistics,Delayed,Bengaluru,4.08,31
+ORD-10053,REST-012,Punjabi Dhaba Express,CUST-1023,2025-08-08,North Indian,457.61,37,Not given,MetroDash Express,Delayed,Delhi,5.7,31
+ORD-10546,REST-005,Green Leaf Bowls,CUST-1141,2025-05-16,Desserts & Beverages,238.98,44,4.0,QuickWheel Logistics,Delayed,Bengaluru,6.27,32
+ORD-10069,REST-001,Spice Garden Kitchen,CUST-1006,2025-01-19,North Indian,356.11,33,3.9,QuickWheel Logistics,Delayed,Bengaluru,2.47,22
+ORD-10931,REST-004,Burger Craft Co.,CUST-1131,2025-09-19,Fast Food,199.39,53,2.8,UrbanRider Co.,Delayed,Bengaluru,6.42,31
+ORD-11025,REST-008,Coastal Spice,CUST-1117,2025-09-06,South Indian,439.75,39,4.2,FlashDrop Delivery,Delayed,Mumbai,8.38,37
+ORD-10781,REST-018,Chettinad Mess,CUST-1124,2025-06-11,South Indian,467.95,31,4.5,SwiftBite Fleet,On Time,Hyderabad,10.04,44
+ORD-10184,REST-013,Dragonfly Kitchen,CUST-1078,2025-06-01,Chinese,374.65,41,3.4,UrbanRider Co.,Delayed,Delhi,3.07,27
+ORD-10138,REST-024,Taco Fiesta,CUST-1015,2025-10-31,Fast Food,371.13,34,3.4,UrbanRider Co.,Delayed,Pune,,24
+ORD-11051,REST-016,Hyderabadi Zaika,CUST-1144,2025-07-05,North Indian,453.39,27,5.0,QuickWheel Logistics,Delayed,Hyderabad,2.22,24
+ORD-10081,REST-001,Spice Garden Kitchen,CUST-1016,2025-07-07,North Indian,447.61,17,5.0,UrbanRider Co.,On Time,Bengaluru,,22
+ORD-11243,REST-004,Burger Craft Co.,CUST-1006,2025-03-02,Fast Food,469.75,67,2.9,QuickWheel Logistics,Delayed,Bengaluru,5.34,33
+ORD-10106,REST-001,Spice Garden Kitchen,CUST-1056,2025-12-05,North Indian,414.19,40,4.8,SwiftBite Fleet,Delayed,Bengaluru,7.58,38
+ORD-10542,REST-004,Burger Craft Co.,CUST-1106,2025-07-06,Fast Food,413.38,42,3.2,SwiftBite Fleet,Delayed,Bengaluru,1.77,22
+ORD-10765,REST-013,Dragonfly Kitchen,CUST-1118,2025-11-10,Chinese,120.0,42,3.8,ZipRoute Partners,Delayed,Delhi,8.28,40
+ORD-10481,REST-001,Spice Garden Kitchen,CUST-1086,2025-06-29,North Indian,493.44,28,5.0,MetroDash Express,Delayed,Bengaluru,3.02,25
+ORD-10166,REST-008,Coastal Spice,CUST-1047,2025-11-24,South Indian,264.69,41,,UrbanRider Co.,Delayed,Mumbai,5.64,30
+ORD-10249,REST-016,Hyderabadi Zaika,CUST-1074,2025-03-14,North Indian,435.18,17,4.8,QuickWheel Logistics,On Time,Hyderabad,2.09,22
+ORD-10308,REST-007,Bella Napoli Pizza,CUST-1112,2025-06-16,Italian,467.22,44,3.8,UrbanRider Co.,Delayed,Mumbai,6.67,35
+ORD-10447,REST-002,Dosa Plaza Express,CUST-1101,2025-02-08,South Indian,325.17,30,4.5,MetroDash Express,Delayed,Bengaluru,4.05,26
+ORD-10773,REST-021,Saffron Curry Point,CUST-1135,2025-12-14,North Indian,420.59,25,4.2,ZipRoute Partners,Delayed,Pune,1.96,23
+ORD-10335,REST-005,Green Leaf Bowls,CUST-1021,2025-06-21,Desserts & Beverages,164.32,51,3.6,ZipRoute Partners,Delayed,Bengaluru,3.84,28
+ORD-10098,REST-005,Green Leaf Bowls,CUST-1071,2025-06-29,Desserts & Beverages,295.12,37,3.8,UrbanRider Co.,Delayed,Bengaluru,4.56,27
+ORD-10788,REST-001,Spice Garden Kitchen,CUST-1081,2025-08-21,North Indian,676.42,27,4.7,FlashDrop Delivery,On Time,Bengaluru,5.24,31
+ORD-10738,REST-016,Hyderabadi Zaika,CUST-1014,2025-06-24,North Indian,394.94,19,5.0,UrbanRider Co.,On Time,Hyderabad,3.59,27
+ORD-11454,REST-016,Hyderabadi Zaika,CUST-1029,2025-12-21,North Indian,417.24,30,4.8,FlashDrop Delivery,Delayed,Hyderabad,4.26,28
+ORD-10870,REST-007,Bella Napoli Pizza,CUST-1067,2025-09-09,Italian,657.81,17,4.8,FlashDrop Delivery,On Time,Mumbai,1.36,20
+ORD-10980,REST-004,Burger Craft Co.,CUST-1031,2025-07-12,Fast Food,460.1,27,3.5,MetroDash Express,Delayed,Bengaluru,1.78,21
+ORD-10103,REST-011,Royal Mughlai Darbar,CUST-1008,2025-04-05,North Indian,759.97,48,Not given,QuickWheel Logistics,Delayed,Delhi,7.98,39
+ORD-10435,REST-004,Burger Craft Co.,CUST-1101,2025-09-07,Fast Food,120.0,42,2.8,QuickWheel Logistics,Delayed,Bengaluru,4.01,26
+ORD-10075,REST-011,Royal Mughlai Darbar,CUST-1133,2025-10-13,North Indian,301.19,14,4.8,FlashDrop Delivery,On Time,Delhi,2.69,24
+ORD-11375,REST-007,Bella Napoli Pizza,CUST-1072,2025-10-11,Italian,430.1,49,4.6,QuickWheel Logistics,Delayed,Mumbai,9.19,40
+ORD-11106,REST-024,Taco Fiesta,CUST-1140,2025-09-07,Fast Food,240.76,41,,ZipRoute Partners,Delayed,Pune,6.81,36
+ORD-11394,REST-022,Crust & Crumb,CUST-1010,2025-12-29,Italian,511.66,32,4.5,ZipRoute Partners,On Time,Pune,6.83,32
+ORD-10303,REST-020,Chai & Snacks Hub,CUST-1034,2025-01-19,Desserts & Beverages,196.11,27,4.4,FlashDrop Delivery,On Time,Hyderabad,4.48,29
+ORD-11326,REST-011,Royal Mughlai Darbar,CUST-1028,2025-10-08,North Indian,302.05,35,4.8,QuickWheel Logistics,Delayed,Delhi,6.87,34
+ORD-11451,REST-017,Biryani Blues House,CUST-1029,2025-11-29,South Indian,526.76,14,4.5,SwiftBite Fleet,On Time,Hyderabad,2.93,24
+ORD-11254,REST-002,Dosa Plaza Express,CUST-1091,2025-01-09,South Indian,216.66,44,4.3,ZipRoute Partners,Delayed,Bengaluru,8.89,38
+ORD-10763,REST-001,Spice Garden Kitchen,CUST-1106,2025-03-17,North Indian,409.74,35,4.6,ZipRoute Partners,Delayed,Bengaluru,3.57,25
+ORD-10734,REST-004,Burger Craft Co.,CUST-1091,2025-04-30,Fast Food,241.58,27,3.5,FlashDrop Delivery,On Time,Bengaluru,4.57,31
+ORD-10389,REST-023,Madras Cafe,CUST-1080,2025-07-17,South Indian,292.77,38,5.0,UrbanRider Co.,On Time,Pune,8.61,38
+ORD-10236,REST-011,Royal Mughlai Darbar,CUST-1068,2025-05-31,North Indian,668.97,29,4.9,MetroDash Express,Delayed,Delhi,4.02,28
+ORD-11277,REST-011,Royal Mughlai Darbar,CUST-1008,2025-05-29,North Indian,391.44,28,5.0,MetroDash Express,On Time,Delhi,6.07,31
+ORD-10268,REST-017,Biryani Blues House,CUST-1094,2025-09-03,South Indian,215.48,22,4.7,ZipRoute Partners,On Time,Hyderabad,3.07,26
+ORD-10306,REST-017,Biryani Blues House,CUST-1114,2025-12-31,South Indian,201.05,38,4.9,ZipRoute Partners,On Time,Hyderabad,9.73,42
+ORD-10820,REST-019,Noodle & Wok Express,CUST-1139,2025-07-12,Chinese,333.36,31,3.4,MetroDash Express,Delayed,Hyderabad,5.18,30
+ORD-10118,REST-023,Madras Cafe,CUST-1145,2025-11-11,South Indian,387.47,25,4.2,FlashDrop Delivery,On Time,Pune,5.98,32
+ORD-11401,REST-014,The Pasta Bowl,CUST-1038,2025-12-10,Italian,754.96,27,,UrbanRider Co.,Delayed,Delhi,3.5,26
+ORD-10674,REST-014,The Pasta Bowl,CUST-1138,2025-08-07,Italian,597.62,30,4.0,QuickWheel Logistics,Delayed,Delhi,4.25,26
+ORD-10250,REST-005,Green Leaf Bowls,CUST-1041,2025-12-22,Desserts & Beverages,239.61,29,4.1,MetroDash Express,Delayed,Bengaluru,2.86,26
+ORD-11117,REST-011,Royal Mughlai Darbar,CUST-1078,2025-09-26,North Indian,433.27,40,4.5,QuickWheel Logistics,Delayed,Delhi,8.38,35
+ORD-11101,REST-010,Sweet Cravings Bakery,CUST-1112,2025-12-22,Desserts & Beverages,383.34,30,4.7,ZipRoute Partners,Delayed,Mumbai,4.35,28
+ORD-10072,REST-010,Sweet Cravings Bakery,CUST-1017,2025-11-25,Desserts & Beverages,370.69,14,5.0,MetroDash Express,On Time,Mumbai,2.35,24
+ORD-10095,REST-006,Urban Tandoor,CUST-1062,2025-01-10,North Indian,539.08,59,4.6,ZipRoute Partners,Delayed,Mumbai,12.33,50
+ORD-10882,REST-018,Chettinad Mess,CUST-1089,2025-09-05,South Indian,264.71,30,4.0,FlashDrop Delivery,Delayed,Hyderabad,2.9,25
+ORD-10034,REST-007,Bella Napoli Pizza,CUST-1007,2025-07-03,Italian,526.65,33,4.2,SwiftBite Fleet,Delayed,Mumbai,5.63,29
+ORD-10800,REST-010,Sweet Cravings Bakery,CUST-1082,2025-06-04,Desserts & Beverages,346.54,68,4.0,MetroDash Express,Delayed,Mumbai,15.0,53
+ORD-11125,REST-019,Noodle & Wok Express,CUST-1019,2025-01-18,Chinese,169.82,68,3.0,QuickWheel Logistics,Delayed,Hyderabad,13.67,48
+ORD-10449,REST-018,Chettinad Mess,CUST-1009,2025-12-05,South Indian,280.41,36,,ZipRoute Partners,Delayed,Hyderabad,4.38,30
+ORD-10446,REST-011,Royal Mughlai Darbar,CUST-1028,2025-04-16,North Indian,503.04,36,4.5,QuickWheel Logistics,On Time,Delhi,8.86,40
+ORD-10772,REST-022,Crust & Crumb,CUST-1135,2025-08-12,Italian,348.61,21,4.4,SwiftBite Fleet,On Time,Pune,3.74,27
+ORD-10717,REST-004,Burger Craft Co.,CUST-1086,2025-03-29,Fast Food,396.68,36,3.7,FlashDrop Delivery,Delayed,Bengaluru,4.03,26
+ORD-10923,REST-001,Spice Garden Kitchen,CUST-1031,2025-11-24,North Indian,405.1,25,4.8,SwiftBite Fleet,On Time,Bengaluru,5.39,31
+ORD-11171,REST-020,Chai & Snacks Hub,CUST-1094,2025-06-29,Desserts & Beverages,177.59,34,4.3,SwiftBite Fleet,On Time,Hyderabad,7.86,36
+ORD-10937,REST-022,Crust & Crumb,CUST-1135,2025-04-04,Italian,449.05,42,4.6,MetroDash Express,On Time,Pune,11.75,46
+ORD-11056,REST-004,Burger Craft Co.,CUST-1131,2025-02-08,Fast Food,222.82,38,2.7,FlashDrop Delivery,Delayed,Bengaluru,2.26,22
+ORD-10078,REST-014,The Pasta Bowl,CUST-1048,2025-09-07,Italian,188.45,31,4.1,SwiftBite Fleet,Delayed,Delhi,3.63,26
+ORD-10085,REST-022,Crust & Crumb,CUST-1045,2025-12-06,Italian,363.66,34,4.5,MetroDash Express,Delayed,Pune,2.5,27
+ORD-10868,REST-008,Coastal Spice,CUST-1012,2025-01-27,South Indian,504.92,43,3.3,UrbanRider Co.,Delayed,Mumbai,5.99,32
+ORD-10083,REST-004,Burger Craft Co.,CUST-1091,2025-02-22,Fast Food,180.32,51,2.4,SwiftBite Fleet,Delayed,Bengaluru,5.48,32
+ORD-10458,REST-012,Punjabi Dhaba Express,CUST-1038,2025-10-04,North Indian,451.69,35,4.3,SwiftBite Fleet,Delayed,Delhi,6.36,34
+ORD-11472,REST-006,Urban Tandoor,CUST-1122,2025-02-21,North Indian,478.07,44,,UrbanRider Co.,Delayed,Mumbai,6.18,36
+ORD-10677,REST-016,Hyderabadi Zaika,CUST-1009,2025-02-22,North Indian,349.76,30,4.7,FlashDrop Delivery,On Time,Hyderabad,7.55,37
+ORD-11066,REST-001,Spice Garden Kitchen,CUST-1066,2025-08-27,North Indian,385.91,30,4.6,MetroDash Express,On Time,Bengaluru,6.65,34
+ORD-11099,REST-013,Dragonfly Kitchen,CUST-1048,2025-01-06,Chinese,433.84,18,4.1,UrbanRider Co.,On Time,Delhi,1.65,20
+ORD-10437,REST-011,Royal Mughlai Darbar,CUST-1108,2025-03-11,North Indian,476.73,41,3.9,QuickWheel Logistics,Delayed,Delhi,2.46,26
+ORD-10771,REST-009,Momo Junction,CUST-1062,2025-04-22,Fast Food,,36,3.0,UrbanRider Co.,Delayed,Mumbai,2.2,22
+ORD-10645,REST-003,Wok Street Asia,CUST-1021,2025-07-22,Chinese,354.08,29,4.5,FlashDrop Delivery,Delayed,Bengaluru,3.27,25
+ORD-10856,REST-016,Hyderabadi Zaika,CUST-1094,2025-05-02,North Indian,469.53,25,4.7,UrbanRider Co.,On Time,Hyderabad,4.56,30
+ORD-10943,REST-003,Wok Street Asia,CUST-1141,2025-08-08,Chinese,375.19,47,4.0,UrbanRider Co.,Delayed,Bengaluru,6.85,33
+ORD-11223,REST-018,Chettinad Mess,CUST-1139,2025-12-18,South Indian,355.67,24,4.4,ZipRoute Partners,On Time,Hyderabad,2.2,25
+ORD-11146,REST-005,Green Leaf Bowls,CUST-1046,2025-04-08,Desserts & Beverages,296.44,38,4.3,QuickWheel Logistics,Delayed,Bengaluru,2.13,24
+ORD-10405,REST-002,Dosa Plaza Express,CUST-1011,2025-05-08,South Indian,255.35,32,5.0,SwiftBite Fleet,Delayed,Bengaluru,5.64,30
+ORD-11336,REST-016,Hyderabadi Zaika,CUST-1074,2025-07-19,North Indian,405.6,28,4.7,FlashDrop Delivery,On Time,Hyderabad,5.43,35
+ORD-10971,REST-002,Dosa Plaza Express,CUST-1126,2025-06-04,South Indian,297.7,34,4.3,QuickWheel Logistics,Delayed,Bengaluru,6.54,30
+ORD-11222,REST-007,Bella Napoli Pizza,CUST-1122,2025-11-07,Italian,519.33,31,4.5,FlashDrop Delivery,On Time,Mumbai,8.43,38
+ORD-10105,REST-003,Wok Street Asia,CUST-1051,2025-12-16,Chinese,277.88,44,4.0,SwiftBite Fleet,Delayed,Bengaluru,8.72,39
+ORD-10610,REST-017,Biryani Blues House,CUST-1034,2025-10-13,South Indian,596.87,27,4.3,FlashDrop Delivery,On Time,Hyderabad,9.3,40
+ORD-10865,REST-017,Biryani Blues House,CUST-1079,2025-03-14,South Indian,253.65,28,4.6,FlashDrop Delivery,On Time,Hyderabad,9.34,40
+ORD-10689,REST-006,Urban Tandoor,CUST-1142,2025-07-19,North Indian,776.76,31,6.5,QuickWheel Logistics,Delayed,Mumbai,3.18,24
+ORD-10986,REST-001,Spice Garden Kitchen,CUST-1096,2025-09-28,North Indian,558.81,38,4.9,SwiftBite Fleet,On Time,Bengaluru,8.92,40
+ORD-10827,REST-022,Crust & Crumb,CUST-1040,2025-12-04,Italian,480.47,16,4.2,FlashDrop Delivery,On Time,Pune,2.42,22
+ORD-10969,REST-020,Chai & Snacks Hub,CUST-1029,2025-05-30,Desserts & Beverages,175.7,23,4.4,FlashDrop Delivery,On Time,Hyderabad,3.85,28
+ORD-10063,REST-022,Crust & Crumb,CUST-1060,2025-07-11,Italian,497.02,35,4.0,QuickWheel Logistics,Delayed,Pune,3.44,26
+ORD-10282,REST-003,Wok Street Asia,CUST-1021,2025-01-11,Chinese,367.36,30,4.4,FlashDrop Delivery,Delayed,Bengaluru,1.49,23
+ORD-10779,REST-010,Sweet Cravings Bakery,CUST-1097,2025-12-17,Desserts & Beverages,458.42,48,5.0,SwiftBite Fleet,On Time,Mumbai,12.6,50
+ORD-11038,REST-010,Sweet Cravings Bakery,CUST-1042,2025-07-29,Desserts & Beverages,176.5,35,4.1,FlashDrop Delivery,Delayed,Mumbai,4.79,27
+ORD-10239,REST-015,Kebab Factory,CUST-1048,2025-12-09,Fast Food,264.98,59,3.7,MetroDash Express,Delayed,Delhi,15.0,53
+ORD-10224,REST-025,Tandoori Flames,CUST-1030,2025-06-23,North Indian,533.01,0,3.8,SwiftBite Fleet,Delayed,Pune,8.82,37
+ORD-10146,REST-015,Kebab Factory,CUST-1143,2025-05-24,Fast Food,484.28,38,2.7,FlashDrop Delivery,Delayed,Delhi,7.08,31
+ORD-11433,REST-014,The Pasta Bowl,CUST-1023,2025-03-08,Italian,449.18,35,4.1,SwiftBite Fleet,Delayed,Delhi,6.09,33
+ORD-10374,REST-017,Biryani Blues House,CUST-1019,2025-03-01,South Indian,492.48,39,4.2,QuickWheel Logistics,Delayed,Hyderabad,6.32,33
+ORD-11259,REST-014,The Pasta Bowl,CUST-1068,2025-07-18,Italian,467.14,32,4.0,QuickWheel Logistics,Delayed,Delhi,3.36,23
+ORD-10119,REST-006,Urban Tandoor,CUST-1092,2025-04-21,North Indian,453.54,38,Not given,UrbanRider Co.,Delayed,Mumbai,5.01,30
+ORD-11335,REST-010,Sweet Cravings Bakery,CUST-1062,2025-02-25,Desserts & Beverages,241.94,26,Invalid,MetroDash Express,On Time,Mumbai,5.38,30
+ORD-10251,REST-001,Spice Garden Kitchen,CUST-1131,2025-10-06,North Indian,593.15,14,4.4,SwiftBite Fleet,On Time,Bengaluru,2.47,25
+ORD-11480,REST-016,Hyderabadi Zaika,CUST-1129,2025-10-24,North Indian,568.46,33,4.9,UrbanRider Co.,Delayed,Hyderabad,3.57,27
+ORD-10837,REST-008,Coastal Spice,CUST-1147,2025-11-04,South Indian,447.93,39,3.9,ZipRoute Partners,Delayed,Mumbai,1.71,22
+ORD-11329,REST-019,Noodle & Wok Express,CUST-1004,2025-10-17,Chinese,365.67,46,3.5,ZipRoute Partners,Delayed,Hyderabad,5.02,28
+ORD-10010,REST-002,Dosa Plaza Express,CUST-1116,2025-06-27,South Indian,308.44,40,4.1,ZipRoute Partners,Delayed,Bengaluru,3.54,27
+ORD-10450,REST-007,Bella Napoli Pizza,CUST-1132,2025-11-18,Italian,552.57,31,4.3,UrbanRider Co.,Delayed,Mumbai,2.72,24
+ORD-10919,REST-002,Dosa Plaza Express,CUST-1001,2025-07-29,South Indian,286.8,30,4.1,UrbanRider Co.,Delayed,Bengaluru,5.14,29
+ORD-10709,REST-025,Tandoori Flames,CUST-1115,2025-04-08,North Indian,395.14,29,4.3,FlashDrop Delivery,On Time,Pune,3.46,30
+ORD-10256,REST-018,Chettinad Mess,CUST-1144,2025-10-04,South Indian,256.0,33,4.1,MetroDash Express,On Time,Hyderabad,7.75,35
+ORD-10594,REST-017,Biryani Blues House,CUST-1049,2025-10-07,South Indian,380.15,35,4.6,QuickWheel Logistics,Delayed,Hyderabad,6.93,33
+ORD-10390,REST-022,Crust & Crumb,CUST-1005,2025-11-09,Italian,358.93,31,4.3,QuickWheel Logistics,On Time,Pune,5.44,31
+ORD-10995,REST-001,Spice Garden Kitchen,CUST-1001,2025-04-12,North Indian,450.79,19,4.4,SwiftBite Fleet,On Time,Bengaluru,2.01,22
+ORD-11231,REST-012,Punjabi Dhaba Express,CUST-1143,2025-07-07,North Indian,582.15,33,3.7,MetroDash Express,Delayed,Delhi,4.67,28
+ORD-10558,REST-005,Green Leaf Bowls,CUST-1121,2025-07-15,Desserts & Beverages,244.21,24,4.3,MetroDash Express,On Time,Bengaluru,3.48,24
+ORD-11320,REST-010,Sweet Cravings Bakery,CUST-1112,2025-05-30,Desserts & Beverages,366.23,22,4.9,FlashDrop Delivery,On Time,Mumbai,4.83,32
+ORD-10874,REST-019,Noodle & Wok Express,CUST-1114,2025-12-14,Chinese,264.8,38,3.4,MetroDash Express,Delayed,Hyderabad,2.22,22
+ORD-10461,REST-017,Biryani Blues House,CUST-1054,2025-12-24,South Indian,365.92,29,4.5,SwiftBite Fleet,On Time,Hyderabad,5.73,32
+ORD-10724,REST-021,Saffron Curry Point,CUST-1055,2025-01-02,North Indian,513.76,19,4.9,MetroDash Express,On Time,Pune,3.13,26
+ORD-11416,REST-008,Coastal Spice,CUST-1052,2025-10-17,South Indian,520.04,24,4.0,MetroDash Express,Delayed,Mumbai,1.34,21
+ORD-10145,REST-007,Bella Napoli Pizza,CUST-1102,2025-10-20,Italian,472.59,14,4.1,SwiftBite Fleet,On Time,Mumbai,1.2,22
+ORD-10502,REST-012,Punjabi Dhaba Express,CUST-1148,2025-03-19,North Indian,284.1,30,4.2,ZipRoute Partners,Delayed,Delhi,3.87,26
+ORD-11215,REST-004,Burger Craft Co.,CUST-1136,2025-11-16,Fast Food,358.37,38,3.1,QuickWheel Logistics,Delayed,Bengaluru,2.83,23
+ORD-10740,REST-008,Coastal Spice,CUST-1122,2025-11-08,South Indian,456.84,54,3.9,UrbanRider Co.,Delayed,Mumbai,9.16,40
+ORD-11419,REST-019,Noodle & Wok Express,CUST-1134,2025-10-07,Chinese,333.7,44,,QuickWheel Logistics,Delayed,Hyderabad,9.53,40
+ORD-10869,REST-016,Hyderabadi Zaika,CUST-1149,2025-05-19,North Indian,478.37,28,4.7,MetroDash Express,On Time,Hyderabad,9.33,37
+ORD-10732,REST-023,Madras Cafe,CUST-1135,2025-06-24,South Indian,210.31,27,4.9,ZipRoute Partners,On Time,Pune,5.79,28
+ORD-10540,REST-022,Crust & Crumb,CUST-1060,2025-08-17,Italian,427.9,38,4.3,SwiftBite Fleet,On Time,Pune,10.1,43
+ORD-10178,REST-016,Hyderabadi Zaika,CUST-1114,2025-12-26,North Indian,308.47,44,,ZipRoute Partners,Delayed,Hyderabad,6.03,33
+ORD-11482,REST-009,Momo Junction,CUST-1037,2025-03-01,Fast Food,186.86,55,,MetroDash Express,Delayed,Mumbai,5.82,33
+ORD-10698,REST-022,Crust & Crumb,CUST-1080,2025-02-19,Italian,608.62,33,4.4,MetroDash Express,On Time,Pune,7.61,36
+ORD-11369,REST-018,Chettinad Mess,CUST-1144,2025-11-15,South Indian,232.19,28,4.2,UrbanRider Co.,Delayed,Hyderabad,2.43,25
+ORD-11224,REST-006,Urban Tandoor,CUST-1127,2025-08-26,North Indian,525.51,40,4.6,SwiftBite Fleet,On Time,Mumbai,11.63,46
+ORD-10911,REST-002,Dosa Plaza Express,CUST-1116,2025-11-19,South Indian,209.93,26,4.4,FlashDrop Delivery,Delayed,Bengaluru,1.79,24
+ORD-10938,REST-017,Biryani Blues House,CUST-1029,2025-08-29,South Indian,450.59,26,4.5,ZipRoute Partners,On Time,Hyderabad,3.32,26
+ORD-10023,REST-001,Spice Garden Kitchen,CUST-1026,2025-02-20,North Indian,303.02,28,4.5,MetroDash Express,On Time,Bengaluru,6.69,34
+ORD-10008,REST-008,Coastal Spice,CUST-1092,2025-06-17,South Indian,319.3,30,4.2,SwiftBite Fleet,On Time,Mumbai,7.47,34
+ORD-11476,REST-021,Saffron Curry Point,CUST-1150,2025-08-26,North Indian,294.95,24,4.3,QuickWheel Logistics,On Time,Pune,2.51,25
+ORD-10668,REST-003,Wok Street Asia,CUST-1006,2025-08-18,Chinese,460.23,44,,QuickWheel Logistics,Delayed,Bengaluru,2.88,25
+ORD-11189,REST-010,Sweet Cravings Bakery,CUST-1067,2025-04-26,Desserts & Beverages,368.94,32,4.0,ZipRoute Partners,Delayed,Mumbai,1.55,21
+ORD-10358,REST-012,Punjabi Dhaba Express,CUST-1063,2025-05-04,North Indian,501.48,42,4.0,UrbanRider Co.,Delayed,Delhi,5.96,33
+ORD-10784,REST-011,Royal Mughlai Darbar,CUST-1053,2025-03-17,North Indian,716.69,39,4.5,ZipRoute Partners,Delayed,Delhi,5.66,32
+ORD-10736,REST-019,Noodle & Wok Express,CUST-1014,2025-10-31,Chinese,250.92,43,3.1,UrbanRider Co.,Delayed,Hyderabad,3.58,27
+ORD-10330,REST-006,Urban Tandoor,CUST-1057,2025-10-10,North Indian,546.84,31,5.0,QuickWheel Logistics,Delayed,Mumbai,1.2,22
+ORD-11076,REST-023,Madras Cafe,CUST-1065,2025-06-24,South Indian,293.39,37,4.9,QuickWheel Logistics,Delayed,Pune,4.98,31
+ORD-11177,REST-008,Coastal Spice,CUST-1037,2025-09-19,South Indian,528.29,51,3.5,MetroDash Express,Delayed,Mumbai,6.98,36
+ORD-11449,REST-003,Wok Street Asia,CUST-1091,2025-05-01,Chinese,510.48,27,3.6,SwiftBite Fleet,Delayed,Bengaluru,1.3,22
+ORD-10259,REST-013,Dragonfly Kitchen,CUST-1038,2025-05-06,Chinese,158.99,49,3.9,QuickWheel Logistics,Delayed,Delhi,8.62,35
+ORD-10916,REST-019,Noodle & Wok Express,CUST-1084,2025-02-14,Chinese,339.98,38,3.4,QuickWheel Logistics,Delayed,Hyderabad,3.66,26
+ORD-11204,REST-014,The Pasta Bowl,CUST-1023,2025-10-30,Italian,295.95,16,4.7,FlashDrop Delivery,On Time,Delhi,3.83,26
+ORD-10373,REST-002,Dosa Plaza Express,CUST-1071,2025-03-30,South Indian,316.94,35,3.7,MetroDash Express,Delayed,Bengaluru,1.67,23
+ORD-11129,REST-025,Tandoori Flames,CUST-1040,2025-11-13,North Indian,675.84,38,3.9,ZipRoute Partners,Delayed,Pune,5.84,30
+ORD-10963,REST-014,The Pasta Bowl,CUST-1058,2025-07-03,Italian,485.05,24,4.5,UrbanRider Co.,On Time,Delhi,2.83,24
+ORD-10143,REST-010,Sweet Cravings Bakery,CUST-1017,2025-08-10,Desserts & Beverages,291.08,33,5.0,FlashDrop Delivery,Delayed,Mumbai,4.74,32
+ORD-10526,REST-013,Dragonfly Kitchen,CUST-1058,2025-06-14,Chinese,362.39,41,,FlashDrop Delivery,Delayed,Delhi,4.43,29
+ORD-11165,REST-014,The Pasta Bowl,CUST-1138,2025-09-25,Italian,623.46,26,4.1,MetroDash Express,On Time,Delhi,3.45,27
+ORD-10233,REST-023,Madras Cafe,CUST-1010,2025-07-23,South Indian,238.49,25,4.8,UrbanRider Co.,On Time,Pune,3.2,26
+ORD-11316,REST-007,Bella Napoli Pizza,CUST-1052,2025-05-04,Italian,329.3,41,3.5,QuickWheel Logistics,Delayed,Mumbai,5.08,27
+ORD-11458,REST-025,Tandoori Flames,CUST-1035,2025-08-15,North Indian,458.39,34,3.6,UrbanRider Co.,Delayed,Pune,3.63,26
+ORD-10441,REST-014,The Pasta Bowl,CUST-1123,2025-05-31,Italian,228.68,41,4.3,SwiftBite Fleet,Delayed,Delhi,6.9,34
+ORD-10532,REST-008,Coastal Spice,CUST-1057,2025-06-19,South Indian,356.69,43,3.7,MetroDash Express,Delayed,Mumbai,5.4,29
+ORD-11232,REST-012,Punjabi Dhaba Express,CUST-1118,2025-03-29,North Indian,399.2,50,4.0,SwiftBite Fleet,Delayed,Delhi,10.95,44
+ORD-10227,REST-008,Coastal Spice,CUST-1027,2025-05-31,South Indian,465.47,37,4.4,SwiftBite Fleet,Delayed,Mumbai,7.02,36
+ORD-11252,REST-014,The Pasta Bowl,CUST-1073,2025-04-02,Italian,464.81,35,4.3,QuickWheel Logistics,Delayed,Delhi,4.83,32
+ORD-10229,REST-001,Spice Garden Kitchen,CUST-1081,2025-02-17,North Indian,396.52,62,4.0,QuickWheel Logistics,Delayed,Bengaluru,15.0,54
+ORD-11312,REST-005,Green Leaf Bowls,CUST-1081,2025-02-11,Desserts & Beverages,283.05,24,4.1,MetroDash Express,On Time,Bengaluru,2.82,26
+ORD-11330,REST-011,Royal Mughlai Darbar,CUST-1108,2025-03-17,North Indian,492.02,33,5.0,ZipRoute Partners,Delayed,Delhi,3.94,27
+ORD-10213,REST-001,Spice Garden Kitchen,CUST-1131,2025-12-22,North Indian,120.0,42,4.9,ZipRoute Partners,Delayed,Bengaluru,5.98,33
+ORD-10886,REST-001,Spice Garden Kitchen,CUST-1001,2025-01-30,North Indian,278.31,27,4.4,FlashDrop Delivery,On Time,Bengaluru,3.42,27
+ORD-10080,REST-002,Dosa Plaza Express,CUST-1131,2025-03-21,South Indian,311.08,44,4.2,ZipRoute Partners,Delayed,Bengaluru,6.39,34
+ORD-10149,REST-006,Urban Tandoor,CUST-1067,2025-03-14,North Indian,579.98,24,5.0,SwiftBite Fleet,Delayed,Mumbai,1.41,23
+ORD-10815,REST-010,Sweet Cravings Bakery,CUST-1087,2025-07-07,Desserts & Beverages,183.19,54,4.8,QuickWheel Logistics,Delayed,Mumbai,12.09,48
+ORD-10941,REST-020,Chai & Snacks Hub,CUST-1149,2025-09-06,Desserts & Beverages,216.53,21,4.1,UrbanRider Co.,On Time,Hyderabad,2.28,23
+ORD-10950,REST-017,Biryani Blues House,CUST-1124,2025-09-23,South Indian,255.81,43,4.2,ZipRoute Partners,Delayed,Hyderabad,5.26,31
+ORD-10672,REST-016,Hyderabadi Zaika,CUST-1039,2025-09-07,North Indian,507.17,14,4.5,UrbanRider Co.,On Time,Hyderabad,4.54,30
+ORD-11287,REST-003,Wok Street Asia,CUST-1106,2025-08-06,Chinese,449.48,23,4.5,UrbanRider Co.,On Time,Bengaluru,2.89,23
+ORD-10556,REST-024,Taco Fiesta,CUST-1125,2025-06-07,Fast Food,297.51,22,3.6,MetroDash Express,On Time,Pune,4.22,30
+ORD-10945,REST-001,Spice Garden Kitchen,CUST-1136,2025-02-11,North Indian,437.72,37,4.8,UrbanRider Co.,On Time,Bengaluru,8.88,40
+ORD-10134,REST-012,Punjabi Dhaba Express,CUST-1128,2025-01-24,North Indian,552.15,44,4.0,FlashDrop Delivery,On Time,Delhi,12.48,46
+ORD-11134,REST-017,Biryani Blues House,CUST-1134,2025-11-05,South Indian,249.81,20,4.4,ZipRoute Partners,On Time,Hyderabad,3.76,28
+ORD-10824,REST-002,Dosa Plaza Express,CUST-1031,2025-01-18,South Indian,264.16,31,4.7,QuickWheel Logistics,On Time,Bengaluru,6.6,34
+ORD-10409,REST-006,Urban Tandoor,CUST-1067,2025-11-15,North Indian,522.17,29,4.7,MetroDash Express,Delayed,Mumbai,4.08,26
+ORD-10369,REST-011,Royal Mughlai Darbar,CUST-1093,2025-12-05,North Indian,658.42,38,4.4,SwiftBite Fleet,On Time,Delhi,7.94,38
+ORD-10508,REST-006,Urban Tandoor,CUST-1112,2025-06-27,North Indian,700.96,14,4.6,MetroDash Express,On Time,Mumbai,2.58,24
+ORD-11211,REST-015,Kebab Factory,CUST-1018,2025-04-18,Fast Food,303.89,42,3.1,MetroDash Express,Delayed,Delhi,3.78,27
+ORD-10505,REST-011,Royal Mughlai Darbar,CUST-1098,2025-03-24,North Indian,387.34,23,4.8,UrbanRider Co.,On Time,Delhi,7.29,35
+ORD-11365,REST-018,Chettinad Mess,CUST-1084,2025-03-24,South Indian,199.89,26,4.3,MetroDash Express,On Time,Hyderabad,3.96,28
+ORD-10348,REST-018,Chettinad Mess,CUST-1024,2025-02-24,South Indian,182.1,25,Not given,FlashDrop Delivery,On Time,Hyderabad,7.06,35
+ORD-10387,REST-008,Coastal Spice,CUST-1052,2025-07-28,South Indian,489.17,23,4.7,FlashDrop Delivery,On Time,Mumbai,4.96,28
+ORD-10001,REST-020,Chai & Snacks Hub,CUST-1099,2025-11-16,Desserts & Beverages,173.18,41,4.2,QuickWheel Logistics,Delayed,Hyderabad,7.8,35
+ORD-11132,REST-020,Chai & Snacks Hub,CUST-1074,2025-01-07,Desserts & Beverages,222.16,14,5.0,FlashDrop Delivery,On Time,Hyderabad,1.39,20
+ORD-10361,REST-025,Tandoori Flames,CUST-1015,2025-01-19,North Indian,559.59,32,3.7,ZipRoute Partners,Delayed,Pune,1.87,25
+ORD-10895,REST-023,Madras Cafe,CUST-1105,2025-08-08,South Indian,224.2,31,4.5,UrbanRider Co.,On Time,Pune,5.73,32
+ORD-10829,REST-023,Madras Cafe,CUST-1100,2025-01-07,South Indian,288.45,14,4.4,SwiftBite Fleet,On Time,Pune,2.02,20
+ORD-11450,REST-022,Crust & Crumb,CUST-1085,2025-10-16,Italian,535.27,24,4.0,SwiftBite Fleet,Delayed,Pune,4.13,23
+ORD-10476,REST-024,Taco Fiesta,CUST-1080,2025-07-06,Fast Food,446.54,47,3.5,MetroDash Express,Delayed,Pune,8.52,38
+ORD-11313,REST-010,Sweet Cravings Bakery,CUST-1027,2025-10-30,Desserts & Beverages,334.19,14,4.5,SwiftBite Fleet,On Time,Mumbai,3.38,29
+ORD-10058,REST-016,Hyderabadi Zaika,CUST-1054,2025-03-22,North Indian,640.69,28,4.5,SwiftBite Fleet,On Time,Hyderabad,5.69,31
+ORD-10638,REST-016,Hyderabadi Zaika,CUST-1094,2025-02-07,North Indian,442.5,23,4.5,UrbanRider Co.,On Time,Hyderabad,1.44,23
+ORD-11339,REST-013,Dragonfly Kitchen,CUST-1108,2025-03-08,Chinese,486.54,32,3.3,FlashDrop Delivery,Delayed,Delhi,2.84,25
+ORD-11074,REST-011,Royal Mughlai Darbar,CUST-1048,2025-04-30,North Indian,441.24,30,4.8,ZipRoute Partners,On Time,Delhi,4.52,30
+ORD-10991,REST-025,Tandoori Flames,CUST-1100,2025-02-04,North Indian,588.95,40,Not given,QuickWheel Logistics,Delayed,Pune,2.47,25
+ORD-10173,REST-014,The Pasta Bowl,CUST-1093,2025-03-07,Italian,313.52,21,4.3,MetroDash Express,On Time,Delhi,1.74,21
+ORD-10451,REST-025,Tandoori Flames,CUST-1095,2025-07-18,North Indian,447.78,49,3.4,SwiftBite Fleet,Delayed,Pune,6.51,34
+ORD-10126,REST-002,Dosa Plaza Express,CUST-1076,2025-01-01,South Indian,388.95,95,1.9,SwiftBite Fleet,Delayed,Bengaluru,8.5,25
+ORD-11420,REST-021,Saffron Curry Point,CUST-1090,2025-01-13,North Indian,217.61,31,4.2,FlashDrop Delivery,On Time,Pune,6.07,32
+ORD-10531,REST-016,Hyderabadi Zaika,CUST-1094,2025-04-18,North Indian,532.8,22,5.8,SwiftBite Fleet,On Time,Hyderabad,4.4,28
+ORD-10858,REST-019,Noodle & Wok Express,CUST-1049,2025-11-22,Chinese,309.52,30,3.7,MetroDash Express,Delayed,Hyderabad,4.5,28
+ORD-10714,REST-007,Bella Napoli Pizza,CUST-1062,2025-09-27,Italian,506.85,41,4.0,FlashDrop Delivery,Delayed,Mumbai,2.62,25
+ORD-10091,REST-017,Biryani Blues House,CUST-1079,2025-08-06,South Indian,377.37,30,4.4,ZipRoute Partners,Delayed,Hyderabad,4.33,28
+ORD-11486,REST-013,Dragonfly Kitchen,CUST-1143,2025-06-30,Chinese,347.22,38,,FlashDrop Delivery,Delayed,Delhi,6.36,33
+ORD-10182,REST-001,Spice Garden Kitchen,CUST-1126,2025-04-27,North Indian,599.69,28,4.2,FlashDrop Delivery,Delayed,Bengaluru,2.82,25
+ORD-10876,REST-020,Chai & Snacks Hub,CUST-1004,2025-07-28,Desserts & Beverages,134.87,38,4.4,ZipRoute Partners,Delayed,Hyderabad,6.94,31
+ORD-11036,REST-006,Urban Tandoor,CUST-1007,2025-08-14,North Indian,496.82,31,5.0,,On Time,Mumbai,7.17,34
+ORD-10787,REST-014,The Pasta Bowl,CUST-1008,2025-10-27,Italian,424.27,36,4.3,QuickWheel Logistics,Delayed,Delhi,2.86,25
+ORD-10415,REST-014,The Pasta Bowl,CUST-1018,2025-09-06,Italian,398.36,37,4.1,UrbanRider Co.,Delayed,Delhi,6.09,32
+ORD-10252,REST-013,Dragonfly Kitchen,CUST-1083,2025-08-18,Chinese,397.07,44,3.6,QuickWheel Logistics,Delayed,Delhi,6.36,32
+ORD-10070,REST-020,Chai & Snacks Hub,CUST-1059,2025-03-31,Desserts & Beverages,157.03,36,Not given,SwiftBite Fleet,On Time,Hyderabad,10.01,42
+ORD-10804,REST-009,Momo Junction,CUST-1112,2025-04-12,Fast Food,333.14,61,2.7,QuickWheel Logistics,Delayed,Mumbai,4.46,28
+ORD-10132,REST-011,Royal Mughlai Darbar,CUST-1038,2025-11-06,North Indian,346.64,32,4.8,ZipRoute Partners,Delayed,Delhi,2.94,26
+ORD-10301,REST-002,Dosa Plaza Express,CUST-1086,2025-10-28,South Indian,288.63,40,9.9,FlashDrop Delivery,On Time,Bengaluru,9.77,42
+ORD-11247,REST-008,Coastal Spice,CUST-1112,2025-06-24,South Indian,630.46,29,3.6,QuickWheel Logistics,Delayed,Mumbai,1.77,20
+ORD-10327,REST-020,Chai & Snacks Hub,CUST-1139,2025-04-29,Desserts & Beverages,150.31,34,,ZipRoute Partners,Delayed,Hyderabad,7.26,33
+ORD-11500,REST-016,Hyderabadi Zaika,CUST-1054,2025-05-28,North Indian,308.69,22,4.2,FlashDrop Delivery,On Time,Hyderabad,6.25,32
+ORD-11139,REST-015,Kebab Factory,CUST-1003,2025-03-19,Fast Food,363.96,34,3.4,MetroDash Express,Delayed,Delhi,3.48,26
+ORD-10500,REST-010,Sweet Cravings Bakery,CUST-1067,2025-03-15,Desserts & Beverages,354.49,21,4.9,FlashDrop Delivery,On Time,Mumbai,2.97,26
+ORD-10342,REST-003,Wok Street Asia,CUST-1101,2025-10-03,Chinese,410.47,35,4.1,SwiftBite Fleet,Delayed,Bengaluru,5.24,31
+ORD-10833,REST-017,Biryani Blues House,CUST-1059,2025-06-04,South Indian,484.31,47,4.2,QuickWheel Logistics,Delayed,Hyderabad,8.23,40
+ORD-10365,REST-013,Dragonfly Kitchen,CUST-1028,2025-11-04,Chinese,323.74,42,4.1,QuickWheel Logistics,Delayed,Delhi,5.85,32
+ORD-10496,REST-022,Crust & Crumb,CUST-1110,2025-05-21,Italian,357.95,24,4.5,SwiftBite Fleet,On Time,Pune,7.44,37
+ORD-11429,REST-014,The Pasta Bowl,CUST-1128,2025-07-31,Italian,612.93,24,4.5,QuickWheel Logistics,On Time,Delhi,2.64,26
+ORD-10339,REST-017,Biryani Blues House,CUST-1089,2025-09-05,South Indian,306.5,35,4.6,MetroDash Express,On Time,Hyderabad,8.41,38
+ORD-10422,REST-018,Chettinad Mess,CUST-1069,2025-06-29,South Indian,208.94,27,4.3,SwiftBite Fleet,On Time,Hyderabad,5.93,34
+ORD-10165,REST-005,Green Leaf Bowls,CUST-1056,2025-10-12,Desserts & Beverages,258.28,29,5.0,UrbanRider Co.,On Time,Bengaluru,4.18,31
+ORD-10029,REST-021,Saffron Curry Point,CUST-1050,2025-02-25,North Indian,252.16,29,4.4,MetroDash Express,On Time,Pune,7.17,35
+ORD-10517,REST-023,Madras Cafe,CUST-1020,2025-04-01,South Indian,227.3,18,4.6,QuickWheel Logistics,On Time,Pune,2.52,25
+ORD-10194,REST-009,Momo Junction,CUST-1027,2025-03-07,Fast Food,274.04,57,2.2,QuickWheel Logistics,Delayed,Mumbai,2.84,24
+ORD-11010,REST-025,Tandoori Flames,CUST-1135,2025-05-09,North Indian,424.85,39,3.4,MetroDash Express,Delayed,Pune,2.48,25
+ORD-11396,REST-003,Wok Street Asia,CUST-1086,2025-02-26,Chinese,399.32,39,3.9,UrbanRider Co.,Delayed,Bengaluru,,29
+ORD-10946,REST-025,Tandoori Flames,CUST-1035,2025-05-03,North Indian,634.37,46,3.9,SwiftBite Fleet,Delayed,Pune,7.94,36
+ORD-11395,REST-006,Urban Tandoor,CUST-1092,2025-11-12,North Indian,355.01,22,4.8,UrbanRider Co.,On Time,Mumbai,4.21,27
+ORD-10170,REST-023,Madras Cafe,CUST-1055,2025-09-04,South Indian,219.03,36,3.9,QuickWheel Logistics,Delayed,Pune,4.19,30
+ORD-10168,REST-021,Saffron Curry Point,CUST-1035,2025-11-04,North Indian,467.25,26,3.9,QuickWheel Logistics,On Time,Pune,3.21,26
+ORD-10653,REST-016,Hyderabadi Zaika,CUST-1094,2025-05-28,North Indian,,26,4.6,ZipRoute Partners,Delayed,Hyderabad,2.85,22
+ORD-10174,REST-005,Green Leaf Bowls,CUST-1111,2025-11-01,Desserts & Beverages,196.88,29,4.2,MetroDash Express,On Time,Bengaluru,4.3,29
+ORD-10519,REST-003,Wok Street Asia,CUST-1136,2025-07-23,Chinese,340.49,24,4.6,MetroDash Express,Delayed,Bengaluru,2.22,22
+ORD-11244,REST-022,Crust & Crumb,CUST-1020,2025-08-29,Italian,597.96,34,4.8,MetroDash Express,On Time,Pune,6.48,34
+ORD-11210,REST-022,Crust & Crumb,CUST-1060,2025-05-02,Italian,418.95,28,4.1,QuickWheel Logistics,Delayed,Pune,2.47,24
+ORD-10913,REST-005,Green Leaf Bowls,CUST-1031,2025-09-15,Desserts & Beverages,270.21,39,4.6,UrbanRider Co.,Delayed,Bengaluru,7.95,37
+ORD-10492,REST-011,Royal Mughlai Darbar,CUST-1118,2025-06-26,North Indian,537.32,35,4.9,UrbanRider Co.,Delayed,Delhi,4.55,28
+ORD-10954,REST-018,Chettinad Mess,CUST-1059,2025-01-11,South Indian,352.65,18,3.7,SwiftBite Fleet,On Time,Hyderabad,2.26,23
+ORD-10074,REST-012,Punjabi Dhaba Express,CUST-1053,2025-05-21,North Indian,409.37,18,4.6,SwiftBite Fleet,On Time,Delhi,2.36,24
+ORD-11285,REST-003,Wok Street Asia,CUST-1031,2025-12-02,Chinese,304.49,18,Not given,FlashDrop Delivery,On Time,Bengaluru,2.34,21
+ORD-10588,REST-006,Urban Tandoor,CUST-1087,2025-03-25,North Indian,554.82,19,4.7,ZipRoute Partners,On Time,Mumbai,2.14,21
+ORD-10751,REST-009,Momo Junction,CUST-1042,2025-01-17,Fast Food,150.96,56,3.0,UrbanRider Co.,Delayed,Mumbai,3.86,26
+ORD-10658,REST-002,Dosa Plaza Express,CUST-1146,2025-11-05,South Indian,256.29,295,4.6,SwiftBite Fleet,On Time,Bengaluru,9.23,42
+ORD-10843,REST-016,Hyderabadi Zaika,CUST-1004,2025-07-15,North Indian,493.12,27,4.9,QuickWheel Logistics,On Time,Hyderabad,5.97,28
+ORD-10235,REST-001,Spice Garden Kitchen,CUST-1101,2025-10-28,North Indian,510.29,47,4.7,ZipRoute Partners,Delayed,Bengaluru,9.78,40
+ORD-10733,REST-016,Hyderabadi Zaika,CUST-1074,2025-02-16,North Indian,248.0,15,5.0,FlashDrop Delivery,On Time,Hyderabad,2.26,23
+ORD-10215,REST-013,Dragonfly Kitchen,CUST-1083,2025-12-21,Chinese,372.54,25,3.7,MetroDash Express,On Time,Delhi,2.5,25
+ORD-10163,REST-020,Chai & Snacks Hub,CUST-1139,2025-09-02,Desserts & Beverages,241.23,58,4.2,QuickWheel Logistics,Delayed,Hyderabad,14.62,55
+ORD-10133,REST-017,Biryani Blues House,CUST-1129,2025-01-01,South Indian,384.21,17,,SwiftBite Fleet,On Time,Hyderabad,1.97,23
+ORD-11212,REST-024,Taco Fiesta,CUST-1065,2025-11-21,Fast Food,362.82,29,4.4,SwiftBite Fleet,Delayed,Pune,2.67,26
+ORD-10223,REST-020,Chai & Snacks Hub,CUST-1079,2025-12-09,Desserts & Beverages,203.4,51,4.0,UrbanRider Co.,On Time,Hyderabad,14.1,51
+ORD-11354,REST-023,Madras Cafe,CUST-1115,2025-03-01,South Indian,126.72,18,4.7,MetroDash Express,On Time,Pune,4.08,27
+ORD-10935,REST-007,Bella Napoli Pizza,CUST-1012,2025-01-03,Italian,284.25,40,4.7,MetroDash Express,Delayed,Mumbai,8.57,37
+ORD-10186,REST-025,Tandoori Flames,CUST-1035,2025-06-07,North Indian,248.65,31,4.0,SwiftBite Fleet,Delayed,Pune,4.69,28
+ORD-10042,REST-020,Chai & Snacks Hub,CUST-1094,2025-05-25,Desserts & Beverages,313.83,51,4.2,QuickWheel Logistics,Delayed,Hyderabad,9.45,42
+ORD-10693,REST-011,Royal Mughlai Darbar,CUST-1083,2025-02-28,North Indian,814.01,44,4.5,QuickWheel Logistics,Delayed,Delhi,8.07,38
+ORD-10109,REST-025,Tandoori Flames,CUST-1045,2025-01-24,North Indian,478.11,41,4.0,MetroDash Express,Delayed,Pune,7.73,36
+ORD-10039,REST-013,Dragonfly Kitchen,CUST-1108,2025-10-28,Chinese,234.0,59,3.9,ZipRoute Partners,Delayed,Delhi,10.81,43
+ORD-10569,REST-002,Dosa Plaza Express,CUST-1051,2025-01-28,South Indian,282.18,31,4.6,FlashDrop Delivery,Delayed,Bengaluru,,22
+ORD-11402,REST-023,Madras Cafe,CUST-1085,2025-04-23,South Indian,276.17,27,4.2,FlashDrop Delivery,On Time,Pune,7.3,36
+ORD-11299,REST-024,Taco Fiesta,CUST-1150,2025-11-09,Fast Food,259.32,48,3.9,FlashDrop Delivery,Delayed,Pune,8.2,39
+ORD-11477,REST-008,Coastal Spice,CUST-1097,2025-03-30,South Indian,388.51,43,3.9,UrbanRider Co.,Delayed,Mumbai,4.66,29
+ORD-10484,REST-001,Spice Garden Kitchen,CUST-1141,2025-11-30,North Indian,656.88,32,5.0,MetroDash Express,On Time,Bengaluru,6.42,36
+ORD-10469,REST-002,Dosa Plaza Express,CUST-1026,2025-08-15,South Indian,283.17,14,4.4,SwiftBite Fleet,On Time,Bengaluru,2.8,22
+ORD-10891,REST-008,Coastal Spice,CUST-1022,2025-04-10,South Indian,427.32,39,3.7,MetroDash Express,Delayed,Mumbai,3.66,25
+ORD-10948,REST-011,Royal Mughlai Darbar,CUST-1048,2025-04-18,North Indian,467.86,35,4.7,MetroDash Express,Delayed,Delhi,7.04,33
+ORD-11037,REST-006,Urban Tandoor,CUST-1147,2025-08-26,North Indian,510.79,25,4.8,MetroDash Express,On Time,Mumbai,6.64,33
+ORD-10885,REST-021,Saffron Curry Point,CUST-1135,2025-03-08,North Indian,385.23,44,5.0,FlashDrop Delivery,Delayed,Pune,10.99,42
+ORD-11297,REST-016,Hyderabadi Zaika,CUST-1094,2025-06-23,North Indian,389.39,50,4.8,UrbanRider Co.,On Time,Hyderabad,15.0,54
+ORD-10851,REST-011,Royal Mughlai Darbar,CUST-1068,2025-11-21,North Indian,543.1,22,4.3,MetroDash Express,On Time,Delhi,2.6,24
+ORD-10735,REST-011,Royal Mughlai Darbar,CUST-1128,2025-05-26,North Indian,480.21,27,Not given,QuickWheel Logistics,Delayed,Delhi,3.14,26
+ORD-10718,REST-015,Kebab Factory,CUST-1113,2025-08-25,Fast Food,246.12,37,3.3,,Delayed,Delhi,4.21,27
+ORD-10455,REST-022,Crust & Crumb,CUST-1050,2025-09-02,Italian,684.26,23,4.1,QuickWheel Logistics,Delayed,Pune,1.14,21
+ORD-10265,REST-002,Dosa Plaza Express,CUST-1021,2025-10-05,South Indian,240.07,34,4.8,FlashDrop Delivery,Delayed,Bengaluru,6.21,33
+ORD-10076,REST-013,Dragonfly Kitchen,CUST-1148,2025-08-15,Chinese,461.08,51,3.7,ZipRoute Partners,Delayed,Delhi,5.46,29
+ORD-10445,REST-010,Sweet Cravings Bakery,CUST-1062,2025-06-10,Desserts & Beverages,191.28,32,,UrbanRider Co.,On Time,Mumbai,7.16,35
+ORD-10396,REST-011,Royal Mughlai Darbar,CUST-1023,2025-09-14,North Indian,450.04,29,5.0,FlashDrop Delivery,On Time,Delhi,5.71,32
+ORD-10177,REST-002,Dosa Plaza Express,CUST-1021,2025-10-12,South Indian,159.07,26,4.1,QuickWheel Logistics,Delayed,Bengaluru,1.05,20
+ORD-11343,REST-013,Dragonfly Kitchen,CUST-1108,2025-01-18,Chinese,402.9,38,3.4,,Delayed,Delhi,5.57,30
+ORD-11156,REST-002,Dosa Plaza Express,CUST-1136,2025-11-11,South Indian,257.43,50,4.4,ZipRoute Partners,Delayed,Bengaluru,9.1,41
+ORD-11380,REST-019,Noodle & Wok Express,CUST-1089,2025-12-01,Chinese,351.25,38,3.4,UrbanRider Co.,Delayed,Hyderabad,2.59,24
+ORD-10596,REST-001,Spice Garden Kitchen,CUST-1006,2025-10-12,North Indian,511.39,33,4.6,UrbanRider Co.,Delayed,Bengaluru,2.85,26
+ORD-10062,REST-014,The Pasta Bowl,CUST-1133,2025-11-12,Italian,466.15,40,4.1,QuickWheel Logistics,Delayed,Delhi,6.38,36
+ORD-10873,REST-023,Madras Cafe,CUST-1125,2025-12-18,South Indian,200.67,17,4.2,FlashDrop Delivery,On Time,Pune,4.11,27
+ORD-11147,REST-012,Punjabi Dhaba Express,CUST-1068,2025-03-17,North Indian,339.49,42,3.8,QuickWheel Logistics,Delayed,Delhi,5.23,31
+ORD-11441,REST-008,Coastal Spice,CUST-1012,2025-03-29,South Indian,424.01,69,3.2,QuickWheel Logistics,Delayed,Mumbai,12.77,52
+ORD-10279,REST-013,Dragonfly Kitchen,CUST-1018,2025-12-15,Chinese,538.62,36,3.9,UrbanRider Co.,Delayed,Delhi,3.37,27
+ORD-10037,REST-002,Dosa Plaza Express,CUST-1091,2025-02-02,South Indian,370.02,28,4.6,ZipRoute Partners,Delayed,Bengaluru,1.73,20
+ORD-10663,REST-010,Sweet Cravings Bakery,CUST-1042,2025-06-03,Desserts & Beverages,226.92,30,4.8,SwiftBite Fleet,On Time,Mumbai,11.28,43
+ORD-11386,REST-006,Urban Tandoor,CUST-1032,2025-05-05,North Indian,657.99,34,4.8,FlashDrop Delivery,Delayed,Mumbai,6.31,32
+ORD-11111,REST-011,Royal Mughlai Darbar,CUST-1108,2025-07-02,North Indian,856.57,48,4.0,ZipRoute Partners,Delayed,Delhi,5.43,34
+ORD-10978,REST-007,Bella Napoli Pizza,CUST-1002,2025-12-19,Italian,387.41,39,4.4,SwiftBite Fleet,Delayed,Mumbai,6.89,34
+ORD-10739,REST-002,Dosa Plaza Express,CUST-1051,2025-11-25,South Indian,215.55,46,4.0,ZipRoute Partners,Delayed,Bengaluru,5.81,33
+ORD-10192,REST-009,Momo Junction,CUST-1122,2025-03-23,Fast Food,315.76,66,2.6,MetroDash Express,Delayed,Mumbai,8.23,37
+ORD-10920,REST-021,Saffron Curry Point,CUST-1105,2025-11-06,North Indian,555.67,88,2.3,FlashDrop Delivery,Delayed,Pune,8.5,27
+ORD-10457,REST-018,Chettinad Mess,CUST-1119,2025-09-26,South Indian,284.83,34,3.5,SwiftBite Fleet,Delayed,Hyderabad,1.57,23
+ORD-10676,REST-001,Spice Garden Kitchen,CUST-1146,2025-11-01,North Indian,452.03,50,3.9,UrbanRider Co.,Delayed,Bengaluru,6.34,34
+ORD-10761,REST-014,The Pasta Bowl,CUST-1023,2025-12-02,Italian,560.79,26,4.3,QuickWheel Logistics,Delayed,Delhi,1.87,24
+ORD-11387,REST-011,Royal Mughlai Darbar,CUST-1053,2025-04-16,North Indian,642.38,17,5.0,FlashDrop Delivery,On Time,Delhi,3.16,25
+ORD-10729,REST-018,Chettinad Mess,CUST-1119,2025-07-02,South Indian,292.78,52,4.3,ZipRoute Partners,Delayed,Hyderabad,9.1,44
+ORD-10413,REST-018,Chettinad Mess,CUST-1094,2025-10-15,South Indian,225.18,14,6.5,SwiftBite Fleet,On Time,Hyderabad,1.36,23
+ORD-10826,REST-001,Spice Garden Kitchen,CUST-1046,2025-09-15,North Indian,538.08,35,4.3,FlashDrop Delivery,Delayed,Bengaluru,6.07,34
+ORD-10617,REST-010,Sweet Cravings Bakery,CUST-1017,2025-10-24,Desserts & Beverages,256.19,31,4.7,ZipRoute Partners,On Time,Mumbai,4.71,31
+ORD-10115,REST-007,Bella Napoli Pizza,CUST-1042,2025-12-03,Italian,225.93,36,4.3,ZipRoute Partners,Delayed,Mumbai,5.89,29
+ORD-10418,REST-016,Hyderabadi Zaika,CUST-1019,2025-01-12,North Indian,346.66,30,4.3,UrbanRider Co.,On Time,Hyderabad,10.46,42
+ORD-11463,REST-017,Biryani Blues House,CUST-1089,2025-01-11,South Indian,376.91,30,4.5,UrbanRider Co.,Delayed,Hyderabad,4.11,27
+ORD-10970,REST-024,Taco Fiesta,CUST-1145,2025-03-21,Fast Food,400.5,21,4.0,MetroDash Express,On Time,Pune,2.22,22
+ORD-10605,REST-013,Dragonfly Kitchen,CUST-1128,2025-11-10,Chinese,423.62,34,3.6,QuickWheel Logistics,Delayed,Delhi,4.69,31
+ORD-11469,REST-025,Tandoori Flames,CUST-1025,2025-03-09,North Indian,578.4,61,3.0,QuickWheel Logistics,Delayed,Pune,9.76,42
+ORD-10090,REST-021,Saffron Curry Point,CUST-1030,2025-08-17,North Indian,285.59,30,4.6,SwiftBite Fleet,On Time,Pune,8.28,38
+ORD-10849,REST-001,Spice Garden Kitchen,CUST-1041,2025-08-05,North Indian,446.83,29,4.7,QuickWheel Logistics,Delayed,Bengaluru,3.35,26
+ORD-11173,REST-013,Dragonfly Kitchen,CUST-1123,2025-08-24,Chinese,481.29,42,3.8,MetroDash Express,Delayed,Delhi,5.52,31
+ORD-11468,REST-010,Sweet Cravings Bakery,CUST-1137,2025-07-25,Desserts & Beverages,231.05,34,4.3,MetroDash Express,Delayed,Mumbai,4.76,32
+ORD-10754,REST-002,Dosa Plaza Express,CUST-1111,2025-03-01,South Indian,252.68,33,4.4,MetroDash Express,Delayed,Bengaluru,,25
+ORD-10499,REST-004,Burger Craft Co.,CUST-1081,2025-10-14,Fast Food,328.89,58,3.0,UrbanRider Co.,Delayed,Bengaluru,8.39,40
+ORD-10012,REST-025,Tandoori Flames,CUST-1040,2025-10-02,North Indian,555.88,30,3.4,ZipRoute Partners,Delayed,Pune,2.64,23
+ORD-10397,REST-024,Taco Fiesta,CUST-1080,2025-06-09,Fast Food,428.24,23,3.7,UrbanRider Co.,On Time,Pune,2.98,27
+ORD-10285,REST-016,Hyderabadi Zaika,CUST-1124,2025-09-13,North Indian,487.93,14,4.7,MetroDash Express,On Time,Hyderabad,1.61,21
+ORD-11067,REST-020,Chai & Snacks Hub,CUST-1039,2025-11-28,Desserts & Beverages,120.0,39,4.5,UrbanRider Co.,Delayed,Hyderabad,7.83,36
+ORD-10691,REST-012,Punjabi Dhaba Express,CUST-1098,2025-03-30,North Indian,355.77,28,4.0,UrbanRider Co.,On Time,Delhi,4.5,31
+ORD-11261,REST-025,Tandoori Flames,CUST-1090,2025-03-30,North Indian,409.99,41,3.9,QuickWheel Logistics,Delayed,Pune,8.57,39
+ORD-10087,REST-005,Green Leaf Bowls,CUST-1096,2025-09-29,Desserts & Beverages,290.98,61,4.1,ZipRoute Partners,Delayed,Bengaluru,11.39,46
+ORD-10690,REST-018,Chettinad Mess,CUST-1129,2025-11-12,South Indian,242.57,30,4.7,SwiftBite Fleet,On Time,Hyderabad,7.99,36
+ORD-10852,REST-010,Sweet Cravings Bakery,CUST-1127,2025-09-23,Desserts & Beverages,309.38,34,4.6,FlashDrop Delivery,On Time,Mumbai,7.74,34
+ORD-10160,REST-011,Royal Mughlai Darbar,CUST-1123,2025-10-04,North Indian,298.14,29,4.8,MetroDash Express,On Time,Delhi,7.05,34
+ORD-10896,REST-010,Sweet Cravings Bakery,CUST-1017,2025-05-24,Desserts & Beverages,487.11,27,4.4,FlashDrop Delivery,On Time,Mumbai,5.6,31
+ORD-11366,REST-012,Punjabi Dhaba Express,CUST-1073,2025-09-05,North Indian,450.11,30,4.2,FlashDrop Delivery,Delayed,Delhi,2.83,28
+ORD-10258,REST-021,Saffron Curry Point,CUST-1145,2025-07-03,North Indian,456.49,21,5.0,SwiftBite Fleet,On Time,Pune,4.83,30
+ORD-10336,REST-009,Momo Junction,CUST-1002,2025-08-22,Fast Food,211.7,50,3.0,UrbanRider Co.,Delayed,Mumbai,3.99,31
+ORD-11442,REST-013,Dragonfly Kitchen,CUST-1143,2025-03-31,Chinese,570.31,37,4.2,QuickWheel Logistics,Delayed,Delhi,5.47,30
+ORD-11040,REST-022,Crust & Crumb,CUST-1065,2025-02-01,Italian,246.1,32,4.6,UrbanRider Co.,Delayed,Pune,4.23,26
+ORD-10516,REST-007,Bella Napoli Pizza,CUST-1142,2025-01-27,Italian,511.36,39,3.8,UrbanRider Co.,Delayed,Mumbai,2.3,24
+ORD-11016,REST-016,Hyderabadi Zaika,CUST-1004,2025-11-15,North Indian,234.45,28,4.5,SwiftBite Fleet,Delayed,Hyderabad,3.13,27
+ORD-10769,REST-023,Madras Cafe,CUST-1125,2025-03-29,South Indian,146.6,40,5.0,SwiftBite Fleet,On Time,Pune,10.98,45
+ORD-11349,REST-003,Wok Street Asia,CUST-1111,2025-06-01,Chinese,288.43,43,3.7,QuickWheel Logistics,Delayed,Bengaluru,3.34,26
+ORD-10762,REST-014,The Pasta Bowl,CUST-1128,2025-08-17,Italian,441.85,36,4.3,MetroDash Express,Delayed,Delhi,3.81,25
+ORD-11382,REST-015,Kebab Factory,CUST-1048,2025-08-12,Fast Food,286.1,45,2.8,FlashDrop Delivery,Delayed,Delhi,5.39,30
+ORD-10522,REST-011,Royal Mughlai Darbar,CUST-1073,2025-04-16,North Indian,750.87,35,4.9,SwiftBite Fleet,On Time,Delhi,6.42,37
+ORD-10023,REST-001,Spice Garden Kitchen,CUST-1026,2025-02-20,North Indian,303.02,28,4.5,MetroDash Express,On Time,Bengaluru,6.69,34
+ORD-10357,REST-019,Noodle & Wok Express,CUST-1054,2025-02-23,Chinese,309.01,50,3.1,FlashDrop Delivery,Delayed,Hyderabad,8.27,38
+ORD-11304,REST-011,Royal Mughlai Darbar,CUST-1003,2025-11-28,North Indian,660.22,31,4.7,UrbanRider Co.,On Time,Delhi,8.71,39
+ORD-10341,REST-011,Royal Mughlai Darbar,CUST-1008,2025-03-15,North Indian,481.98,18,4.6,MetroDash Express,On Time,Delhi,2.69,24
+ORD-10432,REST-008,Coastal Spice,CUST-1017,2025-12-19,South Indian,298.46,42,4.1,QuickWheel Logistics,Delayed,Mumbai,6.94,37
+ORD-10474,REST-001,Spice Garden Kitchen,CUST-1141,2025-07-15,North Indian,363.14,23,4.8,SwiftBite Fleet,On Time,Bengaluru,6.67,33
+ORD-10218,REST-007,Bella Napoli Pizza,CUST-1077,2025-11-12,Italian,533.49,33,4.2,QuickWheel Logistics,Delayed,Mumbai,5.29,32
+ORD-10912,REST-016,Hyderabadi Zaika,CUST-1144,2025-08-13,North Indian,495.97,24,5.0,SwiftBite Fleet,On Time,Hyderabad,6.69,32
+ORD-11235,REST-016,Hyderabadi Zaika,CUST-1074,2025-01-30,North Indian,374.01,48,5.0,UrbanRider Co.,Delayed,Hyderabad,12.44,47
+ORD-11012,REST-020,Chai & Snacks Hub,CUST-1099,2025-04-24,Desserts & Beverages,265.97,41,4.6,FlashDrop Delivery,Delayed,Hyderabad,,34
+ORD-11494,REST-012,Punjabi Dhaba Express,CUST-1143,2025-02-16,North Indian,366.35,25,4.3,UrbanRider Co.,Delayed,Delhi,1.48,21
+ORD-10094,REST-019,Noodle & Wok Express,CUST-1099,2025-10-23,Chinese,262.35,50,3.5,ZipRoute Partners,Delayed,Hyderabad,10.54,43
+ORD-11009,REST-010,Sweet Cravings Bakery,CUST-1107,2025-02-11,Desserts & Beverages,352.01,41,4.5,SwiftBite Fleet,Delayed,Mumbai,4.96,32
+ORD-11071,REST-013,Dragonfly Kitchen,CUST-1058,2025-03-27,Chinese,272.44,40,3.7,UrbanRider Co.,Delayed,Delhi,5.02,32
+ORD-11093,REST-015,Kebab Factory,CUST-1148,2025-12-19,Fast Food,411.68,75,3.0,UrbanRider Co.,Delayed,Delhi,11.24,48
+ORD-10697,REST-008,Coastal Spice,CUST-1102,2025-04-22,South Indian,432.47,40,4.3,FlashDrop Delivery,Delayed,Mumbai,7.65,39
+ORD-11376,REST-012,Punjabi Dhaba Express,CUST-1008,2025-12-04,North Indian,310.6,37,3.2,ZipRoute Partners,Delayed,Delhi,4.84,26
+ORD-10997,REST-018,Chettinad Mess,CUST-1089,2025-10-06,South Indian,212.37,45,4.8,ZipRoute Partners,Delayed,Hyderabad,9.18,42
+ORD-10154,REST-021,Saffron Curry Point,CUST-1055,2025-02-18,North Indian,579.17,27,4.8,FlashDrop Delivery,On Time,Pune,5.75,32
+ORD-11100,REST-024,Taco Fiesta,CUST-1010,2025-01-01,Fast Food,259.54,31,3.7,ZipRoute Partners,Delayed,Pune,3.98,27
+ORD-11332,REST-012,Punjabi Dhaba Express,CUST-1123,2025-04-17,North Indian,340.32,26,4.6,FlashDrop Delivery,On Time,Delhi,2.8,28
+ORD-10647,REST-007,Bella Napoli Pizza,CUST-1082,2025-10-28,Italian,570.92,27,4.9,UrbanRider Co.,Delayed,Mumbai,3.97,26
+ORD-10790,REST-006,Urban Tandoor,CUST-1067,2025-07-20,North Indian,665.22,35,4.6,MetroDash Express,Delayed,Mumbai,5.07,31
+ORD-10581,REST-010,Sweet Cravings Bakery,CUST-1082,2025-12-05,Desserts & Beverages,208.29,33,4.6,SwiftBite Fleet,On Time,Mumbai,6.43,35
+ORD-10704,REST-015,Kebab Factory,CUST-1113,2025-12-03,Fast Food,230.91,69,3.5,QuickWheel Logistics,Delayed,Delhi,15.0,52
+ORD-11291,REST-008,Coastal Spice,CUST-1012,2025-03-14,South Indian,334.38,60,4.0,ZipRoute Partners,Delayed,Mumbai,9.25,40
+ORD-10488,REST-004,Burger Craft Co.,CUST-1086,2025-09-10,Fast Food,317.32,31,3.6,SwiftBite Fleet,Delayed,Bengaluru,1.16,21
+ORD-10560,REST-014,The Pasta Bowl,CUST-1088,2025-06-18,Italian,621.52,19,4.1,SwiftBite Fleet,On Time,Delhi,1.64,21
+ORD-11120,REST-010,Sweet Cravings Bakery,CUST-1067,2025-10-17,Desserts & Beverages,182.21,46,4.6,UrbanRider Co.,Delayed,Mumbai,8.55,39
+ORD-10802,REST-007,Bella Napoli Pizza,CUST-1097,2025-03-22,Italian,620.84,44,4.0,QuickWheel Logistics,Delayed,Mumbai,5.06,31
+ORD-10513,REST-022,Crust & Crumb,CUST-1065,2025-09-14,Italian,559.41,40,4.7,QuickWheel Logistics,Delayed,Pune,5.1,30
+ORD-10634,REST-023,Madras Cafe,CUST-1080,2025-06-01,South Indian,218.01,32,4.4,UrbanRider Co.,Delayed,Pune,5.51,31
+ORD-11270,REST-018,Chettinad Mess,CUST-1119,2025-11-13,South Indian,373.97,16,4.1,SwiftBite Fleet,On Time,Hyderabad,4.79,27
+ORD-11372,REST-012,Punjabi Dhaba Express,CUST-1103,2025-12-17,North Indian,462.03,23,4.1,,On Time,Delhi,3.63,26
+ORD-10791,REST-025,Tandoori Flames,CUST-1145,2025-03-27,North Indian,638.44,38,4.0,MetroDash Express,On Time,Pune,7.64,40
+ORD-10117,REST-011,Royal Mughlai Darbar,CUST-1028,2025-11-15,North Indian,432.6,24,4.5,FlashDrop Delivery,On Time,Delhi,2.6,25
+ORD-10741,REST-025,Tandoori Flames,CUST-1010,2025-05-28,North Indian,442.31,28,4.0,UrbanRider Co.,On Time,Pune,6.61,30
+ORD-11082,REST-006,Urban Tandoor,CUST-1087,2025-10-12,North Indian,514.27,34,4.5,FlashDrop Delivery,Delayed,Mumbai,3.55,26
+ORD-10831,REST-016,Hyderabadi Zaika,CUST-1144,2025-04-25,North Indian,277.18,14,4.7,,On Time,Hyderabad,2.67,26
+ORD-10120,REST-005,Green Leaf Bowls,CUST-1051,2025-05-09,Desserts & Beverages,199.49,33,4.4,SwiftBite Fleet,Delayed,Bengaluru,6.04,32
+ORD-10657,REST-017,Biryani Blues House,CUST-1149,2025-10-23,South Indian,402.52,46,4.2,FlashDrop Delivery,On Time,Hyderabad,12.95,53
+ORD-11352,REST-012,Punjabi Dhaba Express,CUST-1118,2025-03-24,North Indian,154.68,28,4.1,UrbanRider Co.,On Time,Delhi,3.35,29
+ORD-10636,REST-020,Chai & Snacks Hub,CUST-1039,2025-03-19,Desserts & Beverages,120.0,36,4.8,MetroDash Express,On Time,Hyderabad,12.27,46
+ORD-10370,REST-014,The Pasta Bowl,CUST-1143,2025-06-18,Italian,486.91,32,4.3,FlashDrop Delivery,Delayed,Delhi,4.23,30
+ORD-10269,REST-013,Dragonfly Kitchen,CUST-1148,2025-09-18,Chinese,550.53,18,4.3,FlashDrop Delivery,On Time,Delhi,2.69,22
+ORD-10656,REST-010,Sweet Cravings Bakery,CUST-1112,2025-11-02,Desserts & Beverages,257.27,43,4.2,UrbanRider Co.,Delayed,Mumbai,8.87,38
+ORD-10936,REST-016,Hyderabadi Zaika,CUST-1054,2025-10-28,North Indian,283.83,20,4.6,UrbanRider Co.,On Time,Hyderabad,1.91,22
+ORD-10823,REST-012,Punjabi Dhaba Express,CUST-1143,2025-03-14,North Indian,450.74,28,3.6,MetroDash Express,Delayed,Delhi,2.17,23
+ORD-10867,REST-010,Sweet Cravings Bakery,CUST-1127,2025-08-09,Desserts & Beverages,307.77,50,-1.0,ZipRoute Partners,Delayed,Mumbai,10.28,44
+ORD-10047,REST-020,Chai & Snacks Hub,CUST-1129,2025-11-09,Desserts & Beverages,194.9,43,3.7,ZipRoute Partners,Delayed,Hyderabad,4.5,29
+ORD-11323,REST-017,Biryani Blues House,CUST-1129,2025-10-18,South Indian,400.38,27,5.0,FlashDrop Delivery,On Time,Hyderabad,,27
+ORD-10992,REST-025,Tandoori Flames,CUST-1030,2025-11-09,North Indian,693.66,38,3.6,SwiftBite Fleet,On Time,Pune,9.02,38
+ORD-10877,REST-010,Sweet Cravings Bakery,CUST-1032,2025-04-03,Desserts & Beverages,368.43,23,4.7,SwiftBite Fleet,On Time,Mumbai,5.11,29
+ORD-10774,REST-012,Punjabi Dhaba Express,CUST-1123,2025-12-29,North Indian,472.94,101,2.7,MetroDash Express,Delayed,Delhi,9.57,42
+ORD-11181,REST-001,Spice Garden Kitchen,CUST-1126,2025-12-12,North Indian,331.17,25,5.0,MetroDash Express,Delayed,Bengaluru,2.08,24
+ORD-10005,REST-006,Urban Tandoor,CUST-1082,2025-06-17,North Indian,551.84,41,4.7,ZipRoute Partners,Delayed,Mumbai,6.34,34
+ORD-11004,REST-016,Hyderabadi Zaika,CUST-1064,2025-03-04,North Indian,484.85,23,4.8,SwiftBite Fleet,On Time,Hyderabad,8.19,36
+ORD-11334,REST-016,Hyderabadi Zaika,CUST-1149,2025-01-05,North Indian,408.42,31,4.4,,On Time,Hyderabad,6.44,31
+ORD-10264,REST-012,Punjabi Dhaba Express,CUST-1053,2025-04-01,North Indian,363.96,20,4.3,SwiftBite Fleet,On Time,Delhi,3.72,28
+ORD-11213,REST-019,Noodle & Wok Express,CUST-1029,2025-09-21,Chinese,292.43,42,3.1,UrbanRider Co.,Delayed,Hyderabad,3.28,25
+ORD-11404,REST-021,Saffron Curry Point,CUST-1070,2025-03-03,North Indian,346.95,43,4.6,FlashDrop Delivery,On Time,Pune,11.31,47
+ORD-10444,REST-018,Chettinad Mess,CUST-1114,2025-08-13,South Indian,227.6,26,4.3,SwiftBite Fleet,Delayed,Hyderabad,1.74,23
+ORD-11003,REST-003,Wok Street Asia,CUST-1041,2025-06-06,Chinese,,41,4.3,MetroDash Express,Delayed,Bengaluru,8.67,40
+ORD-11078,REST-006,Urban Tandoor,CUST-1087,2025-11-09,North Indian,656.14,35,3.7,UrbanRider Co.,Delayed,Mumbai,5.28,31
+ORD-10838,REST-020,Chai & Snacks Hub,CUST-1029,2025-07-31,Desserts & Beverages,199.62,14,3.7,SwiftBite Fleet,On Time,Hyderabad,3.2,27
+ORD-11374,REST-010,Sweet Cravings Bakery,CUST-1147,2025-07-13,Desserts & Beverages,398.03,22,4.8,UrbanRider Co.,On Time,Mumbai,2.77,24
+ORD-10305,REST-010,Sweet Cravings Bakery,CUST-1082,2025-01-29,Desserts & Beverages,307.77,18,4.7,FlashDrop Delivery,On Time,Mumbai,2.26,26
+ORD-11203,REST-023,Madras Cafe,CUST-1085,2025-10-01,South Indian,152.88,14,4.5,UrbanRider Co.,On Time,Pune,2.56,22
+ORD-10314,REST-012,Punjabi Dhaba Express,CUST-1003,2025-04-06,North Indian,331.71,25,4.3,SwiftBite Fleet,On Time,Delhi,3.32,25
+ORD-10150,REST-002,Dosa Plaza Express,CUST-1086,2025-11-21,South Indian,221.66,36,4.2,UrbanRider Co.,Delayed,Bengaluru,4.13,29
+ORD-11149,REST-023,Madras Cafe,CUST-1120,2025-05-12,South Indian,281.66,36,4.4,FlashDrop Delivery,Delayed,Pune,6.44,33
+ORD-10575,REST-016,Hyderabadi Zaika,CUST-1049,2025-03-01,North Indian,232.8,30,4.8,UrbanRider Co.,Delayed,Hyderabad,4.21,27
+ORD-10051,REST-004,Burger Craft Co.,CUST-1066,2025-06-04,Fast Food,429.44,64,2.8,UrbanRider Co.,Delayed,Bengaluru,12.58,48
+ORD-11200,REST-005,Green Leaf Bowls,CUST-1136,2025-09-21,Desserts & Beverages,372.34,34,4.6,FlashDrop Delivery,On Time,Bengaluru,6.35,34
+ORD-10727,REST-001,Spice Garden Kitchen,CUST-1141,2025-04-30,North Indian,451.2,22,4.7,FlashDrop Delivery,On Time,Bengaluru,3.82,28
+ORD-10834,REST-019,Noodle & Wok Express,CUST-1069,2025-02-22,Chinese,401.44,27,3.4,SwiftBite Fleet,Delayed,Hyderabad,2.98,24
+ORD-11116,REST-012,Punjabi Dhaba Express,CUST-1118,2025-12-06,North Indian,447.08,35,4.2,SwiftBite Fleet,Delayed,Delhi,6.72,34
+ORD-11167,REST-017,Biryani Blues House,CUST-1024,2025-06-24,South Indian,363.44,102,3.0,ZipRoute Partners,Delayed,Hyderabad,8.84,37
+ORD-10471,REST-016,Hyderabadi Zaika,CUST-1004,2025-10-28,North Indian,589.01,29,4.9,UrbanRider Co.,Delayed,Hyderabad,4.33,28
+ORD-10972,REST-022,Crust & Crumb,CUST-1010,2025-03-07,Italian,462.83,33,3.5,ZipRoute Partners,Delayed,Pune,2.08,25
+ORD-10654,REST-009,Momo Junction,CUST-1127,2025-09-13,Fast Food,304.66,51,3.4,SwiftBite Fleet,Delayed,Mumbai,4.65,31
+ORD-10400,REST-002,Dosa Plaza Express,CUST-1031,2025-12-02,South Indian,409.57,31,4.6,MetroDash Express,Delayed,Bengaluru,5.21,28
+ORD-10512,REST-025,Tandoori Flames,CUST-1050,2025-04-20,North Indian,142.77,40,3.7,QuickWheel Logistics,Delayed,Pune,5.98,33
+ORD-10321,REST-008,Coastal Spice,CUST-1107,2025-04-04,South Indian,329.91,31,4.2,SwiftBite Fleet,Delayed,Mumbai,5.01,28
+ORD-10020,REST-011,Royal Mughlai Darbar,CUST-1148,2025-11-27,North Indian,751.12,39,4.8,FlashDrop Delivery,On Time,Delhi,10.63,43
+ORD-10685,REST-018,Chettinad Mess,CUST-1109,2025-11-10,South Indian,436.68,22,4.5,QuickWheel Logistics,On Time,Hyderabad,2.06,22
+ORD-10036,REST-020,Chai & Snacks Hub,CUST-1084,2025-08-31,Desserts & Beverages,179.86,30,4.6,UrbanRider Co.,Delayed,Hyderabad,3.07,24
+ORD-10903,REST-010,Sweet Cravings Bakery,CUST-1007,2025-06-01,Desserts & Beverages,429.78,38,,SwiftBite Fleet,Delayed,Mumbai,5.0,32
+ORD-10828,REST-016,Hyderabadi Zaika,CUST-1019,2025-12-24,North Indian,428.83,14,4.5,FlashDrop Delivery,On Time,Hyderabad,4.26,29
+ORD-11379,REST-024,Taco Fiesta,CUST-1130,2025-09-06,Fast Food,276.19,51,3.1,QuickWheel Logistics,Delayed,Pune,5.07,31
+ORD-10408,REST-023,Madras Cafe,CUST-1070,2025-08-10,South Indian,246.53,34,4.7,UrbanRider Co.,Delayed,Pune,3.7,27
+ORD-10921,REST-016,Hyderabadi Zaika,CUST-1099,2025-02-03,North Indian,543.09,14,4.9,MetroDash Express,On Time,Hyderabad,2.09,21
+ORD-10538,REST-007,Bella Napoli Pizza,CUST-1087,2025-07-01,Italian,487.69,26,,FlashDrop Delivery,On Time,Mumbai,3.55,29
+ORD-10759,REST-007,Bella Napoli Pizza,CUST-1037,2025-07-09,Italian,390.36,41,4.6,ZipRoute Partners,Delayed,Mumbai,6.25,33
+ORD-11063,REST-016,Hyderabadi Zaika,CUST-1089,2025-06-05,North Indian,453.49,14,4.3,ZipRoute Partners,On Time,Hyderabad,2.26,23
+ORD-10246,REST-010,Sweet Cravings Bakery,CUST-1042,2025-12-21,Desserts & Beverages,272.31,34,4.9,UrbanRider Co.,Delayed,Mumbai,3.93,28
+ORD-11128,REST-022,Crust & Crumb,CUST-1070,2025-07-14,Italian,249.75,55,4.1,UrbanRider Co.,Delayed,Pune,14.98,54
+ORD-10785,REST-010,Sweet Cravings Bakery,CUST-1022,2025-02-14,Desserts & Beverages,243.94,18,5.0,SwiftBite Fleet,On Time,Mumbai,1.86,21
+ORD-10490,REST-006,Urban Tandoor,CUST-1057,2025-04-18,North Indian,478.75,33,4.8,FlashDrop Delivery,On Time,Mumbai,6.11,34
+ORD-10155,REST-012,Punjabi Dhaba Express,CUST-1068,2025-05-29,North Indian,426.73,25,4.0,QuickWheel Logistics,Delayed,Delhi,1.54,24
+ORD-10962,REST-006,Urban Tandoor,CUST-1037,2025-09-10,North Indian,607.31,31,4.2,UrbanRider Co.,Delayed,Mumbai,2.54,24
+ORD-10854,REST-009,Momo Junction,CUST-1102,2025-03-27,Fast Food,222.09,63,2.5,QuickWheel Logistics,Delayed,Mumbai,7.38,38
+ORD-10626,REST-002,Dosa Plaza Express,CUST-1046,2025-11-26,South Indian,288.62,26,4.7,SwiftBite Fleet,Delayed,Bengaluru,2.54,24
+ORD-10686,REST-015,Kebab Factory,CUST-1123,2025-01-14,Fast Food,338.75,37,3.1,SwiftBite Fleet,Delayed,Delhi,1.87,23
+ORD-10570,REST-011,Royal Mughlai Darbar,CUST-1038,2025-01-15,North Indian,392.6,28,4.5,QuickWheel Logistics,On Time,Delhi,4.03,31
+ORD-11461,REST-018,Chettinad Mess,CUST-1134,2025-10-07,South Indian,215.04,36,4.0,FlashDrop Delivery,On Time,Hyderabad,11.75,45
+ORD-10018,REST-018,Chettinad Mess,CUST-1144,2025-02-11,South Indian,446.87,25,4.0,ZipRoute Partners,On Time,Hyderabad,3.47,25
+ORD-10128,REST-019,Noodle & Wok Express,CUST-1034,2025-10-12,Chinese,351.42,49,3.7,UrbanRider Co.,Delayed,Hyderabad,11.34,42
+ORD-11209,REST-007,Bella Napoli Pizza,CUST-1137,2025-10-30,Italian,590.43,31,4.8,UrbanRider Co.,Delayed,Mumbai,4.93,27
+ORD-10928,REST-006,Urban Tandoor,CUST-1077,2025-06-22,North Indian,579.23,41,4.3,ZipRoute Partners,Delayed,Mumbai,3.9,27
+ORD-10981,REST-001,Spice Garden Kitchen,CUST-1096,2025-04-04,North Indian,398.19,37,4.6,UrbanRider Co.,Delayed,Bengaluru,4.67,28
+ORD-11300,REST-006,Urban Tandoor,CUST-1142,2025-08-22,North Indian,356.1,37,4.4,SwiftBite Fleet,On Time,Mumbai,7.94,37
+ORD-10191,REST-005,Green Leaf Bowls,CUST-1001,2025-11-01,Desserts & Beverages,300.28,17,4.3,FlashDrop Delivery,On Time,Bengaluru,1.1,20
+ORD-11140,REST-003,Wok Street Asia,CUST-1101,2025-04-29,Chinese,356.17,27,4.2,UrbanRider Co.,Delayed,Bengaluru,2.92,22
+ORD-10993,REST-010,Sweet Cravings Bakery,CUST-1047,2025-09-16,Desserts & Beverages,210.55,20,5.0,UrbanRider Co.,On Time,Mumbai,2.24,24
+ORD-11499,REST-002,Dosa Plaza Express,CUST-1091,2025-02-17,South Indian,216.47,38,4.9,UrbanRider Co.,Delayed,Bengaluru,5.8,34
+ORD-11359,REST-025,Tandoori Flames,CUST-1085,2025-01-02,North Indian,386.28,30,4.0,FlashDrop Delivery,Delayed,Pune,4.97,29
+ORD-10607,REST-007,Bella Napoli Pizza,CUST-1147,2025-05-15,Italian,478.24,26,4.2,SwiftBite Fleet,Delayed,Mumbai,2.22,23
+ORD-10181,REST-001,Spice Garden Kitchen,CUST-1011,2025-09-02,North Indian,158.05,37,5.0,SwiftBite Fleet,Delayed,Bengaluru,7.11,35
+ORD-10302,REST-003,Wok Street Asia,CUST-1086,2025-01-28,Chinese,120.0,46,4.1,MetroDash Express,Delayed,Bengaluru,8.81,39
+ORD-10497,REST-025,Tandoori Flames,CUST-1035,2025-10-05,North Indian,626.45,37,3.9,MetroDash Express,Delayed,Pune,4.96,31
+ORD-11324,REST-008,Coastal Spice,CUST-1037,2025-07-10,South Indian,290.44,48,3.8,QuickWheel Logistics,Delayed,Mumbai,5.23,29
+ORD-11288,REST-011,Royal Mughlai Darbar,CUST-1138,2025-01-27,North Indian,540.28,40,4.5,QuickWheel Logistics,Delayed,Delhi,5.17,32
+ORD-11492,REST-004,Burger Craft Co.,CUST-1011,2025-10-09,Fast Food,425.73,42,3.0,SwiftBite Fleet,Delayed,Bengaluru,,30
+ORD-10518,REST-006,Urban Tandoor,CUST-1002,2025-10-22,North Indian,263.76,18,4.2,MetroDash Express,On Time,Mumbai,3.39,25
+ORD-11070,REST-018,Chettinad Mess,CUST-1054,2025-10-21,South Indian,326.14,34,4.0,UrbanRider Co.,On Time,Hyderabad,8.63,38
+ORD-10477,REST-012,Punjabi Dhaba Express,CUST-1118,2025-02-26,North Indian,251.18,29,4.0,UrbanRider Co.,Delayed,Delhi,2.87,27
+ORD-10158,REST-016,Hyderabadi Zaika,CUST-1119,2025-10-29,North Indian,335.01,53,5.0,MetroDash Express,On Time,Hyderabad,14.2,54
+ORD-11196,REST-005,Green Leaf Bowls,CUST-1056,2025-12-06,Desserts & Beverages,368.21,37,4.3,UrbanRider Co.,Delayed,Bengaluru,4.04,28
+ORD-10017,REST-011,Royal Mughlai Darbar,CUST-1043,2025-11-06,North Indian,475.11,14,4.7,SwiftBite Fleet,On Time,Delhi,5.12,29
+ORD-11073,REST-010,Sweet Cravings Bakery,CUST-1047,2025-08-22,Desserts & Beverages,375.34,17,4.4,SwiftBite Fleet,On Time,Mumbai,3.76,25
+ORD-10721,REST-020,Chai & Snacks Hub,CUST-1149,2025-05-14,Desserts & Beverages,179.21,33,4.8,FlashDrop Delivery,On Time,Hyderabad,9.06,38
+ORD-10547,REST-011,Royal Mughlai Darbar,CUST-1098,2025-09-07,North Indian,324.04,56,3.9,ZipRoute Partners,Delayed,Delhi,10.7,45
+ORD-10659,REST-021,Saffron Curry Point,CUST-1020,2025-02-28,North Indian,605.84,50,5.0,FlashDrop Delivery,Delayed,Pune,12.71,48
+ORD-11284,REST-001,Spice Garden Kitchen,CUST-1111,2025-06-23,North Indian,462.16,34,4.3,SwiftBite Fleet,Delayed,Bengaluru,6.46,32
+ORD-11020,REST-006,Urban Tandoor,CUST-1102,2025-04-08,North Indian,399.51,42,4.7,UrbanRider Co.,Delayed,Mumbai,10.03,41
+ORD-11289,REST-006,Urban Tandoor,CUST-1112,2025-07-14,North Indian,514.36,39,5.0,QuickWheel Logistics,Delayed,Mumbai,6.14,32
+ORD-10960,REST-025,Tandoori Flames,CUST-1020,2025-01-31,North Indian,328.17,31,3.6,UrbanRider Co.,Delayed,Pune,2.2,23
+ORD-11444,REST-010,Sweet Cravings Bakery,CUST-1122,2025-11-20,Desserts & Beverages,310.15,42,4.6,UrbanRider Co.,On Time,Mumbai,12.38,47
+ORD-10284,REST-011,Royal Mughlai Darbar,CUST-1143,2025-12-16,North Indian,474.98,27,4.6,FlashDrop Delivery,On Time,Delhi,5.89,33
+ORD-10798,REST-021,Saffron Curry Point,CUST-1120,2025-09-05,North Indian,429.05,21,4.0,SwiftBite Fleet,On Time,Pune,2.3,21
+ORD-10226,REST-013,Dragonfly Kitchen,CUST-1108,2025-06-21,Chinese,573.85,39,3.6,FlashDrop Delivery,Delayed,Delhi,6.41,34
+ORD-10027,REST-021,Saffron Curry Point,CUST-1040,2025-03-30,North Indian,399.18,29,4.0,ZipRoute Partners,Delayed,Pune,4.25,27
+ORD-10438,REST-012,Punjabi Dhaba Express,CUST-1118,2025-03-03,North Indian,355.48,26,4.0,SwiftBite Fleet,On Time,Delhi,3.16,26
+ORD-11493,REST-003,Wok Street Asia,CUST-1146,2025-10-27,Chinese,517.08,43,4.2,QuickWheel Logistics,Delayed,Bengaluru,3.84,27
+ORD-10230,REST-018,Chettinad Mess,CUST-1064,2025-12-29,South Indian,266.45,48,4.5,,Delayed,Hyderabad,11.35,46
+ORD-10038,REST-020,Chai & Snacks Hub,CUST-1139,2025-04-07,Desserts & Beverages,222.39,24,,FlashDrop Delivery,On Time,Hyderabad,2.19,24
+ORD-10750,REST-006,Urban Tandoor,CUST-1027,2025-03-24,North Indian,610.81,39,4.5,MetroDash Express,On Time,Mumbai,11.87,47
+ORD-11046,REST-013,Dragonfly Kitchen,CUST-1078,2025-12-06,Chinese,455.82,25,3.4,SwiftBite Fleet,Delayed,Delhi,1.36,20
+ORD-10470,REST-012,Punjabi Dhaba Express,CUST-1038,2025-12-31,North Indian,512.54,54,3.8,ZipRoute Partners,Delayed,Delhi,9.72,41
+ORD-11311,REST-006,Urban Tandoor,CUST-1027,2025-06-29,North Indian,755.98,26,4.3,SwiftBite Fleet,On Time,Mumbai,4.67,29
+ORD-10309,REST-018,Chettinad Mess,CUST-1009,2025-03-26,South Indian,340.36,35,4.3,QuickWheel Logistics,Delayed,Hyderabad,3.07,28
+ORD-10688,REST-023,Madras Cafe,CUST-1130,2025-12-28,South Indian,186.37,21,4.0,FlashDrop Delivery,On Time,Pune,4.56,28
+ORD-11413,REST-008,Coastal Spice,CUST-1082,2025-07-14,South Indian,420.79,32,4.4,SwiftBite Fleet,Delayed,Mumbai,3.05,25
+ORD-10640,REST-022,Crust & Crumb,CUST-1020,2025-04-07,Italian,599.39,22,4.4,SwiftBite Fleet,On Time,Pune,3.55,27
+ORD-11327,REST-009,Momo Junction,CUST-1092,2025-10-02,Fast Food,303.63,62,2.4,,Delayed,Mumbai,7.24,34
+ORD-11219,REST-023,Madras Cafe,CUST-1105,2025-12-01,South Indian,170.87,22,4.5,FlashDrop Delivery,On Time,Pune,2.25,26
+ORD-11159,REST-011,Royal Mughlai Darbar,CUST-1038,2025-08-22,North Indian,475.03,24,5.0,ZipRoute Partners,Delayed,Delhi,1.94,22
+ORD-11282,REST-013,Dragonfly Kitchen,CUST-1088,2025-06-27,Chinese,272.3,46,3.7,SwiftBite Fleet,Delayed,Delhi,6.1,31
+ORD-11398,REST-014,The Pasta Bowl,CUST-1023,2025-09-24,Italian,554.69,28,4.2,MetroDash Express,Delayed,Delhi,3.45,25
+ORD-10801,REST-009,Momo Junction,CUST-1032,2025-01-15,Fast Food,305.38,45,3.1,SwiftBite Fleet,Delayed,Mumbai,4.13,30
+ORD-10161,REST-013,Dragonfly Kitchen,CUST-1143,2025-12-30,Chinese,256.46,35,3.9,QuickWheel Logistics,Delayed,Delhi,2.15,22
+ORD-10957,REST-001,Spice Garden Kitchen,CUST-1106,2025-03-07,North Indian,348.05,59,4.5,UrbanRider Co.,Delayed,Bengaluru,13.02,50
+ORD-11187,REST-006,Urban Tandoor,CUST-1117,2025-03-23,North Indian,497.68,44,4.3,ZipRoute Partners,Delayed,Mumbai,6.45,32
+ORD-10822,REST-017,Biryani Blues House,CUST-1074,2025-07-16,South Indian,549.64,55,5.0,ZipRoute Partners,On Time,Hyderabad,15.0,55
+ORD-11303,REST-024,Taco Fiesta,CUST-1080,2025-06-12,Fast Food,162.28,19,3.6,SwiftBite Fleet,On Time,Pune,2.45,24
+ORD-10878,REST-024,Taco Fiesta,CUST-1020,2025-04-04,Fast Food,226.98,71,3.0,QuickWheel Logistics,Delayed,Pune,13.56,51
+ORD-10914,REST-002,Dosa Plaza Express,CUST-1106,2025-11-24,South Indian,245.9,18,4.1,FlashDrop Delivery,On Time,Bengaluru,2.99,26
+ORD-10153,REST-008,Coastal Spice,CUST-1117,2025-04-20,South Indian,247.62,39,3.9,MetroDash Express,Delayed,Mumbai,2.32,25
+ORD-11408,REST-022,Crust & Crumb,CUST-1125,2025-03-03,Italian,523.16,19,4.5,MetroDash Express,On Time,Pune,1.89,23
+ORD-10510,REST-021,Saffron Curry Point,CUST-1145,2025-11-22,North Indian,383.89,33,4.5,QuickWheel Logistics,Delayed,Pune,3.9,26
+ORD-11136,REST-014,The Pasta Bowl,CUST-1058,2025-07-19,Italian,446.88,36,4.4,MetroDash Express,Delayed,Delhi,,32
+ORD-11251,REST-021,Saffron Curry Point,CUST-1140,2025-01-29,North Indian,344.9,30,4.6,SwiftBite Fleet,On Time,Pune,5.42,31
+ORD-11290,REST-010,Sweet Cravings Bakery,CUST-1002,2025-01-18,Desserts & Beverages,301.4,31,4.8,FlashDrop Delivery,On Time,Mumbai,5.57,31
+ORD-10104,REST-004,Burger Craft Co.,CUST-1006,2025-11-26,Fast Food,368.23,40,3.0,FlashDrop Delivery,Delayed,Bengaluru,3.32,29
+ORD-10587,REST-008,Coastal Spice,CUST-1087,2025-12-30,South Indian,418.31,25,4.5,SwiftBite Fleet,On Time,Mumbai,4.09,28
+ORD-11361,REST-025,Tandoori Flames,CUST-1150,2025-07-13,North Indian,357.05,30,3.8,ZipRoute Partners,Delayed,Pune,1.1,20
+ORD-11144,REST-007,Bella Napoli Pizza,CUST-1077,2025-11-28,Italian,638.92,37,4.0,QuickWheel Logistics,Delayed,Mumbai,4.25,26
+ORD-10054,REST-014,The Pasta Bowl,CUST-1028,2025-08-29,Italian,592.93,64,4.3,QuickWheel Logistics,Delayed,Delhi,15.0,55
+ORD-10152,REST-021,Saffron Curry Point,CUST-1145,2025-07-25,North Indian,515.19,20,4.0,SwiftBite Fleet,On Time,Pune,3.45,26
+ORD-10404,REST-011,Royal Mughlai Darbar,CUST-1043,2025-01-19,North Indian,682.71,17,5.0,MetroDash Express,On Time,Delhi,3.55,27
+ORD-11490,REST-014,The Pasta Bowl,CUST-1143,2025-12-29,Italian,,26,4.7,ZipRoute Partners,On Time,Delhi,,26
+ORD-10208,REST-011,Royal Mughlai Darbar,CUST-1058,2025-10-30,North Indian,492.9,28,4.8,SwiftBite Fleet,On Time,Delhi,5.52,31
+ORD-11471,REST-008,Coastal Spice,CUST-1007,2025-02-18,South Indian,561.83,34,4.0,FlashDrop Delivery,Delayed,Mumbai,4.82,31
+ORD-11123,REST-010,Sweet Cravings Bakery,CUST-1117,2025-11-09,Desserts & Beverages,354.8,19,4.9,FlashDrop Delivery,On Time,Mumbai,3.39,24
+ORD-11351,REST-022,Crust & Crumb,CUST-1090,2025-06-10,Italian,653.09,99,2.7,ZipRoute Partners,Delayed,Pune,8.5,27
+ORD-10009,REST-008,Coastal Spice,CUST-1067,2025-08-02,South Indian,350.3,43,3.5,UrbanRider Co.,Delayed,Mumbai,5.12,30
+ORD-11015,REST-018,Chettinad Mess,CUST-1034,2025-11-14,South Indian,330.11,31,4.3,QuickWheel Logistics,Delayed,Hyderabad,3.55,25
+ORD-11378,REST-012,Punjabi Dhaba Express,CUST-1063,2025-10-19,North Indian,404.58,45,4.3,UrbanRider Co.,Delayed,Delhi,5.05,29
+ORD-11061,REST-004,Burger Craft Co.,CUST-1006,2025-03-13,Fast Food,434.8,40,2.9,QuickWheel Logistics,Delayed,Bengaluru,1.64,20
+ORD-10453,REST-001,Spice Garden Kitchen,CUST-1006,2025-07-01,North Indian,508.39,36,,QuickWheel Logistics,Delayed,Bengaluru,4.42,28
+ORD-10254,REST-007,Bella Napoli Pizza,CUST-1057,2025-03-22,Italian,582.17,55,4.3,FlashDrop Delivery,Delayed,Mumbai,12.22,44
+ORD-10897,REST-023,Madras Cafe,CUST-1130,2025-07-19,South Indian,120.0,36,4.6,FlashDrop Delivery,On Time,Pune,9.03,39
+ORD-11341,REST-013,Dragonfly Kitchen,CUST-1098,2025-02-02,Chinese,469.97,47,3.8,QuickWheel Logistics,Delayed,Delhi,4.73,30
+ORD-10881,REST-017,Biryani Blues House,CUST-1139,2025-10-13,South Indian,285.29,20,4.5,QuickWheel Logistics,On Time,Hyderabad,4.08,26
+ORD-11448,REST-011,Royal Mughlai Darbar,CUST-1108,2025-09-15,North Indian,645.06,29,,UrbanRider Co.,Delayed,Delhi,3.55,24
+ORD-10624,REST-019,Noodle & Wok Express,CUST-1099,2025-06-08,Chinese,341.91,44,3.4,UrbanRider Co.,Delayed,Hyderabad,3.82,28
+ORD-10346,REST-002,Dosa Plaza Express,CUST-1121,2025-12-27,South Indian,221.98,25,,UrbanRider Co.,On Time,Bengaluru,3.15,26
+ORD-11319,REST-010,Sweet Cravings Bakery,CUST-1092,2025-09-27,Desserts & Beverages,260.07,29,4.6,UrbanRider Co.,On Time,Mumbai,4.44,30
+ORD-10263,REST-006,Urban Tandoor,CUST-1077,2025-04-25,North Indian,468.71,41,4.7,UrbanRider Co.,On Time,Mumbai,8.91,42
+ORD-10151,REST-024,Taco Fiesta,CUST-1100,2025-09-28,Fast Food,217.01,44,3.7,SwiftBite Fleet,Delayed,Pune,7.7,36
+ORD-10473,REST-019,Noodle & Wok Express,CUST-1059,2025-12-06,Chinese,470.47,51,3.4,FlashDrop Delivery,Delayed,Hyderabad,8.71,37
+ORD-10641,REST-016,Hyderabadi Zaika,CUST-1089,2025-09-05,North Indian,174.19,14,4.8,SwiftBite Fleet,On Time,Hyderabad,1.58,24
+ORD-10702,REST-013,Dragonfly Kitchen,CUST-1103,2025-10-23,Chinese,553.05,39,3.4,ZipRoute Partners,Delayed,Delhi,3.16,24
+ORD-11445,REST-007,Bella Napoli Pizza,CUST-1122,2025-06-11,Italian,703.78,34,3.8,QuickWheel Logistics,Delayed,Mumbai,4.19,28
+ORD-10551,REST-004,Burger Craft Co.,CUST-1026,2025-06-02,Fast Food,427.63,61,2.8,MetroDash Express,Delayed,Bengaluru,8.54,39
+ORD-10929,REST-020,Chai & Snacks Hub,CUST-1104,2025-12-13,Desserts & Beverages,155.38,35,4.5,FlashDrop Delivery,Delayed,Hyderabad,6.98,33
+ORD-10489,REST-012,Punjabi Dhaba Express,CUST-1018,2025-07-25,North Indian,375.55,42,4.2,UrbanRider Co.,On Time,Delhi,11.61,43
+ORD-11473,REST-002,Dosa Plaza Express,CUST-1126,2025-10-09,South Indian,206.5,97,3.2,MetroDash Express,Delayed,Bengaluru,8.5,25
+ORD-11172,REST-017,Biryani Blues House,CUST-1109,2025-08-03,South Indian,516.52,33,4.7,MetroDash Express,On Time,Hyderabad,8.18,38
+ORD-10147,REST-011,Royal Mughlai Darbar,CUST-1018,2025-10-27,North Indian,518.75,30,4.7,SwiftBite Fleet,Delayed,Delhi,3.11,26
+ORD-10403,REST-009,Momo Junction,CUST-1057,2025-08-24,Fast Food,292.85,52,2.5,FlashDrop Delivery,Delayed,Mumbai,4.87,27
+ORD-10955,REST-018,Chettinad Mess,CUST-1044,2025-07-13,South Indian,245.38,39,4.5,ZipRoute Partners,Delayed,Hyderabad,5.88,31
+ORD-11440,REST-022,Crust & Crumb,CUST-1110,2025-01-09,Italian,483.17,30,4.2,SwiftBite Fleet,On Time,Pune,9.05,39
+ORD-10660,REST-025,Tandoori Flames,CUST-1060,2025-12-04,North Indian,456.48,36,3.9,FlashDrop Delivery,Delayed,Pune,6.45,34
+ORD-10464,REST-018,Chettinad Mess,CUST-1064,2025-11-15,South Indian,226.28,23,4.0,MetroDash Express,On Time,Hyderabad,3.7,27
+ORD-10187,REST-008,Coastal Spice,CUST-1037,2025-05-10,South Indian,249.32,50,3.4,ZipRoute Partners,Delayed,Mumbai,7.99,36
+ORD-11148,REST-016,Hyderabadi Zaika,CUST-1024,2025-01-27,North Indian,522.76,14,4.6,SwiftBite Fleet,On Time,Hyderabad,1.05,20
+ORD-11225,REST-011,Royal Mughlai Darbar,CUST-1088,2025-09-11,North Indian,471.58,14,4.8,SwiftBite Fleet,On Time,Delhi,1.86,20
+ORD-10609,REST-005,Green Leaf Bowls,CUST-1086,2025-02-26,Desserts & Beverages,285.7,34,4.8,FlashDrop Delivery,Delayed,Bengaluru,6.14,31
+ORD-10144,REST-022,Crust & Crumb,CUST-1040,2025-06-28,Italian,764.88,35,4.5,QuickWheel Logistics,Delayed,Pune,4.85,28
+ORD-10752,REST-006,Urban Tandoor,CUST-1062,2025-01-11,North Indian,461.05,40,4.2,UrbanRider Co.,Delayed,Mumbai,3.82,29
+ORD-10982,REST-008,Coastal Spice,CUST-1107,2025-07-25,South Indian,599.36,46,4.2,FlashDrop Delivery,Delayed,Mumbai,9.86,43
+ORD-10198,REST-019,Noodle & Wok Express,CUST-1144,2025-07-11,Chinese,240.1,51,3.7,QuickWheel Logistics,Delayed,Hyderabad,8.53,36
+ORD-10884,REST-001,Spice Garden Kitchen,CUST-1121,2025-12-25,North Indian,540.06,14,4.7,MetroDash Express,On Time,Bengaluru,1.84,20
+ORD-10280,REST-016,Hyderabadi Zaika,CUST-1094,2025-10-11,North Indian,650.27,30,4.9,ZipRoute Partners,On Time,Hyderabad,5.73,31
+ORD-10294,REST-017,Biryani Blues House,CUST-1029,2025-07-15,South Indian,535.23,80,3.1,MetroDash Express,Delayed,Hyderabad,8.5,24
+ORD-11399,REST-019,Noodle & Wok Express,CUST-1079,2025-10-08,Chinese,398.54,25,3.8,SwiftBite Fleet,On Time,Hyderabad,2.41,27
+ORD-10401,REST-010,Sweet Cravings Bakery,CUST-1017,2025-05-18,Desserts & Beverages,305.7,22,5.0,UrbanRider Co.,On Time,Mumbai,2.49,23
+ORD-10123,REST-013,Dragonfly Kitchen,CUST-1043,2025-09-07,Chinese,566.05,52,3.4,ZipRoute Partners,Delayed,Delhi,4.5,30
+ORD-11208,REST-022,Crust & Crumb,CUST-1040,2025-07-18,Italian,630.26,16,3.7,FlashDrop Delivery,On Time,Pune,2.2,25
+ORD-10203,REST-025,Tandoori Flames,CUST-1005,2025-07-21,North Indian,531.21,36,3.6,FlashDrop Delivery,Delayed,Pune,4.01,29
+ORD-10836,REST-010,Sweet Cravings Bakery,CUST-1012,2025-12-04,Desserts & Beverages,340.46,35,4.8,SwiftBite Fleet,On Time,Mumbai,10.1,41
+ORD-10247,REST-025,Tandoori Flames,CUST-1125,2025-02-05,North Indian,368.19,32,Not given,QuickWheel Logistics,Delayed,Pune,2.75,25
+ORD-11457,REST-005,Green Leaf Bowls,CUST-1001,2025-05-04,Desserts & Beverages,306.11,35,4.6,MetroDash Express,On Time,Bengaluru,6.81,35
+ORD-11443,REST-007,Bella Napoli Pizza,CUST-1097,2025-02-06,Italian,476.73,22,4.2,MetroDash Express,On Time,Mumbai,2.56,25
+ORD-11154,REST-024,Taco Fiesta,CUST-1080,2025-07-01,Fast Food,210.9,35,3.5,FlashDrop Delivery,Delayed,Pune,2.86,26
+ORD-10385,REST-022,Crust & Crumb,CUST-1130,2025-05-26,Italian,432.19,24,4.7,SwiftBite Fleet,On Time,Pune,4.86,31
+ORD-11367,REST-022,Crust & Crumb,CUST-1130,2025-01-01,Italian,666.73,22,4.3,MetroDash Express,On Time,Pune,4.8,27
+ORD-10855,REST-015,Kebab Factory,CUST-1103,2025-04-06,Fast Food,463.63,50,2.6,ZipRoute Partners,Delayed,Delhi,5.57,31
+ORD-10220,REST-011,Royal Mughlai Darbar,CUST-1083,2025-04-18,North Indian,258.45,34,4.6,UrbanRider Co.,Delayed,Delhi,4.97,28
+ORD-10642,REST-005,Green Leaf Bowls,CUST-1091,2025-04-21,Desserts & Beverages,382.12,15,4.7,UrbanRider Co.,On Time,Bengaluru,1.43,22
+ORD-10002,REST-011,Royal Mughlai Darbar,CUST-1078,2025-12-08,North Indian,606.79,27,4.4,QuickWheel Logistics,On Time,Delhi,4.86,30
+ORD-10113,REST-009,Momo Junction,CUST-1102,2025-06-18,Fast Food,290.82,48,3.1,QuickWheel Logistics,Delayed,Mumbai,4.69,30
+ORD-10699,REST-016,Hyderabadi Zaika,CUST-1009,2025-10-26,North Indian,579.93,27,4.8,ZipRoute Partners,On Time,Hyderabad,4.23,27
+ORD-11466,REST-010,Sweet Cravings Bakery,CUST-1017,2025-03-23,Desserts & Beverages,361.82,17,4.9,UrbanRider Co.,On Time,Mumbai,1.66,23
+ORD-10952,REST-012,Punjabi Dhaba Express,CUST-1033,2025-05-18,North Indian,497.52,33,4.9,SwiftBite Fleet,Delayed,Delhi,6.05,32
+ORD-11350,REST-016,Hyderabadi Zaika,CUST-1054,2025-04-26,North Indian,642.79,47,3.5,ZipRoute Partners,Delayed,Hyderabad,5.1,30
+ORD-11292,REST-012,Punjabi Dhaba Express,CUST-1018,2025-03-05,North Indian,535.58,31,4.3,QuickWheel Logistics,Delayed,Delhi,3.5,27
+ORD-11388,REST-017,Biryani Blues House,CUST-1124,2025-08-08,South Indian,201.78,16,4.3,MetroDash Express,On Time,Hyderabad,1.45,20
+ORD-10442,REST-004,Burger Craft Co.,CUST-1101,2025-07-04,Fast Food,259.79,34,3.6,FlashDrop Delivery,Delayed,Bengaluru,4.5,29
+ORD-11137,REST-008,Coastal Spice,CUST-1017,2025-08-19,South Indian,521.54,111,2.6,UrbanRider Co.,Delayed,Mumbai,8.5,29
+ORD-11257,REST-016,Hyderabadi Zaika,CUST-1074,2025-02-17,North Indian,281.4,82,2.2,UrbanRider Co.,Delayed,Hyderabad,8.5,24
+ORD-10664,REST-023,Madras Cafe,CUST-1015,2025-01-05,South Indian,,28,4.3,SwiftBite Fleet,On Time,Pune,6.29,33
+ORD-11407,REST-004,Burger Craft Co.,CUST-1031,2025-12-10,Fast Food,408.96,40,3.4,MetroDash Express,Delayed,Bengaluru,4.97,29
+ORD-11258,REST-018,Chettinad Mess,CUST-1134,2025-01-11,South Indian,288.24,19,3.6,SwiftBite Fleet,On Time,Hyderabad,4.15,26
+ORD-11431,REST-022,Crust & Crumb,CUST-1005,2025-10-23,Italian,582.75,28,4.7,QuickWheel Logistics,Delayed,Pune,3.46,25
+ORD-10318,REST-002,Dosa Plaza Express,CUST-1061,2025-08-06,South Indian,331.05,25,4.6,FlashDrop Delivery,Delayed,Bengaluru,2.45,23
+ORD-10649,REST-008,Coastal Spice,CUST-1087,2025-04-13,South Indian,262.15,37,4.1,MetroDash Express,Delayed,Mumbai,5.26,31
+ORD-10710,REST-004,Burger Craft Co.,CUST-1046,2025-01-05,Fast Food,365.05,31,3.0,FlashDrop Delivery,Delayed,Bengaluru,4.04,25
+ORD-11283,REST-022,Crust & Crumb,CUST-1125,2025-10-03,Italian,353.13,22,4.7,MetroDash Express,On Time,Pune,3.32,25
+ORD-10973,REST-001,Spice Garden Kitchen,CUST-1036,2025-10-21,North Indian,753.72,32,4.8,UrbanRider Co.,On Time,Bengaluru,5.11,32
+ORD-10628,REST-010,Sweet Cravings Bakery,CUST-1037,2025-09-03,Desserts & Beverages,249.92,40,4.5,,Delayed,Mumbai,4.96,31
+ORD-10633,REST-021,Saffron Curry Point,CUST-1150,2025-11-04,North Indian,410.85,22,4.5,QuickWheel Logistics,On Time,Pune,3.37,23
+ORD-11307,REST-025,Tandoori Flames,CUST-1075,2025-10-04,North Indian,397.21,32,3.9,QuickWheel Logistics,Delayed,Pune,3.0,28
+ORD-11249,REST-010,Sweet Cravings Bakery,CUST-1047,2025-03-14,Desserts & Beverages,344.45,28,4.4,UrbanRider Co.,On Time,Mumbai,3.55,28
+ORD-11497,REST-008,Coastal Spice,CUST-1147,2025-07-16,South Indian,596.69,30,3.3,MetroDash Express,Delayed,Mumbai,2.48,25
+ORD-11255,REST-016,Hyderabadi Zaika,CUST-1094,2025-11-21,North Indian,447.47,26,,MetroDash Express,On Time,Hyderabad,8.45,37
+ORD-11355,REST-007,Bella Napoli Pizza,CUST-1007,2025-06-11,Italian,735.62,41,4.0,ZipRoute Partners,Delayed,Mumbai,5.83,31
+ORD-11475,REST-004,Burger Craft Co.,CUST-1126,2025-11-21,Fast Food,423.32,59,2.7,QuickWheel Logistics,Delayed,Bengaluru,4.01,27
+ORD-11418,REST-023,Madras Cafe,CUST-1125,2025-04-12,South Indian,326.44,29,4.6,MetroDash Express,On Time,Pune,6.8,33
+ORD-10796,REST-018,Chettinad Mess,CUST-1034,2025-05-31,South Indian,360.87,41,3.7,ZipRoute Partners,Delayed,Hyderabad,5.8,30
+ORD-10646,REST-022,Crust & Crumb,CUST-1085,2025-08-28,Italian,533.55,48,4.0,UrbanRider Co.,Delayed,Pune,6.48,35
+ORD-11013,REST-010,Sweet Cravings Bakery,CUST-1057,2025-11-07,Desserts & Beverages,417.04,46,4.3,UrbanRider Co.,Delayed,Mumbai,9.63,40
+ORD-10557,REST-016,Hyderabadi Zaika,CUST-1094,2025-11-17,North Indian,674.15,15,Not given,ZipRoute Partners,On Time,Hyderabad,3.04,26
+ORD-10682,REST-011,Royal Mughlai Darbar,CUST-1123,2025-11-09,North Indian,470.1,29,4.7,ZipRoute Partners,Delayed,Delhi,3.09,23
+ORD-10578,REST-014,The Pasta Bowl,CUST-1128,2025-08-22,Italian,496.86,33,4.2,MetroDash Express,Delayed,Delhi,2.37,27
+ORD-11110,REST-001,Spice Garden Kitchen,CUST-1131,2025-11-06,North Indian,491.93,15,4.8,SwiftBite Fleet,On Time,Bengaluru,2.17,23
+ORD-11267,REST-025,Tandoori Flames,CUST-1110,2025-11-30,North Indian,507.48,36,3.7,MetroDash Express,Delayed,Pune,3.76,25
+ORD-11184,REST-002,Dosa Plaza Express,CUST-1096,2025-10-05,South Indian,336.94,40,3.9,ZipRoute Partners,Delayed,Bengaluru,4.23,26
+ORD-10525,REST-012,Punjabi Dhaba Express,CUST-1073,2025-10-06,North Indian,418.97,40,3.9,ZipRoute Partners,Delayed,Delhi,4.17,30
+ORD-11060,REST-015,Kebab Factory,CUST-1043,2025-12-18,Fast Food,215.48,49,3.7,SwiftBite Fleet,Delayed,Delhi,5.88,32
+ORD-10541,REST-017,Biryani Blues House,CUST-1089,2025-10-10,South Indian,285.99,14,4.9,MetroDash Express,On Time,Hyderabad,2.85,24
+ORD-11195,REST-011,Royal Mughlai Darbar,CUST-1093,2025-10-30,North Indian,720.02,37,4.4,UrbanRider Co.,Delayed,Delhi,4.74,29
+ORD-10749,REST-011,Royal Mughlai Darbar,CUST-1088,2025-12-17,North Indian,508.69,25,4.2,MetroDash Express,On Time,Delhi,6.46,31
+ORD-11421,REST-010,Sweet Cravings Bakery,CUST-1047,2025-12-03,Desserts & Beverages,373.88,29,4.7,ZipRoute Partners,On Time,Mumbai,5.91,34
+ORD-10485,REST-008,Coastal Spice,CUST-1052,2025-01-16,South Indian,565.06,19,4.1,MetroDash Express,On Time,Mumbai,3.53,26
+ORD-10096,REST-016,Hyderabadi Zaika,CUST-1089,2025-06-06,North Indian,443.83,38,4.9,UrbanRider Co.,Delayed,Hyderabad,7.91,36
+ORD-11021,REST-002,Dosa Plaza Express,CUST-1016,2025-04-19,South Indian,237.93,43,4.4,ZipRoute Partners,Delayed,Bengaluru,4.37,30
+ORD-10564,REST-025,Tandoori Flames,CUST-1075,2025-02-18,North Indian,622.92,14,4.3,FlashDrop Delivery,On Time,Pune,2.83,22
+ORD-11265,REST-003,Wok Street Asia,CUST-1141,2025-06-15,Chinese,272.43,52,3.9,ZipRoute Partners,Delayed,Bengaluru,9.91,45
+ORD-10743,REST-018,Chettinad Mess,CUST-1099,2025-08-31,South Indian,306.57,31,4.1,UrbanRider Co.,On Time,Hyderabad,6.22,32
+ORD-10864,REST-010,Sweet Cravings Bakery,CUST-1117,2025-08-12,Desserts & Beverages,399.53,17,,UrbanRider Co.,On Time,Mumbai,2.27,22
+ORD-10892,REST-021,Saffron Curry Point,CUST-1135,2025-07-16,North Indian,233.02,14,5.0,SwiftBite Fleet,On Time,Pune,5.66,31
+ORD-11039,REST-016,Hyderabadi Zaika,CUST-1094,2025-04-07,North Indian,400.9,28,5.0,ZipRoute Partners,Delayed,Hyderabad,4.48,27
+ORD-10207,REST-007,Bella Napoli Pizza,CUST-1102,2025-01-22,Italian,353.13,29,4.6,SwiftBite Fleet,Delayed,Mumbai,3.08,27
+ORD-10393,REST-002,Dosa Plaza Express,CUST-1036,2025-12-31,South Indian,260.92,28,4.8,SwiftBite Fleet,On Time,Bengaluru,5.73,32
+ORD-10795,REST-002,Dosa Plaza Express,CUST-1146,2025-08-30,South Indian,284.05,25,4.9,MetroDash Express,On Time,Bengaluru,2.45,25
+ORD-10871,REST-007,Bella Napoli Pizza,CUST-1062,2025-12-13,Italian,540.76,34,4.7,SwiftBite Fleet,Delayed,Mumbai,5.38,33
+ORD-10398,REST-007,Bella Napoli Pizza,CUST-1107,2025-11-02,Italian,552.41,22,4.8,SwiftBite Fleet,On Time,Mumbai,2.83,25
+ORD-10767,REST-025,Tandoori Flames,CUST-1090,2025-10-03,North Indian,529.67,26,3.9,SwiftBite Fleet,Delayed,Pune,2.89,25
+ORD-11411,REST-023,Madras Cafe,CUST-1090,2025-09-29,South Indian,177.45,20,4.5,QuickWheel Logistics,On Time,Pune,,21
+ORD-11242,REST-017,Biryani Blues House,CUST-1124,2025-10-08,South Indian,354.02,20,4.5,UrbanRider Co.,On Time,Hyderabad,3.16,27
+ORD-11029,REST-021,Saffron Curry Point,CUST-1040,2025-03-22,North Indian,321.23,33,4.1,UrbanRider Co.,Delayed,Pune,1.62,23
+ORD-10643,REST-018,Chettinad Mess,CUST-1149,2025-04-30,South Indian,,18,4.2,MetroDash Express,On Time,Hyderabad,6.26,30
+ORD-10613,REST-014,The Pasta Bowl,CUST-1063,2025-01-23,Italian,369.25,30,4.5,UrbanRider Co.,Delayed,Delhi,2.43,25
+ORD-10961,REST-011,Royal Mughlai Darbar,CUST-1023,2025-11-19,North Indian,554.89,19,5.0,ZipRoute Partners,On Time,Delhi,2.51,25
+ORD-10726,REST-020,Chai & Snacks Hub,CUST-1009,2025-01-10,Desserts & Beverages,120.0,28,4.1,QuickWheel Logistics,Delayed,Hyderabad,2.52,23
+ORD-10684,REST-023,Madras Cafe,CUST-1090,2025-09-07,South Indian,216.2,47,4.6,FlashDrop Delivery,On Time,Pune,15.0,53
+ORD-10099,REST-003,Wok Street Asia,CUST-1036,2025-04-24,Chinese,282.45,39,3.7,MetroDash Express,Delayed,Bengaluru,4.41,29
+ORD-10805,REST-010,Sweet Cravings Bakery,CUST-1122,2025-02-23,Desserts & Beverages,327.73,36,4.8,ZipRoute Partners,Delayed,Mumbai,,27
+ORD-10407,REST-022,Crust & Crumb,CUST-1025,2025-11-04,Italian,477.61,41,5.8,QuickWheel Logistics,Delayed,Pune,5.36,29
+ORD-10503,REST-016,Hyderabadi Zaika,CUST-1054,2025-12-27,North Indian,278.9,28,5.0,FlashDrop Delivery,On Time,Hyderabad,5.37,29
+ORD-11072,REST-006,Urban Tandoor,CUST-1127,2025-01-14,North Indian,450.77,20,4.9,SwiftBite Fleet,On Time,Mumbai,4.05,25
+ORD-11057,REST-021,Saffron Curry Point,CUST-1135,2025-03-04,North Indian,364.89,21,4.8,ZipRoute Partners,On Time,Pune,2.56,23
+ORD-10930,REST-022,Crust & Crumb,CUST-1135,2025-07-21,Italian,453.42,28,4.3,UrbanRider Co.,On Time,Pune,5.18,29
+ORD-10780,REST-008,Coastal Spice,CUST-1147,2025-09-13,South Indian,406.99,41,-1.0,QuickWheel Logistics,Delayed,Mumbai,4.57,30
+ORD-10201,REST-024,Taco Fiesta,CUST-1150,2025-08-29,Fast Food,157.13,40,3.8,MetroDash Express,Delayed,Pune,6.0,32
+ORD-10135,REST-006,Urban Tandoor,CUST-1017,2025-03-09,North Indian,391.94,33,5.0,QuickWheel Logistics,Delayed,Mumbai,4.41,28
+ORD-11052,REST-017,Biryani Blues House,CUST-1149,2025-03-12,South Indian,227.63,46,4.4,QuickWheel Logistics,Delayed,Hyderabad,5.82,32
+ORD-10041,REST-008,Coastal Spice,CUST-1047,2025-02-26,South Indian,340.47,47,3.7,SwiftBite Fleet,Delayed,Mumbai,8.03,37
+ORD-11018,REST-017,Biryani Blues House,CUST-1014,2025-03-03,South Indian,335.39,20,4.4,SwiftBite Fleet,On Time,Hyderabad,3.96,27
+ORD-10231,REST-001,Spice Garden Kitchen,CUST-1011,2025-04-12,North Indian,467.28,24,4.3,FlashDrop Delivery,On Time,Bengaluru,3.82,24
+ORD-10379,REST-008,Coastal Spice,CUST-1072,2025-12-21,South Indian,321.17,38,3.6,MetroDash Express,Delayed,Mumbai,2.88,26
+ORD-10289,REST-015,Kebab Factory,CUST-1043,2025-04-22,Fast Food,276.01,41,3.8,FlashDrop Delivery,Delayed,Delhi,4.91,30
+ORD-10419,REST-012,Punjabi Dhaba Express,CUST-1063,2025-06-08,North Indian,359.2,35,3.7,UrbanRider Co.,Delayed,Delhi,1.62,21
+ORD-10392,REST-023,Madras Cafe,CUST-1135,2025-05-30,South Indian,163.24,53,4.6,ZipRoute Partners,Delayed,Pune,10.97,45
+ORD-10593,REST-001,Spice Garden Kitchen,CUST-1136,2025-09-05,North Indian,654.76,35,5.0,FlashDrop Delivery,Delayed,Bengaluru,2.94,27
+ORD-11163,REST-012,Punjabi Dhaba Express,CUST-1103,2025-12-02,North Indian,328.97,20,4.8,QuickWheel Logistics,On Time,Delhi,2.56,22
+ORD-11087,REST-013,Dragonfly Kitchen,CUST-1113,2025-09-19,Chinese,450.72,51,3.8,SwiftBite Fleet,Delayed,Delhi,9.8,41
+ORD-10648,REST-008,Coastal Spice,CUST-1047,2025-03-07,South Indian,565.44,49,3.7,UrbanRider Co.,Delayed,Mumbai,9.65,41
+ORD-11153,REST-017,Biryani Blues House,CUST-1144,2025-05-12,South Indian,370.71,24,4.6,SwiftBite Fleet,On Time,Hyderabad,3.71,28
+ORD-11368,REST-010,Sweet Cravings Bakery,CUST-1147,2025-03-25,Desserts & Beverages,241.63,17,4.7,MetroDash Express,On Time,Mumbai,1.46,20
+ORD-10521,REST-015,Kebab Factory,CUST-1113,2025-09-29,Fast Food,367.11,31,0.0,MetroDash Express,Delayed,Delhi,3.58,26
+ORD-10065,REST-017,Biryani Blues House,CUST-1079,2025-12-26,South Indian,130.09,41,Not given,UrbanRider Co.,Delayed,Hyderabad,9.48,40
+ORD-10015,REST-005,Green Leaf Bowls,CUST-1041,2025-08-11,Desserts & Beverages,207.53,14,,FlashDrop Delivery,On Time,Bengaluru,1.97,22
+ORD-11181,REST-001,Spice Garden Kitchen,CUST-1126,2025-12-12,North Indian,331.17,25,5.0,MetroDash Express,Delayed,Bengaluru,2.08,24
+ORD-11065,REST-007,Bella Napoli Pizza,CUST-1052,2025-12-12,Italian,408.29,40,4.7,UrbanRider Co.,Delayed,Mumbai,4.21,30
+ORD-10493,REST-015,Kebab Factory,CUST-1118,2025-11-22,Fast Food,284.2,42,3.1,UrbanRider Co.,Delayed,Delhi,1.59,22
+ORD-10380,REST-021,Saffron Curry Point,CUST-1065,2025-12-10,North Indian,266.77,22,4.7,FlashDrop Delivery,On Time,Pune,7.35,37
+ORD-10188,REST-014,The Pasta Bowl,CUST-1093,2025-01-22,Italian,634.67,38,4.2,QuickWheel Logistics,Delayed,Delhi,6.67,34
+ORD-10764,REST-008,Coastal Spice,CUST-1147,2025-08-17,South Indian,446.13,40,3.8,UrbanRider Co.,Delayed,Mumbai,5.39,30
+ORD-10217,REST-017,Biryani Blues House,CUST-1099,2025-02-27,South Indian,624.11,14,4.6,FlashDrop Delivery,On Time,Hyderabad,1.48,20
+ORD-10792,REST-012,Punjabi Dhaba Express,CUST-1058,2025-08-07,North Indian,153.68,33,4.1,FlashDrop Delivery,Delayed,Delhi,4.03,28
+ORD-11077,REST-001,Spice Garden Kitchen,CUST-1086,2025-06-30,North Indian,539.84,46,4.6,MetroDash Express,Delayed,Bengaluru,7.18,37
+ORD-10879,REST-010,Sweet Cravings Bakery,CUST-1022,2025-05-03,Desserts & Beverages,389.69,27,5.0,UrbanRider Co.,On Time,Mumbai,4.71,29
+ORD-10338,REST-002,Dosa Plaza Express,CUST-1046,2025-04-09,South Indian,279.87,24,4.6,QuickWheel Logistics,On Time,Bengaluru,3.37,24
+ORD-10720,REST-012,Punjabi Dhaba Express,CUST-1113,2025-01-02,North Indian,552.28,35,4.6,MetroDash Express,Delayed,Delhi,6.67,34
+ORD-10296,REST-006,Urban Tandoor,CUST-1052,2025-09-04,North Indian,399.62,57,4.4,MetroDash Express,Delayed,Mumbai,15.0,51
+ORD-11017,REST-005,Green Leaf Bowls,CUST-1026,2025-02-09,Desserts & Beverages,247.65,360,4.2,QuickWheel Logistics,Delayed,Bengaluru,8.28,37
+ORD-11276,REST-014,The Pasta Bowl,CUST-1033,2025-03-23,Italian,312.06,29,4.2,UrbanRider Co.,Delayed,Delhi,2.86,24
+ORD-10456,REST-018,Chettinad Mess,CUST-1049,2025-04-24,South Indian,286.1,29,4.1,FlashDrop Delivery,On Time,Hyderabad,3.7,29
+ORD-11183,REST-008,Coastal Spice,CUST-1052,2025-03-29,South Indian,551.53,29,3.7,MetroDash Express,Delayed,Mumbai,3.36,24
+ORD-10816,REST-018,Chettinad Mess,CUST-1094,2025-02-13,South Indian,244.92,28,4.5,ZipRoute Partners,On Time,Hyderabad,4.03,29
+ORD-10270,REST-015,Kebab Factory,CUST-1043,2025-06-21,Fast Food,316.08,48,2.8,QuickWheel Logistics,Delayed,Delhi,1.06,20
+ORD-10996,REST-006,Urban Tandoor,CUST-1122,2025-06-27,North Indian,494.04,32,4.8,UrbanRider Co.,Delayed,Mumbai,4.26,31
+ORD-10202,REST-013,Dragonfly Kitchen,CUST-1023,2025-11-14,Chinese,440.01,39,3.3,ZipRoute Partners,Delayed,Delhi,1.35,22
+ORD-10162,REST-016,Hyderabadi Zaika,CUST-1094,2025-12-26,North Indian,502.82,33,4.8,SwiftBite Fleet,On Time,Hyderabad,10.32,42
+ORD-10730,REST-017,Biryani Blues House,CUST-1009,2025-06-16,South Indian,384.58,24,4.1,SwiftBite Fleet,On Time,Hyderabad,5.86,31
+ORD-10402,REST-015,Kebab Factory,CUST-1043,2025-01-21,Fast Food,500.73,53,3.9,MetroDash Express,On Time,Delhi,15.0,53
+ORD-10703,REST-011,Royal Mughlai Darbar,CUST-1088,2025-02-11,North Indian,664.52,34,5.0,QuickWheel Logistics,Delayed,Delhi,6.31,33
+ORD-11130,REST-006,Urban Tandoor,CUST-1122,2025-03-25,North Indian,500.82,20,4.7,UrbanRider Co.,On Time,Mumbai,4.49,27
+ORD-10566,REST-013,Dragonfly Kitchen,CUST-1068,2025-05-28,Chinese,394.34,33,3.8,UrbanRider Co.,Delayed,Delhi,4.77,31
+ORD-11414,REST-007,Bella Napoli Pizza,CUST-1077,2025-08-02,Italian,858.59,35,4.4,UrbanRider Co.,On Time,Mumbai,6.49,36
+ORD-11022,REST-002,Dosa Plaza Express,CUST-1131,2025-08-28,South Indian,120.0,34,4.4,UrbanRider Co.,Delayed,Bengaluru,5.91,31
+ORD-11026,REST-019,Noodle & Wok Express,CUST-1009,2025-09-27,Chinese,514.57,42,Not given,MetroDash Express,Delayed,Hyderabad,5.94,33
+ORD-11412,REST-009,Momo Junction,CUST-1002,2025-10-04,Fast Food,258.55,52,2.6,MetroDash Express,Delayed,Mumbai,6.38,33
+ORD-11105,REST-016,Hyderabadi Zaika,CUST-1019,2025-09-11,North Indian,597.34,14,4.9,FlashDrop Delivery,On Time,Hyderabad,6.24,33
+ORD-10206,REST-022,Crust & Crumb,CUST-1150,2025-03-29,Italian,401.98,40,4.0,QuickWheel Logistics,Delayed,Pune,4.77,29
+ORD-10035,REST-017,Biryani Blues House,CUST-1039,2025-12-15,South Indian,595.32,31,4.7,MetroDash Express,On Time,Hyderabad,6.47,35
+ORD-10776,REST-020,Chai & Snacks Hub,CUST-1139,2025-04-12,Desserts & Beverages,245.64,27,4.2,ZipRoute Partners,Delayed,Hyderabad,2.07,21
+ORD-10509,REST-003,Wok Street Asia,CUST-1146,2025-03-01,Chinese,451.29,47,3.9,UrbanRider Co.,Delayed,Bengaluru,3.08,28
+ORD-11452,REST-016,Hyderabadi Zaika,CUST-1114,2025-06-13,North Indian,346.9,26,5.0,QuickWheel Logistics,Delayed,Hyderabad,3.54,24
+ORD-11324,REST-008,Coastal Spice,CUST-1037,2025-07-10,South Indian,290.44,48,3.8,QuickWheel Logistics,Delayed,Mumbai,5.23,29
+ORD-11391,REST-010,Sweet Cravings Bakery,CUST-1032,2025-04-01,Desserts & Beverages,125.1,32,Not given,ZipRoute Partners,Delayed,Mumbai,3.82,27
+ORD-10092,REST-013,Dragonfly Kitchen,CUST-1063,2025-02-06,Chinese,286.0,45,3.3,QuickWheel Logistics,Delayed,Delhi,5.58,32
+ORD-11364,REST-009,Momo Junction,CUST-1127,2025-01-31,Fast Food,328.99,32,3.5,SwiftBite Fleet,Delayed,Mumbai,2.44,23
+ORD-10898,REST-015,Kebab Factory,CUST-1138,2025-05-23,Fast Food,274.36,-5,3.8,MetroDash Express,Delayed,Delhi,5.88,32
+ORD-10565,REST-018,Chettinad Mess,CUST-1129,2025-11-09,South Indian,282.44,32,4.2,UrbanRider Co.,On Time,Hyderabad,5.92,34
+ORD-11370,REST-019,Noodle & Wok Express,CUST-1144,2025-05-06,Chinese,457.02,35,3.0,UrbanRider Co.,Delayed,Hyderabad,2.64,24
+ORD-10777,REST-015,Kebab Factory,CUST-1128,2025-04-14,Fast Food,371.65,34,3.2,SwiftBite Fleet,Delayed,Delhi,2.95,23
+ORD-10242,REST-003,Wok Street Asia,CUST-1086,2025-12-14,Chinese,270.33,29,4.1,FlashDrop Delivery,Delayed,Bengaluru,3.23,24
+ORD-10014,REST-016,Hyderabadi Zaika,CUST-1094,2025-06-09,North Indian,620.28,22,,SwiftBite Fleet,On Time,Hyderabad,5.31,32
+ORD-10316,REST-003,Wok Street Asia,CUST-1026,2025-12-26,Chinese,522.58,53,4.5,SwiftBite Fleet,Delayed,Bengaluru,12.43,52
+ORD-10601,REST-007,Bella Napoli Pizza,CUST-1137,2025-04-28,Italian,725.73,31,4.4,FlashDrop Delivery,Delayed,Mumbai,5.57,30
+ORD-10388,REST-003,Wok Street Asia,CUST-1036,2025-11-18,Chinese,473.19,45,3.7,FlashDrop Delivery,Delayed,Bengaluru,7.78,36
+ORD-11298,REST-007,Bella Napoli Pizza,CUST-1032,2025-11-27,Italian,297.97,35,3.7,QuickWheel Logistics,Delayed,Mumbai,1.64,23
+ORD-10167,REST-007,Bella Napoli Pizza,CUST-1037,2025-02-18,Italian,632.42,21,4.1,MetroDash Express,On Time,Mumbai,3.21,25
+ORD-10841,REST-001,Spice Garden Kitchen,CUST-1101,2025-07-10,North Indian,489.69,33,4.5,FlashDrop Delivery,On Time,Bengaluru,7.78,36
+ORD-10021,REST-017,Biryani Blues House,CUST-1064,2025-02-06,South Indian,584.9,33,5.0,QuickWheel Logistics,On Time,Hyderabad,10.42,41
+ORD-10647,REST-007,Bella Napoli Pizza,CUST-1082,2025-10-28,Italian,570.92,27,4.9,UrbanRider Co.,Delayed,Mumbai,3.97,26
+ORD-11155,REST-014,The Pasta Bowl,CUST-1083,2025-12-07,Italian,416.6,31,4.3,UrbanRider Co.,Delayed,Delhi,3.62,27
+ORD-10832,REST-015,Kebab Factory,CUST-1068,2025-12-27,Fast Food,380.83,45,2.7,FlashDrop Delivery,Delayed,Delhi,5.29,32
+ORD-11268,REST-012,Punjabi Dhaba Express,CUST-1143,2025-05-08,North Indian,649.36,33,3.6,ZipRoute Partners,Delayed,Delhi,4.34,26
+ORD-10563,REST-002,Dosa Plaza Express,CUST-1146,2025-03-25,South Indian,311.91,38,4.4,QuickWheel Logistics,On Time,Bengaluru,9.1,41
+ORD-11496,REST-025,Tandoori Flames,CUST-1105,2025-05-07,North Indian,418.95,31,4.5,QuickWheel Logistics,Delayed,Pune,2.59,22
+ORD-10687,REST-010,Sweet Cravings Bakery,CUST-1067,2025-11-10,Desserts & Beverages,298.15,16,5.0,SwiftBite Fleet,On Time,Mumbai,7.02,33
+ORD-10958,REST-014,The Pasta Bowl,CUST-1078,2025-06-08,Italian,539.54,47,4.1,ZipRoute Partners,Delayed,Delhi,3.5,27
+ORD-10190,REST-001,Spice Garden Kitchen,CUST-1051,2025-09-29,North Indian,401.6,38,Not given,FlashDrop Delivery,Delayed,Bengaluru,5.08,31
+ORD-10976,REST-011,Royal Mughlai Darbar,CUST-1118,2025-04-12,North Indian,461.95,32,Not given,QuickWheel Logistics,On Time,Delhi,6.44,33
+ORD-10700,REST-013,Dragonfly Kitchen,CUST-1023,2025-10-04,Chinese,448.36,58,3.4,MetroDash Express,Delayed,Delhi,9.12,39
+ORD-10511,REST-004,Burger Craft Co.,CUST-1006,2025-02-20,Fast Food,320.52,46,3.5,SwiftBite Fleet,Delayed,Bengaluru,6.68,33
+ORD-11083,REST-023,Madras Cafe,CUST-1055,2025-11-06,South Indian,300.8,32,4.3,UrbanRider Co.,On Time,Pune,5.46,33
+ORD-10475,REST-022,Crust & Crumb,CUST-1110,2025-11-08,Italian,556.18,26,3.9,UrbanRider Co.,Delayed,Pune,3.21,25
+ORD-10857,REST-005,Green Leaf Bowls,CUST-1021,2025-09-20,Desserts & Beverages,278.62,40,3.5,FlashDrop Delivery,Delayed,Bengaluru,6.04,29
+ORD-10748,REST-016,Hyderabadi Zaika,CUST-1054,2025-11-28,North Indian,360.85,35,4.6,FlashDrop Delivery,Delayed,Hyderabad,6.24,31
+ORD-10253,REST-007,Bella Napoli Pizza,CUST-1042,2025-10-17,Italian,682.52,22,4.7,MetroDash Express,On Time,Mumbai,1.44,22
+ORD-10022,REST-004,Burger Craft Co.,CUST-1111,2025-08-18,Fast Food,329.53,36,3.0,MetroDash Express,Delayed,Bengaluru,2.36,25
+ORD-11338,REST-013,Dragonfly Kitchen,CUST-1023,2025-10-04,Chinese,418.65,50,3.9,,Delayed,Delhi,6.27,33
+ORD-10460,REST-002,Dosa Plaza Express,CUST-1081,2025-03-19,South Indian,208.58,37,4.2,QuickWheel Logistics,Delayed,Bengaluru,2.86,27
+ORD-11185,REST-007,Bella Napoli Pizza,CUST-1027,2025-09-22,Italian,598.36,30,4.6,UrbanRider Co.,Delayed,Mumbai,3.57,27
+ORD-10277,REST-001,Spice Garden Kitchen,CUST-1006,2025-08-13,North Indian,473.8,27,4.9,FlashDrop Delivery,On Time,Bengaluru,5.3,31
+ORD-10956,REST-014,The Pasta Bowl,CUST-1088,2025-07-04,Italian,551.34,42,4.1,QuickWheel Logistics,Delayed,Delhi,4.17,29
+ORD-11216,REST-011,Royal Mughlai Darbar,CUST-1118,2025-05-19,North Indian,568.25,33,4.7,QuickWheel Logistics,Delayed,Delhi,4.48,27
+ORD-10386,REST-001,Spice Garden Kitchen,CUST-1146,2025-07-01,North Indian,351.02,40,Not given,SwiftBite Fleet,Delayed,Bengaluru,6.9,36
+ORD-10806,REST-005,Green Leaf Bowls,CUST-1021,2025-03-07,Desserts & Beverages,211.31,32,4.2,SwiftBite Fleet,Delayed,Bengaluru,3.32,24
+ORD-11438,REST-017,Biryani Blues House,CUST-1124,2025-03-12,South Indian,454.95,14,4.6,SwiftBite Fleet,On Time,Hyderabad,4.69,29
+ORD-10344,REST-001,Spice Garden Kitchen,CUST-1021,2025-05-16,North Indian,392.71,42,4.4,UrbanRider Co.,Delayed,Bengaluru,8.23,36
+ORD-10770,REST-022,Crust & Crumb,CUST-1035,2025-09-11,Italian,639.15,15,4.4,FlashDrop Delivery,On Time,Pune,3.29,27
+ORD-11333,REST-009,Momo Junction,CUST-1062,2025-11-26,Fast Food,313.23,44,3.0,QuickWheel Logistics,Delayed,Mumbai,3.47,28
+ORD-10131,REST-014,The Pasta Bowl,CUST-1113,2025-11-07,Italian,237.52,44,4.5,UrbanRider Co.,On Time,Delhi,11.77,46
+ORD-10872,REST-013,Dragonfly Kitchen,CUST-1088,2025-02-03,Chinese,397.69,29,3.7,FlashDrop Delivery,Delayed,Delhi,2.4,24
+ORD-11124,REST-008,Coastal Spice,CUST-1077,2025-03-27,South Indian,312.69,32,4.0,ZipRoute Partners,Delayed,Mumbai,2.97,24
+ORD-11397,REST-021,Saffron Curry Point,CUST-1085,2025-06-14,North Indian,444.0,32,4.3,UrbanRider Co.,Delayed,Pune,3.54,27
+ORD-10088,REST-017,Biryani Blues House,CUST-1009,2025-07-14,South Indian,500.15,26,4.6,MetroDash Express,Delayed,Hyderabad,2.07,23
+ORD-11483,REST-025,Tandoori Flames,CUST-1095,2025-10-02,North Indian,383.38,26,4.3,FlashDrop Delivery,On Time,Pune,3.81,26
+ORD-10331,REST-016,Hyderabadi Zaika,CUST-1099,2025-10-25,North Indian,356.03,32,5.0,QuickWheel Logistics,Delayed,Hyderabad,2.99,23
+ORD-11239,REST-001,Spice Garden Kitchen,CUST-1026,2025-04-05,North Indian,499.1,59,3.6,ZipRoute Partners,Delayed,Bengaluru,5.96,32
+ORD-10467,REST-022,Crust & Crumb,CUST-1015,2025-01-17,Italian,500.87,101,2.1,MetroDash Express,Delayed,Pune,8.5,30
+ORD-10122,REST-020,Chai & Snacks Hub,CUST-1039,2025-11-24,Desserts & Beverages,175.28,23,4.2,MetroDash Express,On Time,Hyderabad,3.67,24
+ORD-11045,REST-006,Urban Tandoor,CUST-1037,2025-02-03,North Indian,440.03,39,4.2,ZipRoute Partners,Delayed,Mumbai,6.91,32
+ORD-11096,REST-018,Chettinad Mess,CUST-1014,2025-01-17,South Indian,298.26,37,Not given,UrbanRider Co.,Delayed,Hyderabad,5.46,34
+ORD-11131,REST-021,Saffron Curry Point,CUST-1105,2025-01-03,North Indian,306.3,40,4.2,UrbanRider Co.,On Time,Pune,8.29,42
+ORD-11295,REST-017,Biryani Blues House,CUST-1014,2025-04-20,South Indian,331.67,91,2.0,ZipRoute Partners,Delayed,Hyderabad,8.5,22
+ORD-10861,REST-005,Green Leaf Bowls,CUST-1126,2025-09-24,Desserts & Beverages,229.42,19,4.1,UrbanRider Co.,On Time,Bengaluru,3.95,27
+ORD-11460,REST-002,Dosa Plaza Express,CUST-1021,2025-01-23,South Indian,434.42,26,4.1,SwiftBite Fleet,On Time,Bengaluru,3.65,28
+ORD-11127,REST-002,Dosa Plaza Express,CUST-1061,2025-10-09,South Indian,194.65,33,4.8,UrbanRider Co.,Delayed,Bengaluru,6.23,30

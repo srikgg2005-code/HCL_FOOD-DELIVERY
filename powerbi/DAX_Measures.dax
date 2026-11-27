@@ -1,0 +1,140 @@
+// =============================================================================
+// File: powerbi/DAX_Measures.dax
+// Project: Food Delivery Analysis - Travel, Transport and Food
+// Description: Production DAX measures for Power BI Star Schema Model
+//              (Tables: FACT_ORDERS, DIM_RESTAURANTS, DIM_CUSTOMERS,
+//               DIM_DELIVERY_PARTNERS, DIM_DATE, DATA_QUALITY_SUMMARY)
+// =============================================================================
+
+// -----------------------------------------------------------------------------
+// 1. Core Executive KPIs (Page 1: Executive Overview)
+// -----------------------------------------------------------------------------
+Total Orders =
+COUNTROWS ( FACT_ORDERS )
+
+Total Revenue =
+SUM ( FACT_ORDERS[order_amount] )
+
+Average Order Value =
+DIVIDE ( [Total Revenue], [Total Orders], 0 )
+
+Average Delivery Time (min) =
+AVERAGE ( FACT_ORDERS[delivery_time] )
+
+Average Estimated Time (min) =
+AVERAGE ( FACT_ORDERS[estimated_delivery_time] )
+
+Average Delay (min) =
+AVERAGE ( FACT_ORDERS[delay_minutes] )
+
+Average Restaurant Rating =
+AVERAGE ( FACT_ORDERS[restaurant_rating] )
+
+Delayed Orders =
+CALCULATE (
+    COUNTROWS ( FACT_ORDERS ),
+    FACT_ORDERS[is_delayed] = 1
+)
+
+On-Time Orders =
+CALCULATE (
+    COUNTROWS ( FACT_ORDERS ),
+    FACT_ORDERS[is_delayed] = 0
+)
+
+Delay Rate % =
+DIVIDE ( [Delayed Orders], [Total Orders], 0 )
+
+On-Time Delivery % =
+DIVIDE ( [On-Time Orders], [Total Orders], 0 )
+
+// Time-Intelligence Measures (Requires DIM_DATE marked as Date Table)
+Orders MoM % =
+VAR CurrentOrders = [Total Orders]
+VAR PrevMonthOrders =
+    CALCULATE (
+        [Total Orders],
+        DATEADD ( DIM_DATE[full_date], -1, MONTH )
+    )
+RETURN
+    DIVIDE ( CurrentOrders - PrevMonthOrders, PrevMonthOrders, BLANK () )
+
+// -----------------------------------------------------------------------------
+// 2. Restaurant Performance & Ranking (Page 2: Restaurant Performance)
+// -----------------------------------------------------------------------------
+Restaurant Rank =
+IF (
+    HASONEVALUE ( DIM_RESTAURANTS[restaurant_name] ),
+    RANKX (
+        ALLSELECTED ( DIM_RESTAURANTS[restaurant_name] ),
+        [Average Restaurant Rating] * 1000 + [Total Orders],
+        ,
+        DESC,
+        DENSE
+    )
+)
+
+Top 10 Filter Flag =
+IF ( [Restaurant Rank] <= 10, 1, 0 )
+
+Rated Orders Count =
+COUNT ( FACT_ORDERS[restaurant_rating] )
+
+// -----------------------------------------------------------------------------
+// 3. Delivery & Logistics Analysis (Page 3: Delivery Analysis)
+// -----------------------------------------------------------------------------
+Average Distance (km) =
+AVERAGE ( FACT_ORDERS[distance_km] )
+
+Delivery Speed (km per hr) =
+DIVIDE (
+    SUM ( FACT_ORDERS[distance_km] ),
+    SUM ( FACT_ORDERS[delivery_time] ) / 60,
+    0
+)
+
+Severe Delay Rate % =
+DIVIDE (
+    CALCULATE (
+        COUNTROWS ( FACT_ORDERS ),
+        FACT_ORDERS[delay_minutes] > 15
+    ),
+    [Total Orders],
+    0
+)
+
+// -----------------------------------------------------------------------------
+// 4. Data Quality & Governance (Page 4: Data Quality)
+// -----------------------------------------------------------------------------
+Missing Ratings Count =
+CALCULATE (
+    COUNTROWS ( FACT_ORDERS ),
+    ISBLANK ( FACT_ORDERS[restaurant_rating] )
+)
+
+Missing Ratings % =
+DIVIDE ( [Missing Ratings Count], [Total Orders], 0 )
+
+Invalid Ratings Cleared =
+CALCULATE (
+    COUNTROWS ( FACT_ORDERS ),
+    FACT_ORDERS[rating_status] = "Invalid_Cleared"
+)
+
+Delivery Outliers Retained =
+CALCULATE (
+    COUNTROWS ( FACT_ORDERS ),
+    FACT_ORDERS[is_delivery_outlier] = 1
+)
+
+Duplicate Orders Removed =
+CALCULATE (
+    MAX ( DATA_QUALITY_SUMMARY[metric_value] ),
+    DATA_QUALITY_SUMMARY[metric_name] = "Duplicate Orders Removed"
+)
+
+Raw Records Loaded =
+CALCULATE (
+    MAX ( DATA_QUALITY_SUMMARY[metric_value] ),
+    DATA_QUALITY_SUMMARY[metric_name] = "Raw Records Loaded"
+)

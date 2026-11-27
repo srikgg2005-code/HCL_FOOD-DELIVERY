@@ -1,0 +1,26 @@
+restaurant_id,restaurant_name,food_category,city
+REST-001,Spice Garden Kitchen,North Indian,Bengaluru
+REST-002,Dosa Plaza Express,South Indian,Bengaluru
+REST-003,Wok Street Asia,Chinese,Bengaluru
+REST-004,Burger Craft Co.,Fast Food,Bengaluru
+REST-005,Green Leaf Bowls,Desserts & Beverages,Bengaluru
+REST-006,Urban Tandoor,North Indian,Mumbai
+REST-007,Bella Napoli Pizza,Italian,Mumbai
+REST-008,Coastal Spice,South Indian,Mumbai
+REST-009,Momo Junction,Fast Food,Mumbai
+REST-010,Sweet Cravings Bakery,Desserts & Beverages,Mumbai
+REST-011,Royal Mughlai Darbar,North Indian,Delhi
+REST-012,Punjabi Dhaba Express,North Indian,Delhi
+REST-013,Dragonfly Kitchen,Chinese,Delhi
+REST-014,The Pasta Bowl,Italian,Delhi
+REST-015,Kebab Factory,Fast Food,Delhi
+REST-016,Hyderabadi Zaika,North Indian,Hyderabad
+REST-017,Biryani Blues House,South Indian,Hyderabad
+REST-018,Chettinad Mess,South Indian,Hyderabad
+REST-019,Noodle & Wok Express,Chinese,Hyderabad
+REST-020,Chai & Snacks Hub,Desserts & Beverages,Hyderabad
+REST-021,Saffron Curry Point,North Indian,Pune
+REST-022,Crust & Crumb,Italian,Pune
+REST-023,Madras Cafe,South Indian,Pune
+REST-024,Taco Fiesta,Fast Food,Pune
+REST-025,Tandoori Flames,North Indian,Pune
