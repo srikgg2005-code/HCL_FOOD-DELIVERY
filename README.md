@@ -116,7 +116,10 @@ python python/export_powerbi_model.py
 # then re-run:
 python python/validation.py
 
-# 4. Launch Jupyter Notebook
+# 4. Launch interactive localhost web dashboard (4-page live preview on http://localhost:8501)
+python python/serve_dashboard.py
+
+# 5. Launch Jupyter Notebook
 jupyter notebook notebooks/food_delivery_analysis.ipynb
 ```
 
